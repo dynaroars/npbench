@@ -196,4 +196,82 @@ def parse_sol(path):
         "declared_size": declared_size,
         "actual_vertex_count": len(vertices),
         "unique_vertex_count": len(set(vertices)),
+        "vertices": vertices,
     }
+
+
+def load_ascii_edges(path):
+    """Return (num_vertices, set of frozenset({u, v}) undirected edges,
+    self_loop_vertices) for a DIMACS ascii graph file."""
+    num_vertices = None
+    edges = set()
+    self_loops = set()
+    header_seen = False
+    with open(path, "r", errors="replace") as f:
+        for line in f:
+            line = line.rstrip("\n").strip()
+            if not line or line.startswith("c"):
+                continue
+            parts = line.split()
+            if line.startswith("p") and not header_seen and len(parts) >= 4 and parts[1].isalpha():
+                try:
+                    num_vertices = int(parts[2])
+                    header_seen = True
+                except ValueError:
+                    pass
+            elif line.startswith("e") or (header_seen and line.startswith("p") and len(parts) == 3):
+                try:
+                    u, v = int(parts[1]), int(parts[2])
+                except (ValueError, IndexError):
+                    continue
+                if u == v:
+                    self_loops.add(u)
+                else:
+                    edges.add(frozenset((u, v)))
+    return num_vertices, edges, self_loops
+
+
+def load_binary_edges(path):
+    """Return (num_vertices, set of frozenset({u, v}) undirected edges,
+    self_loop_vertices) for a DIMACS-II binary graph file."""
+    with open(path, "rb") as f:
+        data = f.read()
+    nl = data.find(b"\n")
+    preamble_len = int(data[:nl].decode("ascii").strip())
+    preamble = data[nl + 1: nl + 1 + preamble_len].decode("ascii", errors="replace")
+    body = data[nl + 1 + preamble_len:]
+
+    num_vertices = None
+    for line in preamble.splitlines():
+        line = line.strip()
+        if line.startswith("p"):
+            parts = line.split()
+            if len(parts) >= 3:
+                num_vertices = int(parts[2])
+
+    edges = set()
+    self_loops = set()
+    if num_vertices:
+        pos = 0
+        for i in range(1, num_vertices + 1):
+            row_bytes = (i + 7) // 8
+            row = body[pos:pos + row_bytes]
+            pos += row_bytes
+            for j in range(1, i + 1):
+                byte_idx = (j - 1) // 8
+                if byte_idx >= len(row):
+                    continue
+                bit_idx = 7 - ((j - 1) % 8)
+                if (row[byte_idx] >> bit_idx) & 1:
+                    if i == j:
+                        self_loops.add(i)
+                    else:
+                        edges.add(frozenset((i, j)))
+    return num_vertices, edges, self_loops
+
+
+def load_graph_edges(path):
+    """Dispatch to the ascii or binary loader based on file extension."""
+    if path.endswith(".b"):
+        return load_binary_edges(path)
+    return load_ascii_edges(path)

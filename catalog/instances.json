@@ -25602,6 +25602,234 @@
     "tags": []
   },
   {
+    "id": "dimacs-color-coloring-flat-flat1000-50-0-col-b",
+    "name": "flat1000_50_0.col",
+    "filename": "flat1000_50_0.col.b",
+    "problem": [
+      "graph-coloring"
+    ],
+    "collection": "dimacs-color-coloring",
+    "family": "flat",
+    "graph": {
+      "vertices_declared": 1000,
+      "edges_declared": 245000,
+      "unique_undirected_edges": 245000,
+      "self_loops": 0
+    },
+    "format": {
+      "name": "DIMACS",
+      "variant": "b",
+      "encoding": "binary"
+    },
+    "files": {
+      "path": "instances/coloring/graph_color_bin_format/flat1000_50_0.col.b",
+      "sha256": "343b7535f22ae85df9816db1cbb7442cb2d688217c0e827bc3fbaa28b9315f68",
+      "size_bytes": 63439
+    },
+    "issues": [],
+    "legacy_metadata": null,
+    "solution": {
+      "legacy": null,
+      "optimum": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "status": "not_researched",
+      "solution_source": null,
+      "last_verified": null
+    },
+    "tags": []
+  },
+  {
+    "id": "dimacs-color-coloring-flat-flat1000-60-0-col-b",
+    "name": "flat1000_60_0.col",
+    "filename": "flat1000_60_0.col.b",
+    "problem": [
+      "graph-coloring"
+    ],
+    "collection": "dimacs-color-coloring",
+    "family": "flat",
+    "graph": {
+      "vertices_declared": 1000,
+      "edges_declared": 245830,
+      "unique_undirected_edges": 245830,
+      "self_loops": 0
+    },
+    "format": {
+      "name": "DIMACS",
+      "variant": "b",
+      "encoding": "binary"
+    },
+    "files": {
+      "path": "instances/coloring/graph_color_bin_format/flat1000_60_0.col.b",
+      "sha256": "2cd856facf1399081ef768416a02f71041f1a7065086acbbefa219aaf8d7d7fb",
+      "size_bytes": 63440
+    },
+    "issues": [],
+    "legacy_metadata": null,
+    "solution": {
+      "legacy": null,
+      "optimum": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "status": "not_researched",
+      "solution_source": null,
+      "last_verified": null
+    },
+    "tags": []
+  },
+  {
+    "id": "dimacs-color-coloring-flat-flat1000-76-0-col-b",
+    "name": "flat1000_76_0.col",
+    "filename": "flat1000_76_0.col.b",
+    "problem": [
+      "graph-coloring"
+    ],
+    "collection": "dimacs-color-coloring",
+    "family": "flat",
+    "graph": {
+      "vertices_declared": 1000,
+      "edges_declared": 246708,
+      "unique_undirected_edges": 246708,
+      "self_loops": 0
+    },
+    "format": {
+      "name": "DIMACS",
+      "variant": "b",
+      "encoding": "binary"
+    },
+    "files": {
+      "path": "instances/coloring/graph_color_bin_format/flat1000_76_0.col.b",
+      "sha256": "e6150fcd64f37732b3d7974410ce51a19cd067f1021b295bc616b41b861a6e82",
+      "size_bytes": 63441
+    },
+    "issues": [],
+    "legacy_metadata": null,
+    "solution": {
+      "legacy": null,
+      "optimum": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "status": "not_researched",
+      "solution_source": null,
+      "last_verified": null
+    },
+    "tags": []
+  },
+  {
+    "id": "dimacs-color-coloring-flat-flat300-20-0-col-b",
+    "name": "flat300_20_0.col",
+    "filename": "flat300_20_0.col.b",
+    "problem": [
+      "graph-coloring"
+    ],
+    "collection": "dimacs-color-coloring",
+    "family": "flat",
+    "graph": {
+      "vertices_declared": 300,
+      "edges_declared": 21375,
+      "unique_undirected_edges": 21375,
+      "self_loops": 0
+    },
+    "format": {
+      "name": "DIMACS",
+      "variant": "b",
+      "encoding": "binary"
+    },
+    "files": {
+      "path": "instances/coloring/graph_color_bin_format/flat300_20_0.col.b",
+      "sha256": "3952dc00c5ecce8506d523c966f71b5a10816f701a490d3f05c9b20abe3958d6",
+      "size_bytes": 6214
+    },
+    "issues": [],
+    "legacy_metadata": null,
+    "solution": {
+      "legacy": null,
+      "optimum": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "status": "not_researched",
+      "solution_source": null,
+      "last_verified": null
+    },
+    "tags": []
+  },
+  {
+    "id": "dimacs-color-coloring-flat-flat300-26-0-col-b",
+    "name": "flat300_26_0.col",
+    "filename": "flat300_26_0.col.b",
+    "problem": [
+      "graph-coloring"
+    ],
+    "collection": "dimacs-color-coloring",
+    "family": "flat",
+    "graph": {
+      "vertices_declared": 300,
+      "edges_declared": 21633,
+      "unique_undirected_edges": 21633,
+      "self_loops": 0
+    },
+    "format": {
+      "name": "DIMACS",
+      "variant": "b",
+      "encoding": "binary"
+    },
+    "files": {
+      "path": "instances/coloring/graph_color_bin_format/flat300_26_0.col.b",
+      "sha256": "479faeab680f34f349f2f1cc3d1a1c7576744d62007e5d3c532729beca5f21b3",
+      "size_bytes": 6214
+    },
+    "issues": [],
+    "legacy_metadata": null,
+    "solution": {
+      "legacy": null,
+      "optimum": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "status": "not_researched",
+      "solution_source": null,
+      "last_verified": null
+    },
+    "tags": []
+  },
+  {
+    "id": "dimacs-color-coloring-flat-flat300-28-0-col-b",
+    "name": "flat300_28_0.col",
+    "filename": "flat300_28_0.col.b",
+    "problem": [
+      "graph-coloring"
+    ],
+    "collection": "dimacs-color-coloring",
+    "family": "flat",
+    "graph": {
+      "vertices_declared": 300,
+      "edges_declared": 21695,
+      "unique_undirected_edges": 21695,
+      "self_loops": 0
+    },
+    "format": {
+      "name": "DIMACS",
+      "variant": "b",
+      "encoding": "binary"
+    },
+    "files": {
+      "path": "instances/coloring/graph_color_bin_format/flat300_28_0.col.b",
+      "sha256": "87ff21cc457edf53047fcf5a90081fb11329a4a8fd2a7af109147535965a54c3",
+      "size_bytes": 6214
+    },
+    "issues": [],
+    "legacy_metadata": null,
+    "solution": {
+      "legacy": null,
+      "optimum": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "status": "not_researched",
+      "solution_source": null,
+      "last_verified": null
+    },
+    "tags": []
+  },
+  {
     "id": "dimacs-color-coloring-fpsol2-fpsol2-i-1-col-b",
     "name": "fpsol2.i.1.col",
     "filename": "fpsol2.i.1.col.b",

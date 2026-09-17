@@ -287,6 +287,14 @@
     "instance_count": 6
   },
   {
+    "id": "flat",
+    "name": "flat",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 6
+  },
+  {
     "id": "fpsol2",
     "name": "fpsol2",
     "collections": [
