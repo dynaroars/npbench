@@ -49,29 +49,47 @@ but not hand-verified per instance.
 
 ## Migration result
 
-* **653** graph instances (ascii + binary DIMACS format) migrated into
-  `catalog/instances.json`.
-* **11** collections, **115** families, **7** first-class problems
+* **1147** instances migrated into `catalog/instances.json`: 653 graph
+  instances (ascii + binary DIMACS format) plus **494 Degree-Constrained
+  Spanning Tree instances** (added in a follow-up pass, see below).
+* **13** collections, **141** families, **8** first-class problems
   (`maximum-clique`, `graph-coloring`, `fixed-set-coloring`,
   `bandwidth-coloring`, `multicoloring`, `minimum-vertex-cover`,
-  `maximum-independent-set`).
-* **504/653 (77%)** instances matched a legacy `.org` table row and so
+  `maximum-independent-set`, `degree-constrained-spanning-tree`).
+* **976/1147 (85%)** instances matched a legacy `.org` table row and so
   carry forward their old solution-value cell verbatim.
+
+### Follow-up: Degree-Constrained Spanning Tree now migrated
+
+The gap noted below (originally: "DCST instances are not yet in the
+catalog") is now closed. `scripts/parse_dcst.py` parses the three custom
+dense/coordinate formats used under `instances/spanning_tree/`:
+
+* `crd*` (SHRD-Graphs): 2D point coordinates (`vertices = word_count / 2`)
+* `sym*`/`shrd*`/`str*` (SHRD-Graphs): half of a symmetric distance matrix
+  (`vertices` solves `n(n-1)/2 = word_count`) — note the numeric suffix in
+  these filenames is **not** the vertex count (e.g. `sym703` has 70
+  vertices, not 703); this was verified against every file before trusting
+  it (`vertices` solved cleanly as an integer for all 494 files, 0
+  inconsistent)
+* IEEE-Graphs (`R*`, `m*`, `zhou*`): full dense n×n distance matrix
+  (`vertices = sqrt(word_count)`) — here the filename-encoded size *does*
+  match `vertices` exactly, confirmed for all 22 files
+
+DCST solutions are indexed by *(dataset, degree bound)*, not just dataset
+— `spanningtree.org`'s table has up to 4 rows per file (one per degree
+bound 2-5), each with its own objective value, some marked `*optimal*`.
+`build_dcst_instances()` in `scripts/build_catalog.py` therefore emits one
+catalog instance per (file, degree bound) pair for the 119 SHRD-Graphs
+files that have legacy rows (472 instances), and one plain instance (no
+degree bound recorded) for the 22 IEEE-Graphs files, which have **no**
+legacy solution data at all — confirmed by reading `spanningtree.org`
+directly (its "Additional Instances" section only links the directory,
+never a per-instance table).
 
 ## Known gaps / things NOT migrated yet
 
-1. **Degree-Constrained Spanning Tree instances are not yet in
-   `catalog/instances.json`.** The 147 files under
-   `instances/spanning_tree/{SHRD,IEEE}-Graphs` use custom non-DIMACS
-   formats (classified as `other_txt`/`other` in Phase 1, not
-   `ascii_dimacs`/`binary_dimacs`), so `build_catalog.py` currently skips
-   them. `spanningtree.org`'s `tab:spanningtree` table (473 rows, columns
-   `File | Deg | Sol[fn:1]`) was still scraped into
-   `catalog/legacy-org-tables.json` and is ready to merge — a follow-up
-   needs a dedicated DCST parser (Phase 1-equivalent for this format)
-   before it can join the canonical catalog. Tracked as a TODO for the next
-   session; do not report DCST as "done."
-2. **149/653 graph instances have no legacy solution row**, and this is
+1. **149/653 graph instances have no legacy solution row**, and this is
    mostly *expected*, not a scraper bug:
    - `clique-complement-derived` (78) and `bhoslib-mis` (41): the legacy
      `.org` files only ever described these collections in prose ("Other

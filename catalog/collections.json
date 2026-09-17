@@ -98,5 +98,23 @@
     ],
     "instance_count": 66,
     "hosted": true
+  },
+  {
+    "id": "ieee-dcst",
+    "name": "IEEE Degree-Constrained Spanning Tree",
+    "problems": [
+      "degree-constrained-spanning-tree"
+    ],
+    "instance_count": 22,
+    "hosted": true
+  },
+  {
+    "id": "shrd-dcst",
+    "name": "SHRD Degree-Constrained Spanning Tree",
+    "problems": [
+      "degree-constrained-spanning-tree"
+    ],
+    "instance_count": 472,
+    "hosted": true
   }
 ]

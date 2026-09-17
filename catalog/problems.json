@@ -8,6 +8,15 @@
     ]
   },
   {
+    "id": "degree-constrained-spanning-tree",
+    "name": "Degree Constrained Spanning Tree",
+    "instance_count": 494,
+    "collections": [
+      "ieee-dcst",
+      "shrd-dcst"
+    ]
+  },
+  {
     "id": "fixed-set-coloring",
     "name": "Fixed Set Coloring",
     "instance_count": 30,

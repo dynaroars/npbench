@@ -228,6 +228,14 @@
     "instance_count": 2
   },
   {
+    "id": "crd",
+    "name": "crd",
+    "collections": [
+      "shrd-dcst"
+    ],
+    "instance_count": 160
+  },
+  {
     "id": "david",
     "name": "david",
     "collections": [
@@ -535,6 +543,102 @@
       "dimacs-color-coloring"
     ],
     "instance_count": 24
+  },
+  {
+    "id": "m050n1",
+    "name": "m050n1",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m050n2",
+    "name": "m050n2",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m050n3",
+    "name": "m050n3",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m100n1",
+    "name": "m100n1",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m100n2",
+    "name": "m100n2",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m100n3",
+    "name": "m100n3",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m200n1",
+    "name": "m200n1",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m200n2",
+    "name": "m200n2",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m200n3",
+    "name": "m200n3",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m300n1",
+    "name": "m300n1",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m400n1",
+    "name": "m400n1",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m500n1",
+    "name": "m500n1",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
   },
   {
     "id": "mann-a27",
@@ -873,6 +977,78 @@
     "instance_count": 18
   },
   {
+    "id": "r100n1",
+    "name": "R100n1",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "r100n2",
+    "name": "R100n2",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "r100n3",
+    "name": "R100n3",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "r200n1",
+    "name": "R200n1",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "r200n2",
+    "name": "R200n2",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "r200n3",
+    "name": "R200n3",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "r50n1",
+    "name": "R50n1",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "r50n2",
+    "name": "R50n2",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "r50n3",
+    "name": "R50n3",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
     "id": "san1000",
     "name": "san1000",
     "collections": [
@@ -929,6 +1105,30 @@
       "dimacs-color-coloring"
     ],
     "instance_count": 4
+  },
+  {
+    "id": "shrd",
+    "name": "shrd",
+    "collections": [
+      "shrd-dcst"
+    ],
+    "instance_count": 32
+  },
+  {
+    "id": "str",
+    "name": "str",
+    "collections": [
+      "shrd-dcst"
+    ],
+    "instance_count": 160
+  },
+  {
+    "id": "sym",
+    "name": "sym",
+    "collections": [
+      "shrd-dcst"
+    ],
+    "instance_count": 120
   },
   {
     "id": "wap01",
@@ -1017,5 +1217,13 @@
       "dimacs-color-coloring"
     ],
     "instance_count": 6
+  },
+  {
+    "id": "zhou-gen",
+    "name": "zhou-gen",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
   }
 ]

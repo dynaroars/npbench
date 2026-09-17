@@ -15,6 +15,9 @@ import re
 import sys
 import urllib.parse
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from parse_dcst import parse_dcst_file  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 GRAPH_EXTS = {".col", ".clq", ".mis", ".b"}
@@ -205,6 +208,148 @@ def normalize_legacy_solution(row_dict):
     return None
 
 
+COLLECTION_NAMES = {cid: cname for _, cid, cname, _ in DIR_RULES}
+
+
+def _register(collections, families, problems, collection_id, collection_name,
+               probs, family):
+    if collection_id not in collections:
+        collections[collection_id] = {
+            "id": collection_id,
+            "name": collection_name,
+            "problems": probs,
+            "instance_count": 0,
+            "hosted": True,
+        }
+    collections[collection_id]["instance_count"] += 1
+
+    if family not in families:
+        families[family] = {
+            "id": slugify(family),
+            "name": family,
+            "collections": [],
+            "instance_count": 0,
+        }
+    families[family]["instance_count"] += 1
+    if collection_id not in families[family]["collections"]:
+        families[family]["collections"].append(collection_id)
+
+    for p in probs:
+        if p not in problems:
+            problems[p] = {"id": p, "name": p.replace("-", " ").title(),
+                            "instance_count": 0, "collections": []}
+        problems[p]["instance_count"] += 1
+        if collection_id not in problems[p]["collections"]:
+            problems[p]["collections"].append(collection_id)
+
+
+DCST_FAMILY_PATTERNS = [
+    r"^crd", r"^sym", r"^shrd", r"^str",
+    r"^zhou-gen", r"^R\d+n\d+", r"^m\d+n\d+",
+]
+
+
+def guess_dcst_family(name):
+    for pat in DCST_FAMILY_PATTERNS:
+        m = re.match(pat, name)
+        if m:
+            return m.group(0)
+    return name
+
+
+def build_dcst_instances(current, legacy_index):
+    """Degree-Constrained Spanning Tree instances (custom dense-matrix /
+    coordinate formats, not DIMACS sparse-edge-list -- see
+    scripts/parse_dcst.py and reports/catalog-migration.md)."""
+    records = []
+    for entry in current:
+        rel = entry["path"]
+        if "instances/spanning_tree/" not in rel:
+            continue
+        filename = entry["filename"]
+
+        rule = match_dir_rule(rel)
+        if rule is None:
+            continue
+        _, collection_id, _, probs = rule
+        if collection_id not in ("shrd-dcst", "ieee-dcst"):
+            continue
+
+        abspath = os.path.join(ROOT, rel)
+        parsed = parse_dcst_file(abspath)
+        if parsed is None:
+            continue  # docs/generators: README, *.c, bestSolutions.txt, etc.
+
+        family = guess_dcst_family(filename)
+        graph = {
+            "vertices_declared": parsed["vertices"],
+            "edges_declared": (
+                parsed["vertices"] * (parsed["vertices"] - 1) // 2
+                if parsed["vertices"] else None
+            ),
+            "format_detail": parsed["format"],
+            "parse_consistent": parsed["consistent"],
+        }
+        fmt = {"name": "DCST-dense", "variant": parsed["format"], "encoding": "ascii"}
+        files_meta = {"path": rel, "sha256": entry["sha256"], "size_bytes": entry["size_bytes"]}
+        issues = list(entry.get("issues", []))
+        if not parsed["consistent"]:
+            issues.append("dcst_vertex_count_inconsistent")
+
+        legacy_rows = legacy_index.get(filename, [])
+        legacy_rows = [r for r in legacy_rows if r["source_org_file"] == "spanningtree.org"]
+
+        if not legacy_rows:
+            inst_id = slugify(collection_id, family, filename.replace(".", "-"))
+            records.append({
+                "id": inst_id, "name": filename, "filename": filename,
+                "problem": probs, "collection": collection_id, "family": family,
+                "graph": dict(graph, degree_bound=None), "format": fmt,
+                "files": files_meta, "issues": issues, "legacy_metadata": None,
+                "solution": {"legacy": None, "optimum": None, "lower_bound": None,
+                             "upper_bound": None, "status": "not_researched",
+                             "solution_source": None, "last_verified": None},
+                "tags": [],
+            })
+            continue
+
+        for legacy_metadata in legacy_rows:
+            row = legacy_metadata["row"]
+            deg_raw = row.get("Deg", "").strip()
+            sol_raw = row.get("Sol[fn:1]", "").strip()
+            try:
+                degree_bound = int(deg_raw)
+            except ValueError:
+                degree_bound = None
+            is_optimal = sol_raw.startswith("*") and sol_raw.endswith("*")
+            sol_num_match = re.search(r"-?\d+", sol_raw)
+            sol_value = int(sol_num_match.group(0)) if sol_num_match else None
+            legacy_solution = {
+                "column": "Sol[fn:1]", "raw": sol_raw, "value": sol_value,
+                "is_lower_bound": False,
+                "status": "historical-unverified-optimal" if is_optimal else "historical-unverified",
+            }
+            inst_id = slugify(collection_id, family, filename.replace(".", "-"),
+                               f"deg{degree_bound}" if degree_bound is not None else "deg-unknown")
+            records.append({
+                "id": inst_id, "name": f"{filename} (degree ≤ {degree_bound})",
+                "filename": filename,
+                "problem": probs, "collection": collection_id, "family": family,
+                "graph": dict(graph, degree_bound=degree_bound), "format": fmt,
+                "files": files_meta, "issues": issues,
+                "legacy_metadata": legacy_metadata,
+                "solution": {
+                    "legacy": legacy_solution, "optimum": None, "lower_bound": None,
+                    "upper_bound": None, "status": legacy_solution["status"],
+                    "solution_source": "legacy npbench table (uncited)",
+                    "last_verified": None,
+                },
+                "tags": [],
+            })
+
+    return records
+
+
 def main():
     with open(os.path.join(ROOT, "catalog", "current-instances.json")) as f:
         current = json.load(f)
@@ -299,35 +444,15 @@ def main():
             "tags": [],
         }
         instances.append(record)
+        _register(collections, families, problems, collection_id, collection_name,
+                   probs, family)
 
-        if collection_id not in collections:
-            collections[collection_id] = {
-                "id": collection_id,
-                "name": collection_name,
-                "problems": probs,
-                "instance_count": 0,
-                "hosted": True,
-            }
-        collections[collection_id]["instance_count"] += 1
-
-        if family not in families:
-            families[family] = {
-                "id": slugify(family),
-                "name": family,
-                "collections": [],
-                "instance_count": 0,
-            }
-        families[family]["instance_count"] += 1
-        if collection_id not in families[family]["collections"]:
-            families[family]["collections"].append(collection_id)
-
-        for p in probs:
-            if p not in problems:
-                problems[p] = {"id": p, "name": p.replace("-", " ").title(),
-                                "instance_count": 0, "collections": []}
-            problems[p]["instance_count"] += 1
-            if collection_id not in problems[p]["collections"]:
-                problems[p]["collections"].append(collection_id)
+    dcst_records = build_dcst_instances(current, legacy_index)
+    for record in dcst_records:
+        instances.append(record)
+        _register(collections, families, problems, record["collection"],
+                   COLLECTION_NAMES[record["collection"]], record["problem"],
+                   record["family"])
 
     with open(os.path.join(ROOT, "catalog", "instances.json"), "w") as f:
         json.dump(instances, f, indent=2)
