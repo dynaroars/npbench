@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dynaroars.github.io/npbench/search/sitemap.xml

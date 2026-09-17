@@ -1,0 +1,247 @@
+#!/usr/bin/env python3
+"""Task 27-30: generate static permalink pages for every instance,
+collection, problem, and family, from the canonical catalog. Plain
+server-renderable HTML (no JS required to see the content) so these are
+indexable, per TODO §27-30/§47 ("important instance metadata must exist
+in generated HTML").
+
+Output layout (mirrors the URL scheme sketched in TODO §27-30):
+    search/instance/<id>/index.html
+    search/collection/<id>/index.html
+    search/problem/<id>/index.html
+    search/family/<id>/index.html
+plus search/sitemap.xml and search/robots.txt.
+"""
+import html
+import json
+import os
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SEARCH_DIR = os.path.join(ROOT, "search")
+SITE_BASE = "https://dynaroars.github.io/npbench/search"  # best-known current deploy base
+
+
+def load(name):
+    with open(os.path.join(ROOT, "catalog", name)) as f:
+        return json.load(f)
+
+
+def esc(s):
+    return html.escape(str(s)) if s is not None else ""
+
+
+PAGE_HEAD = """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{description}">
+<link rel="canonical" href="{canonical}">
+<link rel="stylesheet" href="{css_path}assets/app.css">
+</head>
+<body>
+<header class="hero" style="padding:1.5rem 1rem;">
+  <p class="tagline"><a href="{root_path}index.html">&larr; Back to NPBench search</a></p>
+</header>
+<main style="display:block; max-width:900px;">
+"""
+
+PAGE_FOOT = """</main>
+<footer>
+  <p>Generated from <code>catalog/instances.json</code> —
+     see the <a href="https://github.com/dynaroars/npbench">NPBench repository</a>.</p>
+</footer>
+</body>
+</html>
+"""
+
+
+def write_page(path, title, description, canonical, depth, body):
+    css_path = "../" * depth
+    root_path = "../" * depth
+    content = (
+        PAGE_HEAD.format(title=esc(title), description=esc(description),
+                          canonical=canonical, css_path=css_path, root_path=root_path)
+        + body
+        + PAGE_FOOT
+    )
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w") as f:
+        f.write(content)
+
+
+def instance_page(inst, families_by_name, collections_by_id, family_id_by_name):
+    depth = 2  # search/instance/<id>/index.html -- relative to search/
+    root_rel = "../../"  # search/instance/<id>/ -> search/
+    repo_root_rel = "../../../"  # search/instance/<id>/ -> repo root (instances/ lives there)
+    graph = inst.get("graph", {})
+    sol = inst.get("solution", {}) or {}
+    legacy = sol.get("legacy")
+    file_rel = repo_root_rel + inst["files"]["path"]
+
+    rows = []
+    if graph.get("vertices_declared") is not None:
+        rows.append(("Vertices", graph["vertices_declared"]))
+    if graph.get("edges_declared") is not None:
+        rows.append(("Edges (declared)", graph["edges_declared"]))
+    if graph.get("unique_undirected_edges") is not None:
+        rows.append(("Unique undirected edges", graph["unique_undirected_edges"]))
+    if graph.get("self_loops"):
+        rows.append(("Self-loops", graph["self_loops"]))
+    if graph.get("degree_bound") is not None:
+        rows.append(("Degree bound", graph["degree_bound"]))
+    rows.append(("Format", f"{inst['format']['name']} ({inst['format']['variant']}, {inst['format']['encoding']})"))
+    family_id = family_id_by_name.get(inst["family"], inst["family"])
+    rows.append(("Collection", f'<a href="{root_rel}collection/{inst["collection"]}/index.html">{esc(inst["collection"])}</a>'))
+    rows.append(("Family", f'<a href="{root_rel}family/{esc(family_id)}/index.html">{esc(inst["family"])}</a>'))
+    for p in inst["problem"]:
+        rows.append(("Problem", f'<a href="{root_rel}problem/{p}/index.html">{esc(p)}</a>'))
+
+    key_facts = "\n".join(f"<tr><th>{esc(k)}</th><td>{v}</td></tr>" for k, v in rows)
+
+    solution_html = f"<p>Status: <strong>{esc(sol.get('status'))}</strong></p>"
+    if legacy:
+        solution_html += (
+            f"<p>Legacy value ({esc(legacy.get('column'))}): <code>{esc(legacy.get('raw'))}</code> "
+            f"&mdash; carried over from a prior NPBench table, <strong>not independently verified</strong>. "
+            f"See <code>TODO.md</code> §38.</p>"
+        )
+    else:
+        solution_html += "<p>No legacy or verified solution value recorded.</p>"
+
+    issues = inst.get("issues", [])
+    issues_html = (
+        "<ul>" + "".join(f"<li><code>{esc(i)}</code></li>" for i in issues) + "</ul>"
+        if issues else "<p>None recorded.</p>"
+    )
+
+    related = [i for i in families_by_name.get(inst["family"], []) if i["id"] != inst["id"]][:10]
+    related_html = (
+        "<ul>" + "".join(
+            f'<li><a href="../{r["id"]}/index.html">{esc(r["name"])}</a> ({esc(r["collection"])})</li>'
+            for r in related
+        ) + "</ul>"
+        if related else "<p>None.</p>"
+    )
+
+    body = f"""
+<h1>{esc(inst['name'])}</h1>
+<p>{esc(', '.join(inst['problem']))} &middot; {esc(inst['collection'])}</p>
+
+<h2>Key facts</h2>
+<table>{key_facts}</table>
+
+<h2>Downloads</h2>
+<p><a href="{file_rel}">Original file</a> ({inst['files']['size_bytes']} bytes)</p>
+
+<h2>Integrity</h2>
+<p>SHA-256: <code style="word-break:break-all;">{esc(inst['files']['sha256'])}</code></p>
+
+<h2>Known results</h2>
+{solution_html}
+
+<h2>Known issues</h2>
+{issues_html}
+
+<h2>Related instances (same family)</h2>
+{related_html}
+"""
+    title = f"{inst['name']} — {inst['problem'][0] if inst['problem'] else 'NPBench'} Benchmark | NPBench"
+    v = graph.get("vertices_declared")
+    e = graph.get("edges_declared")
+    description = (
+        f"{inst['name']} {', '.join(inst['problem'])} benchmark from {inst['collection']}"
+        + (f": {v} vertices, {e} edges." if v and e else ".")
+    )
+    canonical = f"{SITE_BASE}/instance/{inst['id']}/"
+    write_page(os.path.join(SEARCH_DIR, "instance", inst["id"], "index.html"),
+               title, description, canonical, depth, body)
+
+
+def listing_page(kind, item_id, item_name, instances, extra_note=""):
+    depth = 2
+    rows = "".join(
+        f'<tr><td><a href="../../instance/{i["id"]}/index.html">{esc(i["name"])}</a></td>'
+        f'<td>{esc(", ".join(i["problem"]))}</td>'
+        f'<td>{i.get("graph", {}).get("vertices_declared") or ""}</td>'
+        f'<td>{i.get("graph", {}).get("edges_declared") or ""}</td></tr>'
+        for i in instances[:2000]
+    )
+    body = f"""
+<h1>{esc(item_name)}</h1>
+<p>{len(instances)} instance(s). {extra_note}</p>
+<p><a href="../../index.html?{kind}={item_id}">Open in interactive search &rarr;</a></p>
+<table>
+<thead><tr><th>Instance</th><th>Problem</th><th>|V|</th><th>|E|</th></tr></thead>
+<tbody>{rows}</tbody>
+</table>
+"""
+    title = f"{item_name} | NPBench"
+    description = f"{len(instances)} NPBench instances in {item_name}."
+    canonical = f"{SITE_BASE}/{kind}/{item_id}/"
+    write_page(os.path.join(SEARCH_DIR, kind, item_id, "index.html"),
+               title, description, canonical, depth, body)
+
+
+def main():
+    instances = load("instances.json")
+    collections = load("collections.json")
+    problems = load("problems.json")
+    families = load("families.json")
+
+    families_by_name = {}
+    for inst in instances:
+        families_by_name.setdefault(inst["family"], []).append(inst)
+
+    collections_by_id = {c["id"]: c for c in collections}
+    family_id_by_name = {f["name"]: f["id"] for f in families}
+
+    for inst in instances:
+        instance_page(inst, families_by_name, collections_by_id, family_id_by_name)
+
+    by_collection = {}
+    by_problem = {}
+    by_family = {}
+    for inst in instances:
+        by_collection.setdefault(inst["collection"], []).append(inst)
+        for p in inst["problem"]:
+            by_problem.setdefault(p, []).append(inst)
+        by_family.setdefault(inst["family"], []).append(inst)
+
+    for c in collections:
+        listing_page("collection", c["id"], c["name"], by_collection.get(c["id"], []))
+    for p in problems:
+        listing_page("problem", p["id"], p["name"], by_problem.get(p["id"], []))
+    for fam in families:
+        listing_page("family", fam["id"], fam["name"], by_family.get(fam["name"], []))
+
+    # sitemap.xml + robots.txt
+    urls = [f"{SITE_BASE}/"]
+    urls += [f"{SITE_BASE}/instance/{i['id']}/" for i in instances]
+    urls += [f"{SITE_BASE}/collection/{c['id']}/" for c in collections]
+    urls += [f"{SITE_BASE}/problem/{p['id']}/" for p in problems]
+    urls += [f"{SITE_BASE}/family/{f['id']}/" for f in families]
+
+    sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
+               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for u in urls:
+        sitemap.append(f"  <url><loc>{esc(u)}</loc></url>")
+    sitemap.append("</urlset>")
+    with open(os.path.join(SEARCH_DIR, "sitemap.xml"), "w") as f:
+        f.write("\n".join(sitemap) + "\n")
+
+    with open(os.path.join(SEARCH_DIR, "robots.txt"), "w") as f:
+        f.write(f"User-agent: *\nAllow: /\nSitemap: {SITE_BASE}/sitemap.xml\n")
+
+    print(
+        f"Generated {len(instances)} instance pages, {len(collections)} collection pages, "
+        f"{len(problems)} problem pages, {len(families)} family pages, "
+        f"sitemap.xml ({len(urls)} urls), robots.txt.",
+        file=sys.stderr,
+    )
+
+
+if __name__ == "__main__":
+    main()

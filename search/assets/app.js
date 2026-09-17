@@ -109,7 +109,7 @@
       const tr = document.createElement("tr");
       const statusClass = (item.status || "not_researched").replace(/[^a-z0-9_-]/gi, "");
       tr.innerHTML = `
-        <td>${escapeHtml(item.name)}</td>
+        <td><a href="instance/${encodeURIComponent(item.id)}/index.html">${escapeHtml(item.name)}</a></td>
         <td>${item.problem.map(escapeHtml).join(", ")}</td>
         <td>${escapeHtml(item.collection)}</td>
         <td>${escapeHtml(item.family)}</td>
