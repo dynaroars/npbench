@@ -1,1 +1,136 @@
-[NP-Complete benchmark collections](https://dynaroars.github.io/npbench/): a collection of benchmarks (in DIMACS format) for various NP-Complete problems including graph coloring, maximum clique, vertex cover, and spanning trees.
+# NPBench
+
+**Curated benchmarks for NP-hard combinatorial optimization**
+
+Classic DIMACS benchmarks, modern challenge datasets, known solutions,
+provenance, and machine-readable metadata for classical and modern
+NP-hard graph/combinatorial optimization problems.
+
+Website: <https://dynaroars.github.io/npbench/> (legacy pages; a new
+generated search UI is in progress, see below)
+
+## What this is
+
+NPBench preserves and indexes benchmark instances for problems including:
+
+- Graph Coloring (and generalizations: fixed-set coloring, bandwidth
+  coloring, multicoloring)
+- Maximum Clique
+- Maximum Independent Set
+- Minimum Vertex Cover
+- Degree-Constrained Spanning Tree
+
+Its historical roots are the Second DIMACS Implementation Challenge
+(1992-93) and Michael Trick's COLOR02/03/04 collections, extended over
+the years with BHOSLIB/FRB instances and other supplementary sets. Some
+of the collections NPBench hosts have already outlived their original
+web homes (DIMACS/Trick/BHOSLIB hosts have gone dead and come back at
+different addresses more than once); part of NPBench's job is simply
+not letting that material disappear.
+
+NPBench is being modernized (see `TODO.md` for the in-progress plan) into
+a structured, searchable, verifiable archive rather than a set of
+hand-maintained HTML/org tables. This is in progress — some of what's
+below describes where the project is headed, not only where it is today.
+
+## By the numbers (current snapshot)
+
+- **895 files** (~615 MB) under `instances/`, hashed and inventoried in
+  `catalog/inventory.json`
+- **653 graph instances** migrated into the canonical catalog
+  (`catalog/instances.json`), across **11 collections**, **115 families**,
+  and **7** first-class problems
+- Degree-constrained spanning tree instances (147 files, custom format)
+  are inventoried and hashed but not yet migrated into the canonical
+  catalog — see `reports/catalog-migration.md`
+
+## Repository layout
+
+```text
+instances/          Original benchmark files (immutable archival bytes)
+catalog/            Machine-readable catalog: instances/collections/families/problems.json
+scripts/            Inventory, parsing, audit, catalog-build, and validation scripts
+reports/            Human-readable audit/scouting/reconciliation reports
+search/             Prototype static client-side search UI (not yet the deployed site)
+docs/, *.org, *.html   Legacy hand-maintained pages (being superseded by the catalog)
+```
+
+## Machine-readable metadata
+
+Everything under `catalog/` is generated, not hand-edited:
+
+```text
+catalog/inventory.json          every file: path, size, SHA-256
+catalog/current-instances.json  per-file structural audit (parsed V/E, issues)
+catalog/instances.json          canonical per-instance record (id, problem,
+                                 collection, family, graph stats, solution)
+catalog/collections.json        one record per benchmark collection
+catalog/families.json           one record per benchmark family
+catalog/problems.json           one record per first-class problem
+catalog/candidates.json         external collections scouted but not (yet)
+                                 imported, each tagged HOST/INDEX/SKIP/INVESTIGATE
+```
+
+Regenerate the catalog from source with:
+
+```bash
+python3 scripts/inventory.py
+python3 scripts/build_audit.py
+python3 scripts/scrape_legacy_org.py
+python3 scripts/build_catalog.py
+python3 scripts/build_search_index.py
+python3 scripts/validate_catalog.py
+```
+
+## Search (prototype)
+
+A dependency-free static search/filter UI over the catalog lives in
+`search/` (see `search/index.html`). It is not yet wired into the
+deployed website. Try it locally:
+
+```bash
+python3 -m http.server -d search 8000
+# open http://localhost:8000/
+```
+
+## Solution values
+
+Where a legacy NPBench table had a solution value for an instance, it's
+carried forward under `solution.legacy` in `catalog/instances.json` — but
+it is **not** presented as a current, proven optimum. `solution.status`
+distinguishes `historical-unverified`, `lower-bound-only-historical`,
+`unknown` (legacy table said "?"), and `not_researched`. Re-verifying
+these against current literature is future work (see `TODO.md` §38);
+please don't treat an old table value as settled.
+
+## Provenance and preservation policy
+
+- **Original benchmark bytes are immutable archival objects.** NPBench
+  does not silently "fix" malformed historical files; issues (self-loops,
+  duplicate edges, header/content mismatches, etc.) are recorded as
+  metadata instead — see `reports/audit.md`.
+- Where NPBench merely indexes an external, actively-maintained
+  collection (e.g. PACE challenges) rather than hosting a copy, that is
+  recorded explicitly (`HOST` vs `INDEX` vs `SKIP` in `catalog/candidates.json`).
+- Licensing on individual benchmark files is often unclear or
+  undocumented upstream; NPBench does not assume the repository's own
+  license extends to every historical dataset it preserves.
+
+## Contributing
+
+See `CONTRIBUTING.md`. Corrections to metadata, proposals for missing
+benchmark collections, improved bounds/optima with citations, and
+solution certificates are all welcome — please don't submit arbitrary
+generated benchmark dumps.
+
+## Citation
+
+See `CITATION.cff` for citing NPBench itself. Please also cite the
+original source of any specific benchmark you use — collection-level
+citation information will be added to `catalog/collections.json` as that
+work progresses.
+
+## Contact
+
+Maintained by [ThanhVu (Vu) Nguyen](https://nguyenthanhvuh.github.io) and
+[Thang Bui](http://cs.hbg.psu.edu/~bui).

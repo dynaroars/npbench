@@ -1,0 +1,24 @@
+name: Validate catalog
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Validate catalog schema, ids, and archived-original checksums
+        run: python3 scripts/validate_catalog.py
+      - name: Validate search index is in sync with the catalog
+        run: |
+          python3 scripts/build_search_index.py
+          git diff --exit-code -- search/assets/ || {
+            echo "::error::search/assets/*.json is out of date; run scripts/build_search_index.py and commit the result.";
+            exit 1;
+          }

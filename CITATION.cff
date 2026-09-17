@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: >-
+  If you use NPBench itself (its catalog, tooling, or curation), please
+  cite it as below. Please ALSO cite the original source of any specific
+  benchmark instance you use — see that instance's collection entry in
+  catalog/collections.json for upstream citation information. NPBench
+  preserves and indexes these benchmarks; it did not create them.
+type: software
+title: "NPBench: Curated Benchmarks for NP-hard Combinatorial Optimization"
+authors:
+  - family-names: Nguyen
+    given-names: ThanhVu
+  - family-names: Bui
+    given-names: Thang
+repository-code: "https://github.com/dynaroars/npbench"
+url: "https://dynaroars.github.io/npbench/"
+license: NOASSERTION
