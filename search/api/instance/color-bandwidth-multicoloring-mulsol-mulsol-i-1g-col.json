@@ -1,0 +1,43 @@
+{
+  "id": "color-bandwidth-multicoloring-mulsol-mulsol-i-1g-col",
+  "name": "mulsol.i.1g",
+  "filename": "mulsol.i.1g.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "mulsol",
+  "graph": {
+    "vertices_declared": 197,
+    "edges_declared": 3925,
+    "edge_records": 3925,
+    "unique_undirected_edges": 3925,
+    "self_loops": 0,
+    "max_vertex_id": 197
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/mulsol.i.1g.col",
+    "sha256": "7513a1abf7f767d58441cad01bd137a63382102f47c2cb6719fcf49be51bcc77",
+    "size_bytes": 34693
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

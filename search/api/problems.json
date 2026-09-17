@@ -2,7 +2,7 @@
   {
     "id": "bandwidth-coloring",
     "name": "Bandwidth Coloring",
-    "instance_count": 73,
+    "instance_count": 365,
     "collections": [
       "color-bandwidth-multicoloring"
     ]
@@ -66,7 +66,7 @@
   {
     "id": "multicoloring",
     "name": "Multicoloring",
-    "instance_count": 73,
+    "instance_count": 365,
     "collections": [
       "color-bandwidth-multicoloring"
     ]

@@ -1,0 +1,43 @@
+{
+  "id": "color-bandwidth-multicoloring-wap06-wap06g-col",
+  "name": "wap06g",
+  "filename": "wap06g.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "wap06",
+  "graph": {
+    "vertices_declared": 947,
+    "edges_declared": 43571,
+    "edge_records": 43571,
+    "unique_undirected_edges": 43571,
+    "self_loops": 0,
+    "max_vertex_id": 946
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/wap06g.col",
+    "sha256": "7c063d0afc1725d6a59915bb811feb875c297215eb0d29a4a778e335fa798ace",
+    "size_bytes": 482403
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

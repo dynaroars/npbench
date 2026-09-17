@@ -1,0 +1,43 @@
+{
+  "id": "color-bandwidth-multicoloring-zeroin-zeroin-i-1g-col",
+  "name": "zeroin.i.1g",
+  "filename": "zeroin.i.1g.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "zeroin",
+  "graph": {
+    "vertices_declared": 211,
+    "edges_declared": 4100,
+    "edge_records": 4100,
+    "unique_undirected_edges": 4100,
+    "self_loops": 0,
+    "max_vertex_id": 211
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/zeroin.i.1g.col",
+    "sha256": "19199f0a1b537611887fff6935a489fb55953e1314eb8f8ff7e27df9a0c17e1c",
+    "size_bytes": 36307
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

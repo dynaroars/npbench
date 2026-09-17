@@ -1,0 +1,43 @@
+{
+  "id": "color-bandwidth-multicoloring-le450-le450-25dg-col",
+  "name": "le450_25dg",
+  "filename": "le450_25dg.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "le450",
+  "graph": {
+    "vertices_declared": 450,
+    "edges_declared": 17425,
+    "edge_records": 17425,
+    "unique_undirected_edges": 17425,
+    "self_loops": 0,
+    "max_vertex_id": 450
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/le450_25dg.col",
+    "sha256": "543cf84a80a9bd699fb141e04cd1a2aaf7727284d229e544115f8a36322f8c9d",
+    "size_bytes": 170131
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

@@ -1,0 +1,45 @@
+{
+  "id": "color-bandwidth-multicoloring-games120-games120gb-col",
+  "name": "games120gb",
+  "filename": "games120gb.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "games120",
+  "graph": {
+    "vertices_declared": 120,
+    "edges_declared": 1276,
+    "edge_records": 1276,
+    "unique_undirected_edges": 638,
+    "self_loops": 0,
+    "max_vertex_id": 120
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/games120gb.col",
+    "sha256": "bb110875545398d7f40f6a7f4269985e9738de14b2076a088dd4b5bd65978468",
+    "size_bytes": 11536
+  },
+  "issues": [
+    "both_uv_and_vu_present"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

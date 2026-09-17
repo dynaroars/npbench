@@ -1,0 +1,43 @@
+{
+  "id": "color-bandwidth-multicoloring-fpsol2-fpsol2-i-2g-col",
+  "name": "fpsol2.i.2g",
+  "filename": "fpsol2.i.2g.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "fpsol2",
+  "graph": {
+    "vertices_declared": 451,
+    "edges_declared": 8691,
+    "edge_records": 8691,
+    "unique_undirected_edges": 8691,
+    "self_loops": 0,
+    "max_vertex_id": 451
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/fpsol2.i.2g.col",
+    "sha256": "00cebb64c544ce966bc67adbc51530becad2cd3d3e11fb8d0efa5219bc7d84ed",
+    "size_bytes": 80140
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

@@ -1,0 +1,48 @@
+{
+  "id": "color-bandwidth-multicoloring-homerg-homerg-col",
+  "name": "homerg",
+  "filename": "homerg.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "homerg",
+  "graph": {
+    "vertices_declared": 561,
+    "edges_declared": 3258,
+    "edge_records": 3258,
+    "unique_undirected_edges": 1628,
+    "self_loops": 2,
+    "max_vertex_id": 561
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/homerg.col",
+    "sha256": "a5fdea1c76623b8e06ba750ff8c08eb0ddcc16d9785fc0d125f26cee5c49e83a",
+    "size_bytes": 35964
+  },
+  "issues": [
+    "self_loops",
+    "both_uv_and_vu_present",
+    "duplicate_edge_records",
+    "declared_edges_disagree_with_unique_undirected"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

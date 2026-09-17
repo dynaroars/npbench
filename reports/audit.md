@@ -1,6 +1,6 @@
 # NPBench Phase 1 Audit Report
 
-Total files inventoried: 912
+Total files inventoried: 1204
 
 ## Notes on interpreting issues
 
@@ -12,7 +12,7 @@ Total files inventoried: 912
 
 | Kind | Count |
 |---|---|
-| ascii_dimacs | 389 |
+| ascii_dimacs | 681 |
 | binary_dimacs | 281 |
 | other | 179 |
 | other_txt | 36 |
@@ -23,14 +23,14 @@ Total files inventoried: 912
 | Issue | Count |
 |---|---|
 | nonstandard_p_prefixed_edge_lines | 78 |
-| self_loops | 46 |
-| declared_edges_disagree_with_unique_undirected | 36 |
-| both_uv_and_vu_present | 34 |
+| both_uv_and_vu_present | 72 |
+| self_loops | 48 |
+| declared_edges_disagree_with_unique_undirected | 42 |
 | declared_edges_is_2x_decoded_directed_count | 29 |
 | declared_edges_disagree_with_decoded | 23 |
 | binary_body_length_mismatch | 11 |
-| edge_record_count_mismatch | 5 |
-| duplicate_edge_records | 4 |
+| edge_record_count_mismatch | 9 |
+| duplicate_edge_records | 8 |
 
 ## Files with issues
 
@@ -544,6 +544,370 @@ Total files inventoried: 912
   - raw_duplicate_edge_records: 0
   - max_vertex_id: 90
 
+### `instances/coloring/bandwidth_multicolor/Instances_g/DSJC500.9g.col`
+
+- kind: `ascii_dimacs`
+- issues: edge_record_count_mismatch
+  - declared_vertices: 500
+  - declared_edges: 224874
+  - edge_records: 112437
+  - unique_undirected_edges: 112437
+  - self_loops: 0
+  - both_directions_present: 0
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 500
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/DSJC500.9gb.col`
+
+- kind: `ascii_dimacs`
+- issues: edge_record_count_mismatch
+  - declared_vertices: 500
+  - declared_edges: 224874
+  - edge_records: 112437
+  - unique_undirected_edges: 112437
+  - self_loops: 0
+  - both_directions_present: 0
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 500
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/abb313GPIAg.col`
+
+- kind: `ascii_dimacs`
+- issues: edge_record_count_mismatch, declared_edges_disagree_with_unique_undirected
+  - declared_vertices: 1557
+  - declared_edges: 53356
+  - edge_records: 46546
+  - unique_undirected_edges: 46546
+  - self_loops: 0
+  - both_directions_present: 0
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 1557
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/abb313GPIAgb.col`
+
+- kind: `ascii_dimacs`
+- issues: edge_record_count_mismatch, declared_edges_disagree_with_unique_undirected
+  - declared_vertices: 1557
+  - declared_edges: 53356
+  - edge_records: 46546
+  - unique_undirected_edges: 46546
+  - self_loops: 0
+  - both_directions_present: 0
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 1557
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/annag.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 138
+  - declared_edges: 986
+  - edge_records: 986
+  - unique_undirected_edges: 493
+  - self_loops: 0
+  - both_directions_present: 493
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 138
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/annagb.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 138
+  - declared_edges: 986
+  - edge_records: 986
+  - unique_undirected_edges: 493
+  - self_loops: 0
+  - both_directions_present: 493
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 138
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/ash331GPIAg.col`
+
+- kind: `ascii_dimacs`
+- issues: duplicate_edge_records, declared_edges_disagree_with_unique_undirected
+  - declared_vertices: 662
+  - declared_edges: 4185
+  - edge_records: 4185
+  - unique_undirected_edges: 4181
+  - self_loops: 0
+  - both_directions_present: 0
+  - raw_duplicate_edge_records: 4
+  - max_vertex_id: 662
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/ash331GPIAgb.col`
+
+- kind: `ascii_dimacs`
+- issues: duplicate_edge_records, declared_edges_disagree_with_unique_undirected
+  - declared_vertices: 662
+  - declared_edges: 4185
+  - edge_records: 4185
+  - unique_undirected_edges: 4181
+  - self_loops: 0
+  - both_directions_present: 0
+  - raw_duplicate_edge_records: 4
+  - max_vertex_id: 662
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/davidg.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 87
+  - declared_edges: 812
+  - edge_records: 812
+  - unique_undirected_edges: 406
+  - self_loops: 0
+  - both_directions_present: 406
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 87
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/davidgb.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 87
+  - declared_edges: 812
+  - edge_records: 812
+  - unique_undirected_edges: 406
+  - self_loops: 0
+  - both_directions_present: 406
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 87
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/games120g.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 120
+  - declared_edges: 1276
+  - edge_records: 1276
+  - unique_undirected_edges: 638
+  - self_loops: 0
+  - both_directions_present: 638
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 120
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/games120gb.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 120
+  - declared_edges: 1276
+  - edge_records: 1276
+  - unique_undirected_edges: 638
+  - self_loops: 0
+  - both_directions_present: 638
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 120
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/homerg.col`
+
+- kind: `ascii_dimacs`
+- issues: self_loops, both_uv_and_vu_present, duplicate_edge_records, declared_edges_disagree_with_unique_undirected
+  - declared_vertices: 561
+  - declared_edges: 3258
+  - edge_records: 3258
+  - unique_undirected_edges: 1628
+  - self_loops: 2
+  - both_directions_present: 1628
+  - raw_duplicate_edge_records: 1
+  - max_vertex_id: 561
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/homergb.col`
+
+- kind: `ascii_dimacs`
+- issues: self_loops, both_uv_and_vu_present, duplicate_edge_records, declared_edges_disagree_with_unique_undirected
+  - declared_vertices: 561
+  - declared_edges: 3258
+  - edge_records: 3258
+  - unique_undirected_edges: 1628
+  - self_loops: 2
+  - both_directions_present: 1628
+  - raw_duplicate_edge_records: 1
+  - max_vertex_id: 561
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/huckg.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 74
+  - declared_edges: 602
+  - edge_records: 602
+  - unique_undirected_edges: 301
+  - self_loops: 0
+  - both_directions_present: 301
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 74
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/huckgb.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 74
+  - declared_edges: 602
+  - edge_records: 602
+  - unique_undirected_edges: 301
+  - self_loops: 0
+  - both_directions_present: 301
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 74
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/jeang.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 80
+  - declared_edges: 508
+  - edge_records: 508
+  - unique_undirected_edges: 254
+  - self_loops: 0
+  - both_directions_present: 254
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 80
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/jeangb.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 80
+  - declared_edges: 508
+  - edge_records: 508
+  - unique_undirected_edges: 254
+  - self_loops: 0
+  - both_directions_present: 254
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 80
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/miles1000g.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 128
+  - declared_edges: 6432
+  - edge_records: 6432
+  - unique_undirected_edges: 3216
+  - self_loops: 0
+  - both_directions_present: 3216
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 128
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/miles1000gb.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 128
+  - declared_edges: 6432
+  - edge_records: 6432
+  - unique_undirected_edges: 3216
+  - self_loops: 0
+  - both_directions_present: 3216
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 128
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/miles1500g.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 128
+  - declared_edges: 10396
+  - edge_records: 10396
+  - unique_undirected_edges: 5198
+  - self_loops: 0
+  - both_directions_present: 5198
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 128
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/miles1500gb.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 128
+  - declared_edges: 10396
+  - edge_records: 10396
+  - unique_undirected_edges: 5198
+  - self_loops: 0
+  - both_directions_present: 5198
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 128
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/miles250g.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 128
+  - declared_edges: 774
+  - edge_records: 774
+  - unique_undirected_edges: 387
+  - self_loops: 0
+  - both_directions_present: 387
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 128
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/miles250gb.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 128
+  - declared_edges: 774
+  - edge_records: 774
+  - unique_undirected_edges: 387
+  - self_loops: 0
+  - both_directions_present: 387
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 128
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/miles500g.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 128
+  - declared_edges: 2340
+  - edge_records: 2340
+  - unique_undirected_edges: 1170
+  - self_loops: 0
+  - both_directions_present: 1170
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 128
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/miles500gb.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 128
+  - declared_edges: 2340
+  - edge_records: 2340
+  - unique_undirected_edges: 1170
+  - self_loops: 0
+  - both_directions_present: 1170
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 128
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/miles750g.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 128
+  - declared_edges: 4226
+  - edge_records: 4226
+  - unique_undirected_edges: 2113
+  - self_loops: 0
+  - both_directions_present: 2113
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 128
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/miles750gb.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 128
+  - declared_edges: 4226
+  - edge_records: 4226
+  - unique_undirected_edges: 2113
+  - self_loops: 0
+  - both_directions_present: 2113
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 128
+
 ### `instances/coloring/bandwidth_multicolor/Instances_g/queen10_10g.col`
 
 - kind: `ascii_dimacs`
@@ -621,6 +985,214 @@ Total files inventoried: 912
   - both_directions_present: 2596
   - raw_duplicate_edge_records: 0
   - max_vertex_id: 144
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/queen13_13g.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 169
+  - declared_edges: 6656
+  - edge_records: 6656
+  - unique_undirected_edges: 3328
+  - self_loops: 0
+  - both_directions_present: 3328
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 169
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/queen13_13gb.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 169
+  - declared_edges: 6656
+  - edge_records: 6656
+  - unique_undirected_edges: 3328
+  - self_loops: 0
+  - both_directions_present: 3328
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 169
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/queen14_14g.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 196
+  - declared_edges: 8372
+  - edge_records: 8372
+  - unique_undirected_edges: 4186
+  - self_loops: 0
+  - both_directions_present: 4186
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 196
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/queen14_14gb.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 196
+  - declared_edges: 8372
+  - edge_records: 8372
+  - unique_undirected_edges: 4186
+  - self_loops: 0
+  - both_directions_present: 4186
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 196
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/queen15_15g.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 225
+  - declared_edges: 10360
+  - edge_records: 10360
+  - unique_undirected_edges: 5180
+  - self_loops: 0
+  - both_directions_present: 5180
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 225
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/queen15_15gb.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 225
+  - declared_edges: 10360
+  - edge_records: 10360
+  - unique_undirected_edges: 5180
+  - self_loops: 0
+  - both_directions_present: 5180
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 225
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/queen16_16g.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 256
+  - declared_edges: 12640
+  - edge_records: 12640
+  - unique_undirected_edges: 6320
+  - self_loops: 0
+  - both_directions_present: 6320
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 256
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/queen16_16gb.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 256
+  - declared_edges: 12640
+  - edge_records: 12640
+  - unique_undirected_edges: 6320
+  - self_loops: 0
+  - both_directions_present: 6320
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 256
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/queen5_5g.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 25
+  - declared_edges: 320
+  - edge_records: 320
+  - unique_undirected_edges: 160
+  - self_loops: 0
+  - both_directions_present: 160
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 25
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/queen5_5gb.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 25
+  - declared_edges: 320
+  - edge_records: 320
+  - unique_undirected_edges: 160
+  - self_loops: 0
+  - both_directions_present: 160
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 25
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/queen6_6g.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 36
+  - declared_edges: 580
+  - edge_records: 580
+  - unique_undirected_edges: 290
+  - self_loops: 0
+  - both_directions_present: 290
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 36
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/queen6_6gb.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 36
+  - declared_edges: 580
+  - edge_records: 580
+  - unique_undirected_edges: 290
+  - self_loops: 0
+  - both_directions_present: 290
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 36
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/queen7_7g.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 49
+  - declared_edges: 952
+  - edge_records: 952
+  - unique_undirected_edges: 476
+  - self_loops: 0
+  - both_directions_present: 476
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 49
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/queen7_7gb.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 49
+  - declared_edges: 952
+  - edge_records: 952
+  - unique_undirected_edges: 476
+  - self_loops: 0
+  - both_directions_present: 476
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 49
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/queen8_12g.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 96
+  - declared_edges: 2736
+  - edge_records: 2736
+  - unique_undirected_edges: 1368
+  - self_loops: 0
+  - both_directions_present: 1368
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 96
+
+### `instances/coloring/bandwidth_multicolor/Instances_g/queen8_12gb.col`
+
+- kind: `ascii_dimacs`
+- issues: both_uv_and_vu_present
+  - declared_vertices: 96
+  - declared_edges: 2736
+  - edge_records: 2736
+  - unique_undirected_edges: 1368
+  - self_loops: 0
+  - both_directions_present: 1368
+  - raw_duplicate_edge_records: 0
+  - max_vertex_id: 96
 
 ### `instances/coloring/bandwidth_multicolor/Instances_g/queen8_8g.col`
 

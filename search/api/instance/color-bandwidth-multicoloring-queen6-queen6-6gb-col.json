@@ -1,0 +1,45 @@
+{
+  "id": "color-bandwidth-multicoloring-queen6-queen6-6gb-col",
+  "name": "queen6_6gb",
+  "filename": "queen6_6gb.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "queen6",
+  "graph": {
+    "vertices_declared": 36,
+    "edges_declared": 580,
+    "edge_records": 580,
+    "unique_undirected_edges": 290,
+    "self_loops": 0,
+    "max_vertex_id": 36
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/queen6_6gb.col",
+    "sha256": "2df41a080db0560d9f1e0e427d4eed9db0984797519584fdefada9b4726978b1",
+    "size_bytes": 4803
+  },
+  "issues": [
+    "both_uv_and_vu_present"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

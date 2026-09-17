@@ -1,0 +1,43 @@
+{
+  "id": "color-bandwidth-multicoloring-myciel3-myciel3g-col",
+  "name": "myciel3g",
+  "filename": "myciel3g.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "myciel3",
+  "graph": {
+    "vertices_declared": 11,
+    "edges_declared": 20,
+    "edge_records": 20,
+    "unique_undirected_edges": 20,
+    "self_loops": 0,
+    "max_vertex_id": 11
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/myciel3g.col",
+    "sha256": "2a9136c01a437a1bc2c3d3f028d7007d107ddad46ba6ce080ad2ccb5f5fb8499",
+    "size_bytes": 419
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

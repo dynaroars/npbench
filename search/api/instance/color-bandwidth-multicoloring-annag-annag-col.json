@@ -1,0 +1,45 @@
+{
+  "id": "color-bandwidth-multicoloring-annag-annag-col",
+  "name": "annag",
+  "filename": "annag.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "annag",
+  "graph": {
+    "vertices_declared": 138,
+    "edges_declared": 986,
+    "edge_records": 986,
+    "unique_undirected_edges": 493,
+    "self_loops": 0,
+    "max_vertex_id": 138
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/annag.col",
+    "sha256": "4bcfb4fe0804e128e975b2242b70a3efccc96217268072d75d52fa998ba4eda8",
+    "size_bytes": 9493
+  },
+  "issues": [
+    "both_uv_and_vu_present"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

@@ -1,0 +1,43 @@
+{
+  "id": "color-bandwidth-multicoloring-school1-school1-nshg-col",
+  "name": "school1_nshg",
+  "filename": "school1_nshg.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "school1",
+  "graph": {
+    "vertices_declared": 352,
+    "edges_declared": 14612,
+    "edge_records": 14612,
+    "unique_undirected_edges": 14612,
+    "self_loops": 0,
+    "max_vertex_id": 352
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/school1_nshg.col",
+    "sha256": "853b3df9be2ec458d8f725732eb1f09be255d50945b685894098d55ed56ecc89",
+    "size_bytes": 140206
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

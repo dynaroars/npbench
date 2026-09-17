@@ -1,0 +1,43 @@
+{
+  "id": "color-bandwidth-multicoloring-inithx-inithx-i-3gb-col",
+  "name": "inithx.i.3gb",
+  "filename": "inithx.i.3gb.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "inithx",
+  "graph": {
+    "vertices_declared": 621,
+    "edges_declared": 13969,
+    "edge_records": 13969,
+    "unique_undirected_edges": 13969,
+    "self_loops": 0,
+    "max_vertex_id": 621
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/inithx.i.3gb.col",
+    "sha256": "1ec21014114acdf4e8295e2c5d6bf73fcb26e8523c069d12b849316d34e6ef4c",
+    "size_bytes": 127755
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

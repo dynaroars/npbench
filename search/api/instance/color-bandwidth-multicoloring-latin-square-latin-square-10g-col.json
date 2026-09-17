@@ -1,0 +1,43 @@
+{
+  "id": "color-bandwidth-multicoloring-latin-square-latin-square-10g-col",
+  "name": "latin_square_10g",
+  "filename": "latin_square_10g.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "latin_square",
+  "graph": {
+    "vertices_declared": 900,
+    "edges_declared": 307350,
+    "edge_records": 307350,
+    "unique_undirected_edges": 307350,
+    "self_loops": 0,
+    "max_vertex_id": 900
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/latin_square_10g.col",
+    "sha256": "5fe09b25101716ff0337555d63507a72caeb08a297f64ff142b2d5be5604a0b4",
+    "size_bytes": 3006962
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

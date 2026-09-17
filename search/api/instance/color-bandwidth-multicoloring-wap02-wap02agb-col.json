@@ -1,0 +1,43 @@
+{
+  "id": "color-bandwidth-multicoloring-wap02-wap02agb-col",
+  "name": "wap02agb",
+  "filename": "wap02agb.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "wap02",
+  "graph": {
+    "vertices_declared": 2464,
+    "edges_declared": 111742,
+    "edge_records": 111742,
+    "unique_undirected_edges": 111742,
+    "self_loops": 0,
+    "max_vertex_id": 2464
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/wap02agb.col",
+    "sha256": "7ed211eb709a59dc40f376bff853afbb3c77196ab93b3c50fdf898aacd4fe93e",
+    "size_bytes": 1307809
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

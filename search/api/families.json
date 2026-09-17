@@ -3,81 +3,91 @@
     "id": "1-fullins",
     "name": "1-FullIns",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 6
+    "instance_count": 12
   },
   {
     "id": "1-insertions",
     "name": "1-Insertions",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 6
+    "instance_count": 12
   },
   {
     "id": "2-fullins",
     "name": "2-FullIns",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 6
+    "instance_count": 12
   },
   {
     "id": "2-insertions",
     "name": "2-Insertions",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 6
+    "instance_count": 12
   },
   {
     "id": "3-fullins",
     "name": "3-FullIns",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 6
+    "instance_count": 12
   },
   {
     "id": "3-insertions",
     "name": "3-Insertions",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 6
+    "instance_count": 12
   },
   {
     "id": "4-fullins",
     "name": "4-FullIns",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 6
+    "instance_count": 12
   },
   {
     "id": "4-insertions",
     "name": "4-Insertions",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 4
+    "instance_count": 8
   },
   {
     "id": "5-fullins",
     "name": "5-FullIns",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 4
+    "instance_count": 8
   },
   {
     "id": "abb313gpia",
     "name": "abb313GPIA",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 2
+    "instance_count": 4
   },
   {
     "id": "anna",
@@ -88,28 +98,47 @@
     "instance_count": 2
   },
   {
+    "id": "annag",
+    "name": "annag",
+    "collections": [
+      "color-bandwidth-multicoloring"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "annagb",
+    "name": "annagb",
+    "collections": [
+      "color-bandwidth-multicoloring"
+    ],
+    "instance_count": 1
+  },
+  {
     "id": "ash331gpia",
     "name": "ash331GPIA",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 2
+    "instance_count": 4
   },
   {
     "id": "ash608gpia",
     "name": "ash608GPIA",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 2
+    "instance_count": 4
   },
   {
     "id": "ash958gpia",
     "name": "ash958GPIA",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 2
+    "instance_count": 4
   },
   {
     "id": "brock200",
@@ -246,13 +275,30 @@
     "instance_count": 2
   },
   {
+    "id": "davidg",
+    "name": "davidg",
+    "collections": [
+      "color-bandwidth-multicoloring"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "davidgb",
+    "name": "davidgb",
+    "collections": [
+      "color-bandwidth-multicoloring"
+    ],
+    "instance_count": 1
+  },
+  {
     "id": "dsjc1000",
     "name": "DSJC1000",
     "collections": [
       "color-additional-cliques",
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 8
+    "instance_count": 14
   },
   {
     "id": "dsjc125",
@@ -267,26 +313,29 @@
     "id": "dsjc250",
     "name": "DSJC250",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 6
+    "instance_count": 12
   },
   {
     "id": "dsjc500",
     "name": "DSJC500",
     "collections": [
       "color-additional-cliques",
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 8
+    "instance_count": 14
   },
   {
     "id": "dsjr500",
     "name": "DSJR500",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 6
+    "instance_count": 12
   },
   {
     "id": "flat",
@@ -300,9 +349,10 @@
     "id": "fpsol2",
     "name": "fpsol2",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 6
+    "instance_count": 12
   },
   {
     "id": "frb100",
@@ -381,9 +431,10 @@
     "id": "games120",
     "name": "games120",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 2
+    "instance_count": 4
   },
   {
     "id": "gen200",
@@ -452,6 +503,22 @@
     "instance_count": 2
   },
   {
+    "id": "homerg",
+    "name": "homerg",
+    "collections": [
+      "color-bandwidth-multicoloring"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "homergb",
+    "name": "homergb",
+    "collections": [
+      "color-bandwidth-multicoloring"
+    ],
+    "instance_count": 1
+  },
+  {
     "id": "huck",
     "name": "huck",
     "collections": [
@@ -460,12 +527,29 @@
     "instance_count": 2
   },
   {
+    "id": "huckg",
+    "name": "huckg",
+    "collections": [
+      "color-bandwidth-multicoloring"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "huckgb",
+    "name": "huckgb",
+    "collections": [
+      "color-bandwidth-multicoloring"
+    ],
+    "instance_count": 1
+  },
+  {
     "id": "inithx",
     "name": "inithx",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 6
+    "instance_count": 12
   },
   {
     "id": "jean",
@@ -474,6 +558,22 @@
       "dimacs-color-coloring"
     ],
     "instance_count": 2
+  },
+  {
+    "id": "jeang",
+    "name": "jeang",
+    "collections": [
+      "color-bandwidth-multicoloring"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "jeangb",
+    "name": "jeangb",
+    "collections": [
+      "color-bandwidth-multicoloring"
+    ],
+    "instance_count": 1
   },
   {
     "id": "johnson16",
@@ -542,17 +642,19 @@
     "id": "latin-square",
     "name": "latin_square",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 2
+    "instance_count": 4
   },
   {
     "id": "le450",
     "name": "le450",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 24
+    "instance_count": 48
   },
   {
     "id": "m050n1",
@@ -697,73 +799,82 @@
     "id": "miles1000",
     "name": "miles1000",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 2
+    "instance_count": 4
   },
   {
     "id": "miles1500",
     "name": "miles1500",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 2
+    "instance_count": 4
   },
   {
     "id": "miles250",
     "name": "miles250",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 2
+    "instance_count": 4
   },
   {
     "id": "miles500",
     "name": "miles500",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 2
+    "instance_count": 4
   },
   {
     "id": "miles750",
     "name": "miles750",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 2
+    "instance_count": 4
   },
   {
     "id": "mug",
     "name": "mug",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 8
+    "instance_count": 16
   },
   {
     "id": "mulsol",
     "name": "mulsol",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 10
+    "instance_count": 20
   },
   {
     "id": "myciel3",
     "name": "myciel3",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 2
+    "instance_count": 4
   },
   {
     "id": "myciel4",
     "name": "myciel4",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 2
+    "instance_count": 4
   },
   {
     "id": "myciel5",
@@ -849,9 +960,10 @@
     "id": "qg-order",
     "name": "qg.order",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 8
+    "instance_count": 16
   },
   {
     "id": "queen10",
@@ -884,57 +996,64 @@
     "id": "queen13",
     "name": "queen13",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 2
+    "instance_count": 4
   },
   {
     "id": "queen14",
     "name": "queen14",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 2
+    "instance_count": 4
   },
   {
     "id": "queen15",
     "name": "queen15",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 2
+    "instance_count": 4
   },
   {
     "id": "queen16",
     "name": "queen16",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 2
+    "instance_count": 4
   },
   {
     "id": "queen5",
     "name": "queen5",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 2
+    "instance_count": 4
   },
   {
     "id": "queen6",
     "name": "queen6",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 2
+    "instance_count": 4
   },
   {
     "id": "queen7",
     "name": "queen7",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 2
+    "instance_count": 4
   },
   {
     "id": "queen8",
@@ -943,7 +1062,7 @@
       "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 6
+    "instance_count": 8
   },
   {
     "id": "queen9",
@@ -958,17 +1077,19 @@
     "id": "qwhdec",
     "name": "qwhdec",
     "collections": [
+      "color-bandwidth-multicoloring",
       "color-fixed-set-coloring"
     ],
-    "instance_count": 15
+    "instance_count": 45
   },
   {
     "id": "qwhopt",
     "name": "qwhopt",
     "collections": [
+      "color-bandwidth-multicoloring",
       "color-fixed-set-coloring"
     ],
-    "instance_count": 15
+    "instance_count": 45
   },
   {
     "id": "r",
@@ -1113,9 +1234,10 @@
     "id": "school1",
     "name": "school1",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 4
+    "instance_count": 8
   },
   {
     "id": "shrd",
@@ -1145,89 +1267,99 @@
     "id": "wap01",
     "name": "wap01",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring",
       "coloring-unknown-provenance"
     ],
-    "instance_count": 4
+    "instance_count": 8
   },
   {
     "id": "wap02",
     "name": "wap02",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring",
       "coloring-unknown-provenance"
     ],
-    "instance_count": 4
+    "instance_count": 8
   },
   {
     "id": "wap03",
     "name": "wap03",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring",
       "coloring-unknown-provenance"
     ],
-    "instance_count": 4
+    "instance_count": 8
   },
   {
     "id": "wap04",
     "name": "wap04",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring",
       "coloring-unknown-provenance"
     ],
-    "instance_count": 4
+    "instance_count": 8
   },
   {
     "id": "wap05",
     "name": "wap05",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring",
       "coloring-unknown-provenance"
     ],
-    "instance_count": 4
+    "instance_count": 8
   },
   {
     "id": "wap06",
     "name": "wap06",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring",
       "coloring-unknown-provenance"
     ],
-    "instance_count": 4
+    "instance_count": 8
   },
   {
     "id": "wap07",
     "name": "wap07",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring",
       "coloring-unknown-provenance"
     ],
-    "instance_count": 4
+    "instance_count": 8
   },
   {
     "id": "wap08",
     "name": "wap08",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring",
       "coloring-unknown-provenance"
     ],
-    "instance_count": 4
+    "instance_count": 8
   },
   {
     "id": "will199gpia",
     "name": "will199GPIA",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 2
+    "instance_count": 4
   },
   {
     "id": "zeroin",
     "name": "zeroin",
     "collections": [
+      "color-bandwidth-multicoloring",
       "dimacs-color-coloring"
     ],
-    "instance_count": 6
+    "instance_count": 12
   },
   {
     "id": "zhou-gen",

@@ -1,0 +1,43 @@
+{
+  "id": "color-bandwidth-multicoloring-qg-order-qg-order100g-col",
+  "name": "qg.order100g",
+  "filename": "qg.order100g.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "qg.order",
+  "graph": {
+    "vertices_declared": 10000,
+    "edges_declared": 990000,
+    "edge_records": 990000,
+    "unique_undirected_edges": 990000,
+    "self_loops": 0,
+    "max_vertex_id": 10000
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/qg.order100g.col",
+    "sha256": "07613c589256b62d00805f82c198f3e55ec23acea67b567d645d328a2626d820",
+    "size_bytes": 11750409
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

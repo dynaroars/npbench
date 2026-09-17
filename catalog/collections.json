@@ -52,7 +52,7 @@
       "bandwidth-coloring",
       "multicoloring"
     ],
-    "instance_count": 73,
+    "instance_count": 365,
     "hosted": true,
     "citation": "M. Trick's COLOR02/03/04 collections (CP2002 / ISMP2003 / Discrete Applied Mathematics 2004).",
     "source_url": "https://mat.tepper.cmu.edu/COLOR02/"

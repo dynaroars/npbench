@@ -1,0 +1,45 @@
+{
+  "id": "color-bandwidth-multicoloring-miles500-miles500gb-col",
+  "name": "miles500gb",
+  "filename": "miles500gb.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "miles500",
+  "graph": {
+    "vertices_declared": 128,
+    "edges_declared": 2340,
+    "edge_records": 2340,
+    "unique_undirected_edges": 1170,
+    "self_loops": 0,
+    "max_vertex_id": 128
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/miles500gb.col",
+    "sha256": "d5c3dc466a37e4ba141e747f240f21ef76b28fd0588812f6f4eb91477a268e1a",
+    "size_bytes": 20723
+  },
+  "issues": [
+    "both_uv_and_vu_present"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

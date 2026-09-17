@@ -1,0 +1,43 @@
+{
+  "id": "color-bandwidth-multicoloring-dsjr500-dsjr500-1gb-col",
+  "name": "DSJR500.1gb",
+  "filename": "DSJR500.1gb.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "DSJR500",
+  "graph": {
+    "vertices_declared": 500,
+    "edges_declared": 3555,
+    "edge_records": 3555,
+    "unique_undirected_edges": 3555,
+    "self_loops": 0,
+    "max_vertex_id": 500
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/DSJR500.1gb.col",
+    "sha256": "1dfa486b97a12461e0e4985c756918cab59dd4b0febc750c558d5729f4def428",
+    "size_bytes": 38932
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

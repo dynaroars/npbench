@@ -1,0 +1,43 @@
+{
+  "id": "color-bandwidth-multicoloring-mug-mug88-25g-col",
+  "name": "mug88_25g",
+  "filename": "mug88_25g.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "mug",
+  "graph": {
+    "vertices_declared": 88,
+    "edges_declared": 146,
+    "edge_records": 146,
+    "unique_undirected_edges": 146,
+    "self_loops": 0,
+    "max_vertex_id": 88
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/mug88_25g.col",
+    "sha256": "9e54fdb74f391c346f098879d2aef2ac8659863769e585a121c8d497203df47b",
+    "size_bytes": 1834
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

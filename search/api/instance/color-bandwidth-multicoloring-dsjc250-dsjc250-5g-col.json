@@ -1,0 +1,43 @@
+{
+  "id": "color-bandwidth-multicoloring-dsjc250-dsjc250-5g-col",
+  "name": "DSJC250.5g",
+  "filename": "DSJC250.5g.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "DSJC250",
+  "graph": {
+    "vertices_declared": 250,
+    "edges_declared": 15668,
+    "edge_records": 15668,
+    "unique_undirected_edges": 15668,
+    "self_loops": 0,
+    "max_vertex_id": 250
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/DSJC250.5g.col",
+    "sha256": "8ee2734b1c1dca1b6f461cd5847b5f72c17f129e1646c176e6fb990fd3f64709",
+    "size_bytes": 145477
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

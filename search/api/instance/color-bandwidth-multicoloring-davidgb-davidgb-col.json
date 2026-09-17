@@ -1,0 +1,45 @@
+{
+  "id": "color-bandwidth-multicoloring-davidgb-davidgb-col",
+  "name": "davidgb",
+  "filename": "davidgb.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "davidgb",
+  "graph": {
+    "vertices_declared": 87,
+    "edges_declared": 812,
+    "edge_records": 812,
+    "unique_undirected_edges": 406,
+    "self_loops": 0,
+    "max_vertex_id": 87
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/davidgb.col",
+    "sha256": "42575b16c026817d70161c90fc1629289d801198c4f80f25f06591dfd078752e",
+    "size_bytes": 7112
+  },
+  "issues": [
+    "both_uv_and_vu_present"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

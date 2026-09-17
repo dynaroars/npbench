@@ -1,0 +1,48 @@
+{
+  "id": "color-bandwidth-multicoloring-homergb-homergb-col",
+  "name": "homergb",
+  "filename": "homergb.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "homergb",
+  "graph": {
+    "vertices_declared": 561,
+    "edges_declared": 3258,
+    "edge_records": 3258,
+    "unique_undirected_edges": 1628,
+    "self_loops": 2,
+    "max_vertex_id": 561
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/homergb.col",
+    "sha256": "3705061b71ceeef21f86a22ba557dd31971b57b99204d613ba59daf5123d4d9b",
+    "size_bytes": 36290
+  },
+  "issues": [
+    "self_loops",
+    "both_uv_and_vu_present",
+    "duplicate_edge_records",
+    "declared_edges_disagree_with_unique_undirected"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

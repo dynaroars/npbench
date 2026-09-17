@@ -1,0 +1,46 @@
+{
+  "id": "color-bandwidth-multicoloring-abb313gpia-abb313gpiagb-col",
+  "name": "abb313GPIAgb",
+  "filename": "abb313GPIAgb.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "abb313GPIA",
+  "graph": {
+    "vertices_declared": 1557,
+    "edges_declared": 53356,
+    "edge_records": 46546,
+    "unique_undirected_edges": 46546,
+    "self_loops": 0,
+    "max_vertex_id": 1557
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/abb313GPIAgb.col",
+    "sha256": "34c08e013681c5ec67efde877e16de896bd61caa37fb104699ebcfa34ae36bdc",
+    "size_bytes": 555986
+  },
+  "issues": [
+    "edge_record_count_mismatch",
+    "declared_edges_disagree_with_unique_undirected"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

@@ -1,0 +1,43 @@
+{
+  "id": "color-bandwidth-multicoloring-3-fullins-3-fullins-5g-col",
+  "name": "3-FullIns_5g",
+  "filename": "3-FullIns_5g.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "3-FullIns",
+  "graph": {
+    "vertices_declared": 2030,
+    "edges_declared": 33751,
+    "edge_records": 33751,
+    "unique_undirected_edges": 33751,
+    "self_loops": 0,
+    "max_vertex_id": 2030
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/3-FullIns_5g.col",
+    "sha256": "4c756d24f1ffb80f47835ed3d01567415dec6297af51b84babff65bd4a6a436e",
+    "size_bytes": 383308
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

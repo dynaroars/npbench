@@ -1,0 +1,43 @@
+{
+  "id": "color-bandwidth-multicoloring-ash958gpia-ash958gpiag-col",
+  "name": "ash958GPIAg",
+  "filename": "ash958GPIAg.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "ash958GPIA",
+  "graph": {
+    "vertices_declared": 1916,
+    "edges_declared": 12506,
+    "edge_records": 12506,
+    "unique_undirected_edges": 12506,
+    "self_loops": 0,
+    "max_vertex_id": 1916
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/ash958GPIAg.col",
+    "sha256": "c7eeca080f76a4f653e28e96a9abaf67fb79c1e70bcd5f2beeafb2b058c8f64d",
+    "size_bytes": 164798
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

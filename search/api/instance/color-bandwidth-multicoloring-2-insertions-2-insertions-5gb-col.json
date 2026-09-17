@@ -1,0 +1,43 @@
+{
+  "id": "color-bandwidth-multicoloring-2-insertions-2-insertions-5gb-col",
+  "name": "2-Insertions_5gb",
+  "filename": "2-Insertions_5gb.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "2-Insertions",
+  "graph": {
+    "vertices_declared": 597,
+    "edges_declared": 3936,
+    "edge_records": 3936,
+    "unique_undirected_edges": 3936,
+    "self_loops": 0,
+    "max_vertex_id": 597
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/2-Insertions_5gb.col",
+    "sha256": "da57347452cebfd2c4eef3d16058efe20ab4eef46ae0e3c169e51be74c6872de",
+    "size_bytes": 42831
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

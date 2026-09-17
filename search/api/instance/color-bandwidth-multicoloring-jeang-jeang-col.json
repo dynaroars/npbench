@@ -1,0 +1,45 @@
+{
+  "id": "color-bandwidth-multicoloring-jeang-jeang-col",
+  "name": "jeang",
+  "filename": "jeang.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "jeang",
+  "graph": {
+    "vertices_declared": 80,
+    "edges_declared": 508,
+    "edge_records": 508,
+    "unique_undirected_edges": 254,
+    "self_loops": 0,
+    "max_vertex_id": 80
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/jeang.col",
+    "sha256": "a8e3c5a6f3101abfc3afaf11c2f9e66ebb14173a310fa9636fd7c3eb960d9ab3",
+    "size_bytes": 4602
+  },
+  "issues": [
+    "both_uv_and_vu_present"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

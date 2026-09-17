@@ -213,12 +213,86 @@
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-geom-geom90-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-geom-geom90a-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-geom-geom90b-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-1-fullins-1-fullins-3g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-1-fullins-1-fullins-3gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-1-fullins-1-fullins-4g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-1-fullins-1-fullins-4gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-1-fullins-1-fullins-5g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-1-fullins-1-fullins-5gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-1-insertions-1-insertions-4g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-1-insertions-1-insertions-4gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-1-insertions-1-insertions-5g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-1-insertions-1-insertions-5gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-1-insertions-1-insertions-6g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-1-insertions-1-insertions-6gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-2-fullins-2-fullins-3g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-2-fullins-2-fullins-3gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-2-fullins-2-fullins-4g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-2-fullins-2-fullins-4gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-2-fullins-2-fullins-5g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-2-fullins-2-fullins-5gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-2-insertions-2-insertions-3g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-2-insertions-2-insertions-3gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-2-insertions-2-insertions-4g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-2-insertions-2-insertions-4gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-2-insertions-2-insertions-5g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-2-insertions-2-insertions-5gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-3-fullins-3-fullins-3g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-3-fullins-3-fullins-3gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-3-fullins-3-fullins-4g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-3-fullins-3-fullins-4gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-3-fullins-3-fullins-5g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-3-fullins-3-fullins-5gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-3-insertions-3-insertions-3g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-3-insertions-3-insertions-3gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-3-insertions-3-insertions-4g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-3-insertions-3-insertions-4gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-3-insertions-3-insertions-5g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-3-insertions-3-insertions-5gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-4-fullins-4-fullins-3g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-4-fullins-4-fullins-3gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-4-fullins-4-fullins-4g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-4-fullins-4-fullins-4gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-4-fullins-4-fullins-5g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-4-fullins-4-fullins-5gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-4-insertions-4-insertions-3g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-4-insertions-4-insertions-3gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-4-insertions-4-insertions-4g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-4-insertions-4-insertions-4gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-5-fullins-5-fullins-3g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-5-fullins-5-fullins-3gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-5-fullins-5-fullins-4g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-5-fullins-5-fullins-4gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc1000-dsjc1000-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc1000-dsjc1000-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc1000-dsjc1000-5g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc1000-dsjc1000-5gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc1000-dsjc1000-9g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc1000-dsjc1000-9gb-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc125-dsjc125-1g-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc125-dsjc125-1gb-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc125-dsjc125-5g-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc125-dsjc125-5gb-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc125-dsjc125-9g-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc125-dsjc125-9gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc250-dsjc250-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc250-dsjc250-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc250-dsjc250-5g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc250-dsjc250-5gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc250-dsjc250-9g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc250-dsjc250-9gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc500-dsjc500-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc500-dsjc500-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc500-dsjc500-5g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc500-dsjc500-5gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc500-dsjc500-9g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjc500-dsjc500-9gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjr500-dsjr500-1cg-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjr500-dsjr500-1cgb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjr500-dsjr500-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjr500-dsjr500-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjr500-dsjr500-5g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-dsjr500-dsjr500-5gb-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-r-r100-1g-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-r-r100-1gb-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-r-r100-5g-col/</loc></url>
@@ -237,22 +311,240 @@
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-r-r75-5gb-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-r-r75-9g-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-r-r75-9gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-abb313gpia-abb313gpiag-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-abb313gpia-abb313gpiagb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-annag-annag-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-annagb-annagb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-ash331gpia-ash331gpiag-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-ash331gpia-ash331gpiagb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-ash608gpia-ash608gpiag-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-ash608gpia-ash608gpiagb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-ash958gpia-ash958gpiag-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-ash958gpia-ash958gpiagb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-davidg-davidg-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-davidgb-davidgb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-fpsol2-fpsol2-i-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-fpsol2-fpsol2-i-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-fpsol2-fpsol2-i-2g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-fpsol2-fpsol2-i-2gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-fpsol2-fpsol2-i-3g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-fpsol2-fpsol2-i-3gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-games120-games120g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-games120-games120gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-homerg-homerg-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-homergb-homergb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-huckg-huckg-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-huckgb-huckgb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-inithx-inithx-i-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-inithx-inithx-i-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-inithx-inithx-i-2g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-inithx-inithx-i-2gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-inithx-inithx-i-3g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-inithx-inithx-i-3gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-jeang-jeang-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-jeangb-jeangb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-latin-square-latin-square-10g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-latin-square-latin-square-10gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-15ag-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-15agb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-15bg-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-15bgb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-15cg-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-15cgb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-15dg-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-15dgb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-25ag-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-25agb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-25bg-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-25bgb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-25cg-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-25cgb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-25dg-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-25dgb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-5ag-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-5agb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-5bg-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-5bgb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-5cg-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-5cgb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-5dg-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-le450-le450-5dgb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-miles1000-miles1000g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-miles1000-miles1000gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-miles1500-miles1500g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-miles1500-miles1500gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-miles250-miles250g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-miles250-miles250gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-miles500-miles500g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-miles500-miles500gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-miles750-miles750g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-miles750-miles750gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-mug-mug100-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-mug-mug100-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-mug-mug100-25g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-mug-mug100-25gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-mug-mug88-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-mug-mug88-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-mug-mug88-25g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-mug-mug88-25gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-mulsol-mulsol-i-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-mulsol-mulsol-i-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-mulsol-mulsol-i-2g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-mulsol-mulsol-i-2gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-mulsol-mulsol-i-3g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-mulsol-mulsol-i-3gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-mulsol-mulsol-i-4g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-mulsol-mulsol-i-4gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-mulsol-mulsol-i-5g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-mulsol-mulsol-i-5gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-myciel3-myciel3g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-myciel3-myciel3gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-myciel4-myciel4g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-myciel4-myciel4gb-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-myciel5-myciel5g-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-myciel5-myciel5gb-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-myciel6-myciel6g-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-myciel6-myciel6gb-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-myciel7-myciel7g-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-myciel7-myciel7gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qg-order-qg-order100g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qg-order-qg-order100gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qg-order-qg-order30g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qg-order-qg-order30gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qg-order-qg-order40g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qg-order-qg-order40gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qg-order-qg-order60g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qg-order-qg-order60gb-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen10-queen10-10g-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen10-queen10-10gb-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen11-queen11-11g-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen11-queen11-11gb-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen12-queen12-12g-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen12-queen12-12gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen13-queen13-13g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen13-queen13-13gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen14-queen14-14g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen14-queen14-14gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen15-queen15-15g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen15-queen15-15gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen16-queen16-16g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen16-queen16-16gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen5-queen5-5g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen5-queen5-5gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen6-queen6-6g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen6-queen6-6gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen7-queen7-7g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen7-queen7-7gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen8-queen8-12g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen8-queen8-12gb-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen8-queen8-8g-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen8-queen8-8gb-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen9-queen9-9g-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-queen9-queen9-9gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order18-holes120-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order18-holes120-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order30-holes316-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order30-holes316-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order30-holes320-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order30-holes320-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order33-holes381-bal-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order33-holes381-bal-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order35-holes405-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order35-holes405-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order40-holes528-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order40-holes528-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order5-holes10-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order5-holes10-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order50-holes750-bal-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order50-holes750-bal-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order50-holes825-bal-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order50-holes825-bal-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order60-holes1080-bal-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order60-holes1080-bal-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order60-holes1152-bal-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order60-holes1152-bal-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order60-holes1440-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order60-holes1440-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order60-holes1620-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order60-holes1620-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order70-holes2450-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order70-holes2450-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order70-holes2940-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhdec-qwhdec-order70-holes2940-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order18-holes120-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order18-holes120-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order30-holes316-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order30-holes316-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order30-holes320-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order30-holes320-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order33-holes381-bal-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order33-holes381-bal-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order35-holes405-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order35-holes405-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order40-holes528-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order40-holes528-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order5-holes10-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order5-holes10-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order50-holes750-bal-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order50-holes750-bal-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order50-holes825-bal-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order50-holes825-bal-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order60-holes1080-bal-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order60-holes1080-bal-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order60-holes1152-bal-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order60-holes1152-bal-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order60-holes1440-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order60-holes1440-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order60-holes1620-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order60-holes1620-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order70-holes2450-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order70-holes2450-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order70-holes2940-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-qwhopt-qwhopt-order70-holes2940-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-school1-school1-nshg-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-school1-school1-nshgb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-school1-school1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-school1-school1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap01-wap01ag-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap01-wap01agb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap01-wap01g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap01-wap01gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap02-wap02ag-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap02-wap02agb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap02-wap02g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap02-wap02gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap03-wap03ag-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap03-wap03agb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap03-wap03g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap03-wap03gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap04-wap04ag-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap04-wap04agb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap04-wap04g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap04-wap04gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap05-wap05ag-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap05-wap05agb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap05-wap05g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap05-wap05gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap06-wap06ag-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap06-wap06agb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap06-wap06g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap06-wap06gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap07-wap07ag-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap07-wap07agb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap07-wap07g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap07-wap07gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap08-wap08ag-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap08-wap08agb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap08-wap08g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-wap08-wap08gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-will199gpia-will199gpiag-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-will199gpia-will199gpiagb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-zeroin-zeroin-i-1g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-zeroin-zeroin-i-1gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-zeroin-zeroin-i-2g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-zeroin-zeroin-i-2gb-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-zeroin-zeroin-i-3g-col/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-zeroin-zeroin-i-3gb-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/dimacs-ii-volume-color-c2000-5-c2000-5-col-b/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/dimacs-ii-volume-color-c4000-5-c4000-5-col-b/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/dimacs-ii-volume-color-r-r1000-1-col-b/</loc></url>
@@ -1202,6 +1494,8 @@
   <url><loc>https://dynaroars.github.io/npbench/search/family/5-fullins/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/abb313gpia/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/anna/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/annag/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/annagb/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/ash331gpia/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/ash608gpia/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/ash958gpia/</loc></url>
@@ -1219,6 +1513,8 @@
   <url><loc>https://dynaroars.github.io/npbench/search/family/c500-9/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/crd/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/david/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/davidg/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/davidgb/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/dsjc1000/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/dsjc125/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/dsjc250/</loc></url>
@@ -1243,9 +1539,15 @@
   <url><loc>https://dynaroars.github.io/npbench/search/family/hamming6/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/hamming8/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/homer/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/homerg/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/homergb/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/huck/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/huckg/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/huckgb/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/inithx/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/jean/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/jeang/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/jeangb/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/johnson16/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/johnson32/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/johnson8/</loc></url>

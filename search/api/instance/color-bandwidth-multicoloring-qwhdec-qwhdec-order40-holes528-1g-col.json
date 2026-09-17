@@ -1,0 +1,43 @@
+{
+  "id": "color-bandwidth-multicoloring-qwhdec-qwhdec-order40-holes528-1g-col",
+  "name": "qwhdec.order40.holes528.1g",
+  "filename": "qwhdec.order40.holes528.1g.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "qwhdec",
+  "graph": {
+    "vertices_declared": 1600,
+    "edges_declared": 62400,
+    "edge_records": 62400,
+    "unique_undirected_edges": 62400,
+    "self_loops": 0,
+    "max_vertex_id": 1600
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/qwhdec.order40.holes528.1g.col",
+    "sha256": "004ebd37ec91aafbf88aef3c3d831fcc9746341fc7b9a4f0fbb5cadc67b18f79",
+    "size_bytes": 676643
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  },
+  "tags": [],
+  "relationships": []
+}
