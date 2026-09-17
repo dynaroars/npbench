@@ -4,12 +4,10 @@ This file summarizes what's currently known about where each collection
 NPBench hosts originally came from, and its licensing status. **Unknown
 means unknown — it is not treated as permissive.** See TODO.md §40.
 
-NPBench's own code, catalog-building scripts, and website content are not
-yet under an explicit license (no `LICENSE` file exists in this repository
-as of this writing); that is a decision for the repository maintainer, not
-asserted here. Whatever license eventually applies to NPBench's own code
-does **not** automatically extend to the benchmark data files it preserves
-— those retain whatever provenance/licensing status is recorded below,
+NPBench's own code, catalog-building scripts, and website content are
+under the MIT License (see `LICENSE`, at the repository root). That
+license explicitly does **not** extend to the benchmark data files it
+preserves — those retain whatever provenance/licensing status is recorded below,
 independent of the code license.
 
 | Collection (`catalog/collections.json` id) | Original source | Licensing status |

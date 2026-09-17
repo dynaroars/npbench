@@ -14,4 +14,4 @@ authors:
     given-names: Thang
 repository-code: "https://github.com/dynaroars/npbench"
 url: "https://dynaroars.github.io/npbench/"
-license: NOASSERTION
+license: MIT

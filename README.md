@@ -146,9 +146,11 @@ please don't treat an old table value as settled.
 - Where NPBench merely indexes an external, actively-maintained
   collection (e.g. PACE challenges) rather than hosting a copy, that is
   recorded explicitly (`HOST` vs `INDEX` vs `SKIP` in `catalog/candidates.json`).
-- Licensing on individual benchmark files is often unclear or
-  undocumented upstream; NPBench does not assume the repository's own
-  license extends to every historical dataset it preserves.
+- NPBench's own code/website (`LICENSE`, MIT) is licensed separately from
+  the benchmark data it preserves. Licensing on individual benchmark
+  files is often unclear or undocumented upstream; the MIT license does
+  **not** extend to anything under `instances/` — see `PROVENANCE.md`
+  for the per-collection licensing status.
 
 ## Contributing
 
@@ -160,9 +162,10 @@ generated benchmark dumps.
 ## Citation
 
 See `CITATION.cff` for citing NPBench itself. Please also cite the
-original source of any specific benchmark you use — collection-level
-citation information will be added to `catalog/collections.json` as that
-work progresses.
+original source of any specific benchmark you use — see the `citation`
+field on that instance's collection in `catalog/collections.json` (also
+shown on that collection's page under `search/collection/<id>/`), where
+verified. Not every collection has one yet.
 
 ## Contact
 
