@@ -223,16 +223,95 @@ def normalize_legacy_solution(row_dict):
 
 COLLECTION_NAMES = {cid: cname for _, cid, cname, _ in DIR_RULES}
 
+# TODO §39: "every collection page should expose how to cite this benchmark."
+# Sourced from reports/benchmark-scouting.md and reports/reconciliation-phase3.md
+# research; left absent (not guessed) for collections without a verified source.
+COLLECTION_CITATIONS = {
+    "dimacs-ii-clique": {
+        "citation": "D. S. Johnson and M. A. Trick (eds.), Cliques, Coloring, and "
+                     "Satisfiability: Second DIMACS Implementation Challenge, "
+                     "DIMACS Series in Discrete Mathematics and Theoretical "
+                     "Computer Science, vol. 26, American Mathematical Society, 1996.",
+        "source_url": "https://archive.dimacs.rutgers.edu/pub/challenge/graph/benchmarks/clique/",
+    },
+    "dimacs-ii-clique-ftp-mirror": {
+        "citation": "D. S. Johnson and M. A. Trick (eds.), Cliques, Coloring, and "
+                     "Satisfiability: Second DIMACS Implementation Challenge, "
+                     "DIMACS Series in Discrete Mathematics and Theoretical "
+                     "Computer Science, vol. 26, American Mathematical Society, 1996.",
+        "source_url": "https://archive.dimacs.rutgers.edu/pub/challenge/graph/benchmarks/clique/",
+    },
+    "dimacs-ii-volume-color": {
+        "citation": "D. S. Johnson and M. A. Trick (eds.), Cliques, Coloring, and "
+                     "Satisfiability: Second DIMACS Implementation Challenge, "
+                     "DIMACS Series in Discrete Mathematics and Theoretical "
+                     "Computer Science, vol. 26, American Mathematical Society, 1996.",
+        "source_url": "https://archive.dimacs.rutgers.edu/pub/challenge/graph/benchmarks/volume/Color/",
+    },
+    "dimacs-color-coloring": {
+        "citation": "D. S. Johnson and M. A. Trick (eds.), DIMACS Series vol. 26 "
+                     "(1996); extended by M. Trick's COLOR02/03/04 collections "
+                     "(CP2002, ISMP2003, and Discrete Applied Mathematics special "
+                     "issue, 2004). Please check the individual instance's own "
+                     "header comments for per-family attribution.",
+        "source_url": "https://mat.tepper.cmu.edu/COLOR02/",
+    },
+    "color-fixed-set-coloring": {
+        "citation": "M. Trick's COLOR02/03/04 collections "
+                     "(CP2002 / ISMP2003 / Discrete Applied Mathematics 2004).",
+        "source_url": "https://mat.tepper.cmu.edu/COLOR02/",
+    },
+    "color-bandwidth-multicoloring": {
+        "citation": "M. Trick's COLOR02/03/04 collections "
+                     "(CP2002 / ISMP2003 / Discrete Applied Mathematics 2004).",
+        "source_url": "https://mat.tepper.cmu.edu/COLOR02/",
+    },
+    "color-additional-cliques": {
+        "citation": "M. Trick's COLOR02 clique page.",
+        "source_url": "http://mat.gsia.cmu.edu/COLOR02/clq.html",
+    },
+    "bhoslib-clique": {
+        "citation": "K. Xu, F. Boussemart, F. Hemery, and C. Lecoutre, "
+                     "\"Random Constraint Satisfaction: Easy Generation of Hard "
+                     "(Satisfiable) Instances,\" Artificial Intelligence, 171 "
+                     "(2007), pp. 514-534.",
+        "source_url": "http://www.nlsde.buaa.edu.cn/~kexu/benchmarks/graph-benchmarks.htm",
+    },
+    "bhoslib-mis": {
+        "citation": "K. Xu, F. Boussemart, F. Hemery, and C. Lecoutre, "
+                     "\"Random Constraint Satisfaction: Easy Generation of Hard "
+                     "(Satisfiable) Instances,\" Artificial Intelligence, 171 "
+                     "(2007), pp. 514-534.",
+        "source_url": "http://www.nlsde.buaa.edu.cn/~kexu/benchmarks/graph-benchmarks.htm",
+    },
+    "shrd-dcst": {
+        "citation": "A. T. Ernst, M. Krishnamoorthy, and R. H. Sharaiha, "
+                     "\"Comparison of algorithms for the degree constrained "
+                     "minimum spanning tree.\" CRD/SYM instance sets originally "
+                     "from A. Volgenant.",
+        "source_url": None,
+    },
+    "clique-complement-derived": {
+        "citation": "Derived from the DIMACS-II clique instances (see "
+                     "dimacs-ii-clique citation) via graph complementation, per "
+                     "Muthubharathi Periannan's MS thesis, Penn State Harrisburg.",
+        "source_url": None,
+    },
+}
+
 
 def _register(collections, families, problems, collection_id, collection_name,
                probs, family):
     if collection_id not in collections:
+        citation_info = COLLECTION_CITATIONS.get(collection_id, {})
         collections[collection_id] = {
             "id": collection_id,
             "name": collection_name,
             "problems": probs,
             "instance_count": 0,
             "hosted": True,
+            "citation": citation_info.get("citation"),
+            "source_url": citation_info.get("source_url"),
         }
     collections[collection_id]["instance_count"] += 1
 

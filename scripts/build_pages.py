@@ -177,7 +177,7 @@ def instance_page(inst, families_by_name, collections_by_id, family_id_by_name, 
                title, description, canonical, depth, body)
 
 
-def listing_page(kind, item_id, item_name, instances, extra_note=""):
+def listing_page(kind, item_id, item_name, instances, extra_note="", citation=None, source_url=None):
     depth = 2
     rows = "".join(
         f'<tr><td><a href="../../instance/{i["id"]}/index.html">{esc(i["name"])}</a></td>'
@@ -186,10 +186,16 @@ def listing_page(kind, item_id, item_name, instances, extra_note=""):
         f'<td>{i.get("graph", {}).get("edges_declared") or ""}</td></tr>'
         for i in instances[:2000]
     )
+    citation_html = ""
+    if citation:
+        citation_html = f"<h2>How to cite this benchmark</h2><p>{esc(citation)}</p>"
+        if source_url:
+            citation_html += f'<p>Source: <a href="{esc(source_url)}">{esc(source_url)}</a></p>'
     body = f"""
 <h1>{esc(item_name)}</h1>
 <p>{len(instances)} instance(s). {extra_note}</p>
 <p><a href="../../index.html?{kind}={item_id}">Open in interactive search &rarr;</a></p>
+{citation_html}
 <table>
 <thead><tr><th>Instance</th><th>Problem</th><th>|V|</th><th>|E|</th></tr></thead>
 <tbody>{rows}</tbody>
@@ -279,7 +285,8 @@ def main():
         by_family.setdefault(inst["family"], []).append(inst)
 
     for c in collections:
-        listing_page("collection", c["id"], c["name"], by_collection.get(c["id"], []))
+        listing_page("collection", c["id"], c["name"], by_collection.get(c["id"], []),
+                      citation=c.get("citation"), source_url=c.get("source_url"))
     for p in problems:
         listing_page("problem", p["id"], p["name"], by_problem.get(p["id"], []))
     for fam in families:
