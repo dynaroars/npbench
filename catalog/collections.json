@@ -1,0 +1,102 @@
+[
+  {
+    "id": "bhoslib-clique",
+    "name": "BHOSLIB / FRB (clique form)",
+    "problems": [
+      "maximum-clique"
+    ],
+    "instance_count": 1,
+    "hosted": true
+  },
+  {
+    "id": "bhoslib-mis",
+    "name": "BHOSLIB / FRB (MIS/vertex-cover form)",
+    "problems": [
+      "minimum-vertex-cover",
+      "maximum-independent-set"
+    ],
+    "instance_count": 41,
+    "hosted": true
+  },
+  {
+    "id": "clique-complement-derived",
+    "name": "Clique-complement derived Vertex Cover instances",
+    "problems": [
+      "minimum-vertex-cover",
+      "maximum-independent-set"
+    ],
+    "instance_count": 78,
+    "hosted": true
+  },
+  {
+    "id": "color-additional-cliques",
+    "name": "Additional cliques (via M. Trick / COLOR02)",
+    "problems": [
+      "maximum-clique"
+    ],
+    "instance_count": 37,
+    "hosted": true
+  },
+  {
+    "id": "color-bandwidth-multicoloring",
+    "name": "COLOR02-04 Bandwidth / Multicoloring",
+    "problems": [
+      "bandwidth-coloring",
+      "multicoloring"
+    ],
+    "instance_count": 73,
+    "hosted": true
+  },
+  {
+    "id": "color-fixed-set-coloring",
+    "name": "COLOR02-04 Fixed-Set Coloring",
+    "problems": [
+      "fixed-set-coloring"
+    ],
+    "instance_count": 30,
+    "hosted": true
+  },
+  {
+    "id": "coloring-unknown-provenance",
+    "name": "Graph coloring instances of unconfirmed provenance",
+    "problems": [
+      "graph-coloring"
+    ],
+    "instance_count": 8,
+    "hosted": true
+  },
+  {
+    "id": "dimacs-color-coloring",
+    "name": "DIMACS II / COLOR02-04 Graph Coloring (ascii)",
+    "problems": [
+      "graph-coloring"
+    ],
+    "instance_count": 248,
+    "hosted": true
+  },
+  {
+    "id": "dimacs-dfmax-benchmark",
+    "name": "Historical DIMACS dfmax CPU benchmark",
+    "problems": [],
+    "instance_count": 5,
+    "hosted": true
+  },
+  {
+    "id": "dimacs-ii-clique",
+    "name": "DIMACS II Clique (binary)",
+    "problems": [
+      "maximum-clique"
+    ],
+    "instance_count": 66,
+    "hosted": true
+  },
+  {
+    "id": "dimacs-ii-clique-ftp-mirror",
+    "name": "DIMACS II Clique FTP mirror",
+    "problems": [
+      "maximum-clique"
+    ],
+    "instance_count": 66,
+    "hosted": true
+  }
+]

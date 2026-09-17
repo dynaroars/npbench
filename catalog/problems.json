@@ -1,0 +1,64 @@
+[
+  {
+    "id": "bandwidth-coloring",
+    "name": "Bandwidth Coloring",
+    "instance_count": 73,
+    "collections": [
+      "color-bandwidth-multicoloring"
+    ]
+  },
+  {
+    "id": "fixed-set-coloring",
+    "name": "Fixed Set Coloring",
+    "instance_count": 30,
+    "collections": [
+      "color-fixed-set-coloring"
+    ]
+  },
+  {
+    "id": "graph-coloring",
+    "name": "Graph Coloring",
+    "instance_count": 256,
+    "collections": [
+      "dimacs-color-coloring",
+      "coloring-unknown-provenance"
+    ]
+  },
+  {
+    "id": "maximum-clique",
+    "name": "Maximum Clique",
+    "instance_count": 170,
+    "collections": [
+      "color-additional-cliques",
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "bhoslib-clique"
+    ]
+  },
+  {
+    "id": "maximum-independent-set",
+    "name": "Maximum Independent Set",
+    "instance_count": 119,
+    "collections": [
+      "bhoslib-mis",
+      "clique-complement-derived"
+    ]
+  },
+  {
+    "id": "minimum-vertex-cover",
+    "name": "Minimum Vertex Cover",
+    "instance_count": 119,
+    "collections": [
+      "bhoslib-mis",
+      "clique-complement-derived"
+    ]
+  },
+  {
+    "id": "multicoloring",
+    "name": "Multicoloring",
+    "instance_count": 73,
+    "collections": [
+      "color-bandwidth-multicoloring"
+    ]
+  }
+]
