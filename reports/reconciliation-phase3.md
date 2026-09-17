@@ -590,3 +590,35 @@ This was a false gap caused by comparing against the 585-distinct-filename
 summary rather than the full inventory, exactly as the report's own §4
 open-question #6 anticipated. **Item 2 is closed, no action needed.** All
 other items are unaffected by this check.
+
+---
+
+## 6. Follow-up: `ganuj`/`gbanuj` semantics resolved (2026-09-17)
+
+Open question §4 item 8 is now resolved by directly fetching and diffing
+sample files from the live `mat.tepper.cmu.edu/COLOR02/INSTANCESg/`
+directory (`myciel3.col`, `myciel3g.col`, `myciel3gb.col`,
+`myciel3ganuj.col`, `myciel3gbanuj.col`):
+
+- `<base>.col` — plain DIMACS edge list (ordinary coloring).
+- `<base>g.col` — the same edges, plus `n <vertex> <weight>` lines
+  assigning each vertex a color-count demand (i.e. the **multicoloring**
+  variant).
+- `<base>gb.col` — the same edges, plus a *different* set of `n` weights
+  (the **bandwidth coloring** variant — same graph, different demand
+  profile).
+- `<base>ganuj.col` / `<base>gbanuj.col` — byte-for-byte **the same edge
+  list and vertex weights as `g`/`gb` respectively**, just re-serialized
+  without any DIMACS comment/prefix letters (`c`/`p`/`e`/`n` all
+  stripped, header is bare `"N M"`, edge lines are bare `"u v 1"`, weight
+  lines are bare `"vertex weight"`). This is a raw-numeric encoding for
+  direct solver input, not a different benchmark.
+
+**Conclusion: `ganuj`/`gbanuj` are not a new instance family and should
+NOT be imported as separate benchmarks.** They are a format re-encoding
+of content NPBench already hosts under `g`/`gb` naming in
+`instances/coloring/bandwidth_multicolor/`. This is exactly the kind of
+duplicate TODO §18's content-based (structural-hash) deduplication is
+meant to catch; recorded here instead of importing redundant copies.
+Item 9 in the import plan (§3) can be closed as **SKIP, confirmed
+duplicate encoding**, not merely "undocumented."
