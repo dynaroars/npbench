@@ -1,0 +1,64 @@
+{
+  "id": "dimacs-color-coloring-3-insertions-3-insertions-5-col-b",
+  "name": "3-Insertions_5",
+  "filename": "3-Insertions_5.col.b",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "3-Insertions",
+  "graph": {
+    "vertices_declared": 1406,
+    "edges_declared": 9695,
+    "unique_undirected_edges": 9628,
+    "self_loops": 16
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color_bin_format/3-Insertions_5.col.b",
+    "sha256": "a01f9cd42897e6798c156879b37db81bfe787bcbdd1fb72599be13756380b87f",
+    "size_bytes": 124440
+  },
+  "issues": [
+    "binary_body_length_mismatch",
+    "self_loops",
+    "declared_edges_disagree_with_decoded"
+  ],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "91",
+      "File": "(*)3-Insertions_5.col",
+      "Vertices": "1406",
+      "Edges": "9695",
+      "Sol": "?",
+      "Category": "CAR",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/3-Insertions_5.col",
+    "file_link_label": "(*)3-Insertions_5.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "?",
+      "value": null,
+      "is_lower_bound": false,
+      "status": "unknown"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "unknown",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

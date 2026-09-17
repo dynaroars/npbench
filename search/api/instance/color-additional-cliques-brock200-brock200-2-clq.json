@@ -1,0 +1,66 @@
+{
+  "id": "color-additional-cliques-brock200-brock200-2-clq",
+  "name": "brock200_2",
+  "filename": "brock200_2.clq",
+  "problem": [
+    "maximum-clique"
+  ],
+  "collection": "color-additional-cliques",
+  "family": "brock200",
+  "graph": {
+    "vertices_declared": 200,
+    "edges_declared": 9876,
+    "edge_records": 9876,
+    "unique_undirected_edges": 9876,
+    "self_loops": 0,
+    "max_vertex_id": 200
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "clq",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/clique/Additional_cliques/brock200_2.clq",
+    "sha256": "75658ed5e1c683344ef78a8b65f4bb354704bf2ddd5163df60e4b37f6b1e6adb",
+    "size_bytes": 88473
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "clique.org",
+    "section": "Additional Instances",
+    "table_name": null,
+    "row": {
+      "": "1",
+      "File": "brock200_2",
+      "Max Clique[fn:1]": "12"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/clique/Additional_cliques/brock200_2.clq",
+    "file_link_label": "brock200_2"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Max Clique[fn:1]",
+      "raw": "12",
+      "value": 12,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_has_vertex_cover_instance",
+      "target_ids": [
+        "clique-complement-derived-brock200-brock200-2-clq-compliment-txt"
+      ],
+      "note": "The complement of this graph is hosted as a vertex-cover/independent-set instance."
+    }
+  ]
+}

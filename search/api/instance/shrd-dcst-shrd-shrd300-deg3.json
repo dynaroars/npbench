@@ -1,0 +1,58 @@
+{
+  "id": "shrd-dcst-shrd-shrd300-deg3",
+  "name": "shrd300 (degree \u2264 3)",
+  "filename": "shrd300",
+  "problem": [
+    "degree-constrained-spanning-tree"
+  ],
+  "collection": "shrd-dcst",
+  "family": "shrd",
+  "graph": {
+    "vertices_declared": 30,
+    "edges_declared": 435,
+    "format_detail": "triangular-distance-matrix",
+    "parse_consistent": true,
+    "degree_bound": 3
+  },
+  "format": {
+    "name": "DCST-dense",
+    "variant": "triangular-distance-matrix",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/spanning_tree/SHRD-Graphs/shrd300",
+    "sha256": "126867839ba3e8e577126f0adb463ec83d2ad59dc6cef647ddec617b86dc8ffb",
+    "size_bytes": 1636
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "spanningtree.org",
+    "section": "Spanning Tree Instances",
+    "table_name": "tab:spanningtree",
+    "row": {
+      "": "186",
+      "File": "shrd300",
+      "Deg": "3",
+      "Sol[fn:1]": "2738"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/spanning_tree/SHRD-Graphs/shrd300",
+    "file_link_label": "shrd300"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol[fn:1]",
+      "raw": "2738",
+      "value": 2738,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

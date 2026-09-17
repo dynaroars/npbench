@@ -1,0 +1,60 @@
+{
+  "id": "color-bandwidth-multicoloring-geom-geom90b-col",
+  "name": "GEOM90b",
+  "filename": "GEOM90b.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "GEOM",
+  "graph": {
+    "vertices_declared": 90,
+    "edges_declared": 950,
+    "edge_records": 950,
+    "unique_undirected_edges": 860,
+    "self_loops": 90,
+    "max_vertex_id": 90
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/GEOM/GEOM90b.col",
+    "sha256": "fce45d0fe2ee8e7e1a99fce28afc5b3c2fed2a15cf39991a81901fbf4a3320f3",
+    "size_bytes": 20468
+  },
+  "issues": [
+    "self_loops",
+    "declared_edges_disagree_with_unique_undirected"
+  ],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Bandwidth and Multicoloring instances",
+    "table_name": "tab:bandwidth",
+    "row": {
+      "": "30",
+      "File": "GEOM90b.col",
+      "Vertices": "90",
+      "Edges": "950",
+      "Sol": "",
+      "Category": "GEO",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/bandwidth_multicolor/GEOM/GEOM90b.col",
+    "file_link_label": "GEOM90b.col"
+  },
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

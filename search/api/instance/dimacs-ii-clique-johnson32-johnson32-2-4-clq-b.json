@@ -1,0 +1,64 @@
+{
+  "id": "dimacs-ii-clique-johnson32-johnson32-2-4-clq-b",
+  "name": "johnson32-2-4",
+  "filename": "johnson32-2-4.clq.b",
+  "problem": [
+    "maximum-clique"
+  ],
+  "collection": "dimacs-ii-clique",
+  "family": "johnson32",
+  "graph": {
+    "vertices_declared": 496,
+    "edges_declared": 107880,
+    "unique_undirected_edges": 107880,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/clique/DIMACS_cliques/johnson32-2-4.clq.b",
+    "sha256": "4509e603433fa8a297d72addf51390285cc2d9712200e83ae8a5137b50ccd77f",
+    "size_bytes": 15942
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "clique.org",
+    "section": "DIMACS Instances",
+    "table_name": "tab:dimacs",
+    "row": {
+      "": "29",
+      "File": "johnson32-2-4",
+      "Max Clique[fn:1]": "16"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/clique/DIMACS_cliques/johnson32-2-4.clq.b",
+    "file_link_label": "johnson32-2-4"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Max Clique[fn:1]",
+      "raw": "16",
+      "value": 16,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_has_vertex_cover_instance",
+      "target_ids": [
+        "clique-complement-derived-johnson32-johnson32-2-4-clq-compliment-txt"
+      ],
+      "note": "The complement of this graph is hosted as a vertex-cover/independent-set instance."
+    }
+  ]
+}

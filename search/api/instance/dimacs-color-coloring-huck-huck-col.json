@@ -1,0 +1,64 @@
+{
+  "id": "dimacs-color-coloring-huck-huck-col",
+  "name": "huck",
+  "filename": "huck.col",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "huck",
+  "graph": {
+    "vertices_declared": 74,
+    "edges_declared": 602,
+    "edge_records": 602,
+    "unique_undirected_edges": 301,
+    "self_loops": 0,
+    "max_vertex_id": 74
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color/huck.col",
+    "sha256": "b635483fe5da294e3f35d890969d8f8b31c818e11e2b18521c2e5546fe2eb3ba",
+    "size_bytes": 4752
+  },
+  "issues": [
+    "both_uv_and_vu_present"
+  ],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "48",
+      "File": "huck.col",
+      "Vertices": "74",
+      "Edges": "301",
+      "Sol": "11",
+      "Category": "SGB",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/huck.col",
+    "file_link_label": "huck.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "11",
+      "value": 11,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

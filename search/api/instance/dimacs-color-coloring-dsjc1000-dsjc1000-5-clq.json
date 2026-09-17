@@ -1,0 +1,60 @@
+{
+  "id": "dimacs-color-coloring-dsjc1000-dsjc1000-5-clq",
+  "name": "DSJC1000.5",
+  "filename": "DSJC1000.5.clq",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "DSJC1000",
+  "graph": {
+    "vertices_declared": 1000,
+    "edges_declared": 499652,
+    "edge_records": 249826,
+    "unique_undirected_edges": 249826,
+    "self_loops": 0,
+    "max_vertex_id": 1000
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "clq",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color/DSJC1000.5.clq",
+    "sha256": "86aa45045d2673efd505f9b24f9bce7de6a04544d05a01dea2ce93eeb03e3398",
+    "size_bytes": 2445393
+  },
+  "issues": [
+    "edge_record_count_mismatch"
+  ],
+  "legacy_metadata": {
+    "source_org_file": "clique.org",
+    "section": "Additional Instances",
+    "table_name": null,
+    "row": {
+      "": "15",
+      "File": "DSJC1000.5",
+      "Max Clique[fn:1]": "$\\ge$ 15"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/clique/Additional_cliques/DSJC1000.5.clq",
+    "file_link_label": "DSJC1000.5"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Max Clique[fn:1]",
+      "raw": "$\\ge$ 15",
+      "value": 15,
+      "is_lower_bound": true,
+      "status": "lower-bound-only-historical"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "lower-bound-only-historical",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

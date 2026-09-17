@@ -1,0 +1,58 @@
+{
+  "id": "shrd-dcst-sym-sym306-deg4",
+  "name": "sym306 (degree \u2264 4)",
+  "filename": "sym306",
+  "problem": [
+    "degree-constrained-spanning-tree"
+  ],
+  "collection": "shrd-dcst",
+  "family": "sym",
+  "graph": {
+    "vertices_declared": 30,
+    "edges_declared": 435,
+    "format_detail": "triangular-distance-matrix",
+    "parse_consistent": true,
+    "degree_bound": 4
+  },
+  "format": {
+    "name": "DCST-dense",
+    "variant": "triangular-distance-matrix",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/spanning_tree/SHRD-Graphs/sym306",
+    "sha256": "cceb8c809f1825d46a9406bbab3ef585b2c8019cd620c261389b1df4f39bf2d4",
+    "size_bytes": 2217
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "spanningtree.org",
+    "section": "Spanning Tree Instances",
+    "table_name": "tab:spanningtree",
+    "row": {
+      "": "379",
+      "File": "sym306",
+      "Deg": "4",
+      "Sol[fn:1]": "*976*"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/spanning_tree/SHRD-Graphs/sym306",
+    "file_link_label": "sym306"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol[fn:1]",
+      "raw": "*976*",
+      "value": 976,
+      "is_lower_bound": false,
+      "status": "historical-unverified-optimal"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified-optimal",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

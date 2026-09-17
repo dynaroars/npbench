@@ -1,0 +1,58 @@
+{
+  "id": "shrd-dcst-sym-sym509-deg2",
+  "name": "sym509 (degree \u2264 2)",
+  "filename": "sym509",
+  "problem": [
+    "degree-constrained-spanning-tree"
+  ],
+  "collection": "shrd-dcst",
+  "family": "sym",
+  "graph": {
+    "vertices_declared": 50,
+    "edges_declared": 1225,
+    "format_detail": "triangular-distance-matrix",
+    "parse_consistent": true,
+    "degree_bound": 2
+  },
+  "format": {
+    "name": "DCST-dense",
+    "variant": "triangular-distance-matrix",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/spanning_tree/SHRD-Graphs/sym509",
+    "sha256": "6adeae778302e08ccc042d1d67c6f4279d1caa0f656cf0589c406f227e40c93c",
+    "size_bytes": 6247
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "spanningtree.org",
+    "section": "Spanning Tree Instances",
+    "table_name": "tab:spanningtree",
+    "row": {
+      "": "429",
+      "File": "sym509",
+      "Deg": "2",
+      "Sol[fn:1]": "2470"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/spanning_tree/SHRD-Graphs/sym509",
+    "file_link_label": "sym509"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol[fn:1]",
+      "raw": "2470",
+      "value": 2470,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

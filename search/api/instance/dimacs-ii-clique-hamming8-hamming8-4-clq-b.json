@@ -1,0 +1,64 @@
+{
+  "id": "dimacs-ii-clique-hamming8-hamming8-4-clq-b",
+  "name": "hamming8-4",
+  "filename": "hamming8-4.clq.b",
+  "problem": [
+    "maximum-clique"
+  ],
+  "collection": "dimacs-ii-clique",
+  "family": "hamming8",
+  "graph": {
+    "vertices_declared": 256,
+    "edges_declared": 20864,
+    "unique_undirected_edges": 20864,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/clique/DIMACS_cliques/hamming8-4.clq.b",
+    "sha256": "533d6e86d193b4c2ad94252d19c5f017c016e7f9168e17ed1fabea0fc483b0fd",
+    "size_bytes": 4486
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "clique.org",
+    "section": "DIMACS Instances",
+    "table_name": "tab:dimacs",
+    "row": {
+      "": "23",
+      "File": "hamming8-4",
+      "Max Clique[fn:1]": "16"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/clique/DIMACS_cliques/hamming8-4.clq.b",
+    "file_link_label": "hamming8-4"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Max Clique[fn:1]",
+      "raw": "16",
+      "value": 16,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_has_vertex_cover_instance",
+      "target_ids": [
+        "clique-complement-derived-hamming8-hamming8-4-clq-compliment-txt"
+      ],
+      "note": "The complement of this graph is hosted as a vertex-cover/independent-set instance."
+    }
+  ]
+}

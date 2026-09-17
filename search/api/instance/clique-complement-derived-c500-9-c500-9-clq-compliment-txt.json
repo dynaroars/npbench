@@ -1,0 +1,52 @@
+{
+  "id": "clique-complement-derived-c500-9-c500-9-clq-compliment-txt",
+  "name": "C500.9.clq-compliment",
+  "filename": "C500.9.clq-compliment.txt",
+  "problem": [
+    "minimum-vertex-cover",
+    "maximum-independent-set"
+  ],
+  "collection": "clique-complement-derived",
+  "family": "C500.9",
+  "graph": {
+    "vertices_declared": 500,
+    "edges_declared": 12418,
+    "edge_records": 12418,
+    "unique_undirected_edges": 12418,
+    "self_loops": 0,
+    "max_vertex_id": 500
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "txt",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/vertex_cover/clique_complement/C500.9.clq-compliment.txt",
+    "sha256": "d9f23b9160aa15eeb96380ea76ec9a4d4902b275cc61b37a7ef6c9751367fec8",
+    "size_bytes": 118847
+  },
+  "issues": [
+    "nonstandard_p_prefixed_edge_lines"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_of",
+      "target_ids": [
+        "color-additional-cliques-c500-9-c500-9-clq"
+      ],
+      "note": "This graph is the complement of the named clique instance(s): alpha(G) = omega(complement(G)) and tau(G) = |V| - alpha(G) (TODO.md \u00a710/\u00a752)."
+    }
+  ]
+}

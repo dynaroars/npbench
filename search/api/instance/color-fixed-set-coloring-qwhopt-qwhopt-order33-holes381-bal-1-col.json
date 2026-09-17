@@ -1,0 +1,41 @@
+{
+  "id": "color-fixed-set-coloring-qwhopt-qwhopt-order33-holes381-bal-1-col",
+  "name": "qwhopt.order33.holes381.bal.1",
+  "filename": "qwhopt.order33.holes381.bal.1.col",
+  "problem": [
+    "fixed-set-coloring"
+  ],
+  "collection": "color-fixed-set-coloring",
+  "family": "qwhopt",
+  "graph": {
+    "vertices_declared": 1089,
+    "edges_declared": 34848,
+    "edge_records": 34848,
+    "unique_undirected_edges": 34848,
+    "self_loops": 0,
+    "max_vertex_id": 1089
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/fixed_set_color/qwhopt.order33.holes381.bal.1.col",
+    "sha256": "f88e68f6bef8ba4e4fc9d2009bde7983e63d84f07c91ae7b25b3e8108ec9e757",
+    "size_bytes": 354424
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

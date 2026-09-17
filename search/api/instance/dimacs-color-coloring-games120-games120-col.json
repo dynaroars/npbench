@@ -1,0 +1,64 @@
+{
+  "id": "dimacs-color-coloring-games120-games120-col",
+  "name": "games120",
+  "filename": "games120.col",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "games120",
+  "graph": {
+    "vertices_declared": 120,
+    "edges_declared": 1276,
+    "edge_records": 1276,
+    "unique_undirected_edges": 638,
+    "self_loops": 0,
+    "max_vertex_id": 120
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color/games120.col",
+    "sha256": "30bcc1004a11b6cbed6e96727d48e1927e74a36383d966ec04eead8b68cb38f9",
+    "size_bytes": 10616
+  },
+  "issues": [
+    "both_uv_and_vu_present"
+  ],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "50",
+      "File": "games120.col",
+      "Vertices": "120",
+      "Edges": "638",
+      "Sol": "9",
+      "Category": "SGB",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/games120.col",
+    "file_link_label": "games120.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "9",
+      "value": 9,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

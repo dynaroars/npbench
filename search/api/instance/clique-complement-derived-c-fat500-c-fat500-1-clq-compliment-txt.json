@@ -1,0 +1,53 @@
+{
+  "id": "clique-complement-derived-c-fat500-c-fat500-1-clq-compliment-txt",
+  "name": "c-fat500-1.clq-compliment",
+  "filename": "c-fat500-1.clq-compliment.txt",
+  "problem": [
+    "minimum-vertex-cover",
+    "maximum-independent-set"
+  ],
+  "collection": "clique-complement-derived",
+  "family": "c-fat500",
+  "graph": {
+    "vertices_declared": 500,
+    "edges_declared": 120291,
+    "edge_records": 120291,
+    "unique_undirected_edges": 120291,
+    "self_loops": 0,
+    "max_vertex_id": 500
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "txt",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/vertex_cover/clique_complement/c-fat500-1.clq-compliment.txt",
+    "sha256": "4eade3ccd1aa1330ccb69ad31d1d39b20ec9c87eccf0431d24e41973dbb847f1",
+    "size_bytes": 1151014
+  },
+  "issues": [
+    "nonstandard_p_prefixed_edge_lines"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_of",
+      "target_ids": [
+        "dimacs-ii-clique-ftp-mirror-c-fat500-c-fat500-1-clq-b",
+        "dimacs-ii-clique-c-fat500-c-fat500-1-clq-b"
+      ],
+      "note": "This graph is the complement of the named clique instance(s): alpha(G) = omega(complement(G)) and tau(G) = |V| - alpha(G) (TODO.md \u00a710/\u00a752)."
+    }
+  ]
+}

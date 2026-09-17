@@ -1,0 +1,65 @@
+{
+  "id": "color-bandwidth-multicoloring-queen9-queen9-9g-col",
+  "name": "queen9_9g",
+  "filename": "queen9_9g.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "queen9",
+  "graph": {
+    "vertices_declared": 81,
+    "edges_declared": 2112,
+    "edge_records": 2112,
+    "unique_undirected_edges": 1056,
+    "self_loops": 0,
+    "max_vertex_id": 81
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/queen9_9g.col",
+    "sha256": "bac7310f75bc6cd2ce0012663ac895322c5fbcbd33b6ce5e8bbe16209fe219c4",
+    "size_bytes": 17195
+  },
+  "issues": [
+    "both_uv_and_vu_present"
+  ],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Bandwidth and Multicoloring instances",
+    "table_name": "tab:bandwidth",
+    "row": {
+      "": "41",
+      "File": "queen9_9g.col",
+      "Vertices": "81",
+      "Edges": "2112",
+      "Sol": "?",
+      "Category": "SGB",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/bandwidth_multicolor/Instances_g/queen9_9g.col",
+    "file_link_label": "queen9_9g.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "?",
+      "value": null,
+      "is_lower_bound": false,
+      "status": "unknown"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "unknown",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

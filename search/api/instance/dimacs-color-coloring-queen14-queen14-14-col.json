@@ -1,0 +1,64 @@
+{
+  "id": "dimacs-color-coloring-queen14-queen14-14-col",
+  "name": "queen14_14",
+  "filename": "queen14_14.col",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "queen14",
+  "graph": {
+    "vertices_declared": 196,
+    "edges_declared": 8372,
+    "edge_records": 8372,
+    "unique_undirected_edges": 4186,
+    "self_loops": 0,
+    "max_vertex_id": 196
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color/queen14_14.col",
+    "sha256": "1025e0c230671a5fabf08bc64bf7375504692c1835f2e5a637395d8d5cf64a2d",
+    "size_bytes": 74749
+  },
+  "issues": [
+    "both_uv_and_vu_present"
+  ],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "66",
+      "File": "(*)queen14_14.col",
+      "Vertices": "196",
+      "Edges": "8372",
+      "Sol": "?",
+      "Category": "SGB",
+      "Note": "# edges should be[fn:1] 4186"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/queen14_14.col",
+    "file_link_label": "(*)queen14_14.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "?",
+      "value": null,
+      "is_lower_bound": false,
+      "status": "unknown"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "unknown",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

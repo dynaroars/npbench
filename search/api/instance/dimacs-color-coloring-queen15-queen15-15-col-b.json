@@ -1,0 +1,62 @@
+{
+  "id": "dimacs-color-coloring-queen15-queen15-15-col-b",
+  "name": "queen15_15",
+  "filename": "queen15_15.col.b",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "queen15",
+  "graph": {
+    "vertices_declared": 225,
+    "edges_declared": 10360,
+    "unique_undirected_edges": 5180,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color_bin_format/queen15_15.col.b",
+    "sha256": "bbb121c9315a99be79c3e1a9726f6928cd286397eccae24b9af93a356d6caaef",
+    "size_bytes": 3463
+  },
+  "issues": [
+    "declared_edges_is_2x_decoded_directed_count"
+  ],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "67",
+      "File": "(*)queen15_15.col",
+      "Vertices": "225",
+      "Edges": "10360",
+      "Sol": "?",
+      "Category": "SGB",
+      "Note": "# edges should be[fn:1] 5180"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/queen15_15.col",
+    "file_link_label": "(*)queen15_15.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "?",
+      "value": null,
+      "is_lower_bound": false,
+      "status": "unknown"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "unknown",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

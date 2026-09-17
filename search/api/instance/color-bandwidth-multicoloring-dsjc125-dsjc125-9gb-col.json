@@ -1,0 +1,63 @@
+{
+  "id": "color-bandwidth-multicoloring-dsjc125-dsjc125-9gb-col",
+  "name": "DSJC125.9gb",
+  "filename": "DSJC125.9gb.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "DSJC125",
+  "graph": {
+    "vertices_declared": 125,
+    "edges_declared": 6961,
+    "edge_records": 6961,
+    "unique_undirected_edges": 6961,
+    "self_loops": 0,
+    "max_vertex_id": 125
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/DSJC125.9gb.col",
+    "sha256": "a27bf1a22a75a5cb6e43337c496f75f91b44f83bcf8d927b1a1c328a39c1e473",
+    "size_bytes": 59016
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Bandwidth and Multicoloring instances",
+    "table_name": "tab:bandwidth",
+    "row": {
+      "": "47",
+      "File": "DSJC125.9gb.col",
+      "Vertices": "125",
+      "Edges": "6961",
+      "Sol": "?",
+      "Category": "DSJ",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/bandwidth_multicolor/Instances_g/DSJC125.9gb.col",
+    "file_link_label": "DSJC125.9gb.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "?",
+      "value": null,
+      "is_lower_bound": false,
+      "status": "unknown"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "unknown",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

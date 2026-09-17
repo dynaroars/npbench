@@ -1,0 +1,62 @@
+{
+  "id": "dimacs-color-coloring-queen13-queen13-13-col-b",
+  "name": "queen13_13",
+  "filename": "queen13_13.col.b",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "queen13",
+  "graph": {
+    "vertices_declared": 169,
+    "edges_declared": 6656,
+    "unique_undirected_edges": 3328,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color_bin_format/queen13_13.col.b",
+    "sha256": "6db5d6f862b49a73820bf35adb12bfdb88bc6ae7945c5eeccc5decc0a0ed26aa",
+    "size_bytes": 2055
+  },
+  "issues": [
+    "declared_edges_is_2x_decoded_directed_count"
+  ],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "65",
+      "File": "(*)queen13_13.col",
+      "Vertices": "169",
+      "Edges": "6656",
+      "Sol": "13",
+      "Category": "SGB",
+      "Note": "# edges should be[fn:1] 3328"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/queen13_13.col",
+    "file_link_label": "(*)queen13_13.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "13",
+      "value": 13,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

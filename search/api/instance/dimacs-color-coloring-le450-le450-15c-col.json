@@ -1,0 +1,62 @@
+{
+  "id": "dimacs-color-coloring-le450-le450-15c-col",
+  "name": "le450_15c",
+  "filename": "le450_15c.col",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "le450",
+  "graph": {
+    "vertices_declared": 450,
+    "edges_declared": 16680,
+    "edge_records": 16680,
+    "unique_undirected_edges": 16680,
+    "self_loops": 0,
+    "max_vertex_id": 450
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color/le450_15c.col",
+    "sha256": "13c18c5ce061a900eef434c0003fc03df0896fc035a6a35639c9c7b49f62d1fb",
+    "size_bytes": 159925
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "25",
+      "File": "(*)le450_15c.col",
+      "Vertices": "450",
+      "Edges": "16680",
+      "Sol": "15",
+      "Category": "LEI",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/le450_15c.col",
+    "file_link_label": "(*)le450_15c.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "15",
+      "value": 15,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

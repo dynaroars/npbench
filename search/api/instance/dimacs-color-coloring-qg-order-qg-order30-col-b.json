@@ -1,0 +1,60 @@
+{
+  "id": "dimacs-color-coloring-qg-order-qg-order30-col-b",
+  "name": "qg.order30",
+  "filename": "qg.order30.col.b",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "qg.order",
+  "graph": {
+    "vertices_declared": 900,
+    "edges_declared": 26100,
+    "unique_undirected_edges": 26100,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color_bin_format/qg.order30.col.b",
+    "sha256": "29ed1f00b70129e4a1ef2bd375f2c8bbc0063acee03ed4f01d8a3f3d00e84d4a",
+    "size_bytes": 51573
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "116",
+      "File": "qg.order30.col",
+      "Vertices": "900",
+      "Edges": "26100",
+      "Sol": "30",
+      "Category": "GOM",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/qg.order30.col",
+    "file_link_label": "qg.order30.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "30",
+      "value": 30,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

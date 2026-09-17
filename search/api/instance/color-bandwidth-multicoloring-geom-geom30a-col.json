@@ -1,0 +1,60 @@
+{
+  "id": "color-bandwidth-multicoloring-geom-geom30a-col",
+  "name": "GEOM30a",
+  "filename": "GEOM30a.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "GEOM",
+  "graph": {
+    "vertices_declared": 30,
+    "edges_declared": 111,
+    "edge_records": 111,
+    "unique_undirected_edges": 81,
+    "self_loops": 30,
+    "max_vertex_id": 30
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/GEOM/GEOM30a.col",
+    "sha256": "cf53877737a436bb3c9e40f9a0b8e889ab3fab08994dc40f64f97370f4aab7bd",
+    "size_bytes": 2849
+  },
+  "issues": [
+    "self_loops",
+    "declared_edges_disagree_with_unique_undirected"
+  ],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Bandwidth and Multicoloring instances",
+    "table_name": "tab:bandwidth",
+    "row": {
+      "": "4",
+      "File": "GEOM30a.col",
+      "Vertices": "30",
+      "Edges": "111",
+      "Sol": "",
+      "Category": "GEO",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/bandwidth_multicolor/GEOM/GEOM30a.col",
+    "file_link_label": "GEOM30a.col"
+  },
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

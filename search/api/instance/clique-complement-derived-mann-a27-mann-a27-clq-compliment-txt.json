@@ -1,0 +1,54 @@
+{
+  "id": "clique-complement-derived-mann-a27-mann-a27-clq-compliment-txt",
+  "name": "MANN_a27.clq-compliment",
+  "filename": "MANN_a27.clq-compliment.txt",
+  "problem": [
+    "minimum-vertex-cover",
+    "maximum-independent-set"
+  ],
+  "collection": "clique-complement-derived",
+  "family": "MANN_a27",
+  "graph": {
+    "vertices_declared": 378,
+    "edges_declared": 702,
+    "edge_records": 702,
+    "unique_undirected_edges": 702,
+    "self_loops": 0,
+    "max_vertex_id": 378
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "txt",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/vertex_cover/clique_complement/MANN_a27.clq-compliment.txt",
+    "sha256": "f5d59cd81c94fbb46b6a28c95e69eb9047f1ee418e1b7cf758d9e4685c566d64",
+    "size_bytes": 6351
+  },
+  "issues": [
+    "nonstandard_p_prefixed_edge_lines"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_of",
+      "target_ids": [
+        "color-additional-cliques-mann-a27-mann-a27-clq",
+        "dimacs-ii-clique-ftp-mirror-mann-a27-mann-a27-clq-b",
+        "dimacs-ii-clique-mann-a27-mann-a27-clq-b"
+      ],
+      "note": "This graph is the complement of the named clique instance(s): alpha(G) = omega(complement(G)) and tau(G) = |V| - alpha(G) (TODO.md \u00a710/\u00a752)."
+    }
+  ]
+}

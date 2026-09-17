@@ -1,0 +1,40 @@
+{
+  "id": "ieee-dcst-r100n1-r100n1",
+  "name": "R100n1",
+  "filename": "R100n1",
+  "problem": [
+    "degree-constrained-spanning-tree"
+  ],
+  "collection": "ieee-dcst",
+  "family": "R100n1",
+  "graph": {
+    "vertices_declared": 100,
+    "edges_declared": 4950,
+    "format_detail": "dense-distance-matrix",
+    "parse_consistent": true,
+    "degree_bound": null
+  },
+  "format": {
+    "name": "DCST-dense",
+    "variant": "dense-distance-matrix",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/spanning_tree/IEEE-Graphs/R100n1",
+    "sha256": "f020f9e128e01773e169aa278c519e73e234fceeef0f98601f24b5730a079346",
+    "size_bytes": 100900
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

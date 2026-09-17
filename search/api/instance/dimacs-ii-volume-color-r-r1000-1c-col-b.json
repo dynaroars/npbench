@@ -1,0 +1,39 @@
+{
+  "id": "dimacs-ii-volume-color-r-r1000-1c-col-b",
+  "name": "R1000.1c",
+  "filename": "R1000.1c.col.b",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-ii-volume-color",
+  "family": "R",
+  "graph": {
+    "vertices_declared": 1000,
+    "edges_declared": 485090,
+    "unique_undirected_edges": 485090,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/coloring/dimacs_volume_color/R1000.1c.col.b",
+    "sha256": "65ee110927ee0517a2c0887ffce887cc057f2ac60de5e57e68f98dcf1d21808b",
+    "size_bytes": 63868
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

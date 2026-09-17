@@ -1,0 +1,54 @@
+{
+  "id": "clique-complement-derived-p-hat1500-p-hat1500-2-clq-compliment-txt",
+  "name": "p_hat1500-2.clq-compliment",
+  "filename": "p_hat1500-2.clq-compliment.txt",
+  "problem": [
+    "minimum-vertex-cover",
+    "maximum-independent-set"
+  ],
+  "collection": "clique-complement-derived",
+  "family": "p_hat1500",
+  "graph": {
+    "vertices_declared": 1500,
+    "edges_declared": 555290,
+    "edge_records": 555290,
+    "unique_undirected_edges": 555290,
+    "self_loops": 0,
+    "max_vertex_id": 1500
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "txt",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/vertex_cover/clique_complement/p_hat1500-2.clq-compliment.txt",
+    "sha256": "fdcbea0b6115908ea3a31f448988469f34e00bd1740d810cfed7769035fe72e5",
+    "size_bytes": 5837767
+  },
+  "issues": [
+    "nonstandard_p_prefixed_edge_lines"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_of",
+      "target_ids": [
+        "color-additional-cliques-p-hat1500-p-hat1500-2-clq",
+        "dimacs-ii-clique-ftp-mirror-p-hat1500-p-hat1500-2-clq-b",
+        "dimacs-ii-clique-p-hat1500-p-hat1500-2-clq-b"
+      ],
+      "note": "This graph is the complement of the named clique instance(s): alpha(G) = omega(complement(G)) and tau(G) = |V| - alpha(G) (TODO.md \u00a710/\u00a752)."
+    }
+  ]
+}

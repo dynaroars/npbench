@@ -1,0 +1,58 @@
+{
+  "id": "shrd-dcst-sym-sym700-deg2",
+  "name": "sym700 (degree \u2264 2)",
+  "filename": "sym700",
+  "problem": [
+    "degree-constrained-spanning-tree"
+  ],
+  "collection": "shrd-dcst",
+  "family": "sym",
+  "graph": {
+    "vertices_declared": 70,
+    "edges_declared": 2415,
+    "format_detail": "triangular-distance-matrix",
+    "parse_consistent": true,
+    "degree_bound": 2
+  },
+  "format": {
+    "name": "DCST-dense",
+    "variant": "triangular-distance-matrix",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/spanning_tree/SHRD-Graphs/sym700",
+    "sha256": "1e490d2feaf2d62c831a210e5b2c01d77b788b3b2227793970a1bb5a363e97d3",
+    "size_bytes": 12315
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "spanningtree.org",
+    "section": "Spanning Tree Instances",
+    "table_name": "tab:spanningtree",
+    "row": {
+      "": "433",
+      "File": "sym700",
+      "Deg": "2",
+      "Sol[fn:1]": "2746"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/spanning_tree/SHRD-Graphs/sym700",
+    "file_link_label": "sym700"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol[fn:1]",
+      "raw": "2746",
+      "value": 2746,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

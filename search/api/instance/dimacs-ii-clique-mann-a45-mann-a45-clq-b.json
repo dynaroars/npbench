@@ -1,0 +1,47 @@
+{
+  "id": "dimacs-ii-clique-mann-a45-mann-a45-clq-b",
+  "name": "MANN_a45",
+  "filename": "MANN_a45.clq.b",
+  "problem": [
+    "maximum-clique"
+  ],
+  "collection": "dimacs-ii-clique",
+  "family": "MANN_a45",
+  "graph": {
+    "vertices_declared": 1035,
+    "edges_declared": 533115,
+    "unique_undirected_edges": 533115,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/clique/DIMACS_cliques/MANN_a45.clq.b",
+    "sha256": "6867f547e02e50a693afe5fc45a6bd78c1f7ea084ec5d9e2bee1d28bbd3fae7c",
+    "size_bytes": 69539
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_has_vertex_cover_instance",
+      "target_ids": [
+        "clique-complement-derived-mann-a45-mann-a45-clq-compliment-txt"
+      ],
+      "note": "The complement of this graph is hosted as a vertex-cover/independent-set instance."
+    }
+  ]
+}

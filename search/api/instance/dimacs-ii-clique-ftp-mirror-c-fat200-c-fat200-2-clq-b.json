@@ -1,0 +1,64 @@
+{
+  "id": "dimacs-ii-clique-ftp-mirror-c-fat200-c-fat200-2-clq-b",
+  "name": "c-fat200-2",
+  "filename": "c-fat200-2.clq.b",
+  "problem": [
+    "maximum-clique"
+  ],
+  "collection": "dimacs-ii-clique-ftp-mirror",
+  "family": "c-fat200",
+  "graph": {
+    "vertices_declared": 200,
+    "edges_declared": 3235,
+    "unique_undirected_edges": 3235,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/clique/DIMACS_FTP/c-fat200-2.clq.b",
+    "sha256": "e84440b12a5406ee21b8841ac40ecb2165dc9c60e8b68c3acb20c079b0d4eeb8",
+    "size_bytes": 2941
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "clique.org",
+    "section": "DIMACS Instances",
+    "table_name": "tab:dimacs",
+    "row": {
+      "": "14",
+      "File": "c-fat200-2",
+      "Max Clique[fn:1]": "24"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/clique/DIMACS_cliques/c-fat200-2.clq.b",
+    "file_link_label": "c-fat200-2"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Max Clique[fn:1]",
+      "raw": "24",
+      "value": 24,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_has_vertex_cover_instance",
+      "target_ids": [
+        "clique-complement-derived-c-fat200-c-fat200-2-clq-compliment-txt"
+      ],
+      "note": "The complement of this graph is hosted as a vertex-cover/independent-set instance."
+    }
+  ]
+}

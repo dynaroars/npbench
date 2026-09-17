@@ -1,0 +1,60 @@
+{
+  "id": "dimacs-color-coloring-wap07-wap07a-col-b",
+  "name": "wap07a",
+  "filename": "wap07a.col.b",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "wap07",
+  "graph": {
+    "vertices_declared": 1809,
+    "edges_declared": 103368,
+    "unique_undirected_edges": 103368,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color_bin_format/wap07a.col.b",
+    "sha256": "e1a90603f8ba9223e4e8a07592e8c79dde9237bdb5a7dd07d94695f1801eeb74",
+    "size_bytes": 205459
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "114",
+      "File": "wap07a.col",
+      "Vertices": "1809",
+      "Edges": "103368",
+      "Sol": "?",
+      "Category": "KOS",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/wap07a.col",
+    "file_link_label": "wap07a.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "?",
+      "value": null,
+      "is_lower_bound": false,
+      "status": "unknown"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "unknown",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

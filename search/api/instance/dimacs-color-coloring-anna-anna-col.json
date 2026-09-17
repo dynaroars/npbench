@@ -1,0 +1,64 @@
+{
+  "id": "dimacs-color-coloring-anna-anna-col",
+  "name": "anna",
+  "filename": "anna.col",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "anna",
+  "graph": {
+    "vertices_declared": 138,
+    "edges_declared": 986,
+    "edge_records": 986,
+    "unique_undirected_edges": 493,
+    "self_loops": 0,
+    "max_vertex_id": 138
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color/anna.col",
+    "sha256": "94907497db819e1375db6f20273cc582f2b6601bfa21e9bdf72b47d3533cf22a",
+    "size_bytes": 8497
+  },
+  "issues": [
+    "both_uv_and_vu_present"
+  ],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "45",
+      "File": "anna.col",
+      "Vertices": "138",
+      "Edges": "493",
+      "Sol": "11",
+      "Category": "SGB",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/anna.col",
+    "file_link_label": "anna.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "11",
+      "value": 11,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

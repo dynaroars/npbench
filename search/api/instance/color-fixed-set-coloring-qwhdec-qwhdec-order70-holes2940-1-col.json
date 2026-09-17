@@ -1,0 +1,53 @@
+{
+  "id": "color-fixed-set-coloring-qwhdec-qwhdec-order70-holes2940-1-col",
+  "name": "qwhdec.order70.holes2940.1",
+  "filename": "qwhdec.order70.holes2940.1.col",
+  "problem": [
+    "fixed-set-coloring"
+  ],
+  "collection": "color-fixed-set-coloring",
+  "family": "qwhdec",
+  "graph": {
+    "vertices_declared": 4900,
+    "edges_declared": 338100,
+    "edge_records": 338100,
+    "unique_undirected_edges": 338100,
+    "self_loops": 0,
+    "max_vertex_id": 4900
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/fixed_set_color/qwhdec.order70.holes2940.1.col",
+    "sha256": "3f476f9451d6bc505c2feb5d50e6dad2eaa1985270458bced6fd99fff05bc19e",
+    "size_bytes": 4538046
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Coloring with Fixed Set instances",
+    "table_name": "tab:fixedset",
+    "row": {
+      "": "15",
+      "File": "qqwhdec.order70.holes2940.1.col",
+      "Category": "GOM1",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/fixed_set_color/qwhdec.order70.holes2940.1.col",
+    "file_link_label": "qqwhdec.order70.holes2940.1.col"
+  },
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

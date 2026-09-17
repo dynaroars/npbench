@@ -1,0 +1,64 @@
+{
+  "id": "dimacs-ii-clique-mann-a81-mann-a81-clq-b",
+  "name": "MANN_a81",
+  "filename": "MANN_a81.clq.b",
+  "problem": [
+    "maximum-clique"
+  ],
+  "collection": "dimacs-ii-clique",
+  "family": "MANN_a81",
+  "graph": {
+    "vertices_declared": 3321,
+    "edges_declared": 5506380,
+    "unique_undirected_edges": 5506380,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/clique/DIMACS_cliques/MANN_a81.clq.b",
+    "sha256": "ab4a2f55d9adc8b90ebe5150d3206b6abc8e21c0b0376ebec5d36ff73389f720",
+    "size_bytes": 691275
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "clique.org",
+    "section": "DIMACS Instances",
+    "table_name": "tab:dimacs",
+    "row": {
+      "": "36",
+      "File": "MANN_a81",
+      "Max Clique[fn:1]": "$\\ge$ 1100"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/clique/DIMACS_cliques/MANN_a81.clq.b",
+    "file_link_label": "MANN_a81"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Max Clique[fn:1]",
+      "raw": "$\\ge$ 1100",
+      "value": 1100,
+      "is_lower_bound": true,
+      "status": "lower-bound-only-historical"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "lower-bound-only-historical",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_has_vertex_cover_instance",
+      "target_ids": [
+        "clique-complement-derived-mann-a81-mann-a81-clq-compliment-txt"
+      ],
+      "note": "The complement of this graph is hosted as a vertex-cover/independent-set instance."
+    }
+  ]
+}

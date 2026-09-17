@@ -1,0 +1,64 @@
+{
+  "id": "dimacs-color-coloring-dsjc500-dsjc500-9-col",
+  "name": "DSJC500.9",
+  "filename": "DSJC500.9.col",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "DSJC500",
+  "graph": {
+    "vertices_declared": 500,
+    "edges_declared": 224874,
+    "edge_records": 112437,
+    "unique_undirected_edges": 112437,
+    "self_loops": 0,
+    "max_vertex_id": 500
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color/DSJC500.9.col",
+    "sha256": "95276841dffcde7c04de2fc1ae8e43b6c7b84173b4a9646b1cc6b392a3bd7b39",
+    "size_bytes": 1076265
+  },
+  "issues": [
+    "edge_record_count_mismatch"
+  ],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "9",
+      "File": "(*)DSJC500.9.col",
+      "Vertices": "500",
+      "Edges": "224874",
+      "Sol": "?",
+      "Category": "DSJ",
+      "Note": "# edges should be[fn:1] 112437"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/DSJC500.9.col",
+    "file_link_label": "(*)DSJC500.9.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "?",
+      "value": null,
+      "is_lower_bound": false,
+      "status": "unknown"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "unknown",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

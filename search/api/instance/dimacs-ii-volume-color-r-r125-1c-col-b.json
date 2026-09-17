@@ -1,0 +1,39 @@
+{
+  "id": "dimacs-ii-volume-color-r-r125-1c-col-b",
+  "name": "R125.1c",
+  "filename": "R125.1c.col.b",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-ii-volume-color",
+  "family": "R",
+  "graph": {
+    "vertices_declared": 125,
+    "edges_declared": 7501,
+    "unique_undirected_edges": 7501,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/coloring/dimacs_volume_color/R125.1c.col.b",
+    "sha256": "06c0fef339e8c67286cbd272db498e7b216e74c7901383a546c78f84c66125ad",
+    "size_bytes": 1897
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

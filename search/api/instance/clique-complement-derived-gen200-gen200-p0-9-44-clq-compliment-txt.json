@@ -1,0 +1,52 @@
+{
+  "id": "clique-complement-derived-gen200-gen200-p0-9-44-clq-compliment-txt",
+  "name": "gen200_p0.9_44.clq-compliment",
+  "filename": "gen200_p0.9_44.clq-compliment.txt",
+  "problem": [
+    "minimum-vertex-cover",
+    "maximum-independent-set"
+  ],
+  "collection": "clique-complement-derived",
+  "family": "gen200",
+  "graph": {
+    "vertices_declared": 200,
+    "edges_declared": 1990,
+    "edge_records": 1990,
+    "unique_undirected_edges": 1990,
+    "self_loops": 0,
+    "max_vertex_id": 200
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "txt",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/vertex_cover/clique_complement/gen200_p0.9_44.clq-compliment.txt",
+    "sha256": "98327ca4ac5723f2a739472b0c90b94843bbeed11d22d6d4e7b3f6cec89ea497",
+    "size_bytes": 17824
+  },
+  "issues": [
+    "nonstandard_p_prefixed_edge_lines"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_of",
+      "target_ids": [
+        "color-additional-cliques-gen200-gen200-p0-9-44-clq"
+      ],
+      "note": "This graph is the complement of the named clique instance(s): alpha(G) = omega(complement(G)) and tau(G) = |V| - alpha(G) (TODO.md \u00a710/\u00a752)."
+    }
+  ]
+}

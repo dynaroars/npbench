@@ -1,0 +1,66 @@
+{
+  "id": "color-additional-cliques-c1000-9-c1000-9-clq",
+  "name": "C1000.9",
+  "filename": "C1000.9.clq",
+  "problem": [
+    "maximum-clique"
+  ],
+  "collection": "color-additional-cliques",
+  "family": "C1000.9",
+  "graph": {
+    "vertices_declared": 1000,
+    "edges_declared": 450079,
+    "edge_records": 450079,
+    "unique_undirected_edges": 450079,
+    "self_loops": 0,
+    "max_vertex_id": 1000
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "clq",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/clique/Additional_cliques/C1000.9.clq",
+    "sha256": "3c63c9b0f172788a96f0940cf165a6b4ff9464e9cd261ea24c1c5724d0402129",
+    "size_bytes": 4405136
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "clique.org",
+    "section": "Additional Instances",
+    "table_name": null,
+    "row": {
+      "": "10",
+      "File": "C1000.9",
+      "Max Clique[fn:1]": "$\\ge$ 68"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/clique/Additional_cliques/C1000.9.clq",
+    "file_link_label": "C1000.9"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Max Clique[fn:1]",
+      "raw": "$\\ge$ 68",
+      "value": 68,
+      "is_lower_bound": true,
+      "status": "lower-bound-only-historical"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "lower-bound-only-historical",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_has_vertex_cover_instance",
+      "target_ids": [
+        "clique-complement-derived-c1000-9-c1000-9-clq-compliment-txt"
+      ],
+      "note": "The complement of this graph is hosted as a vertex-cover/independent-set instance."
+    }
+  ]
+}

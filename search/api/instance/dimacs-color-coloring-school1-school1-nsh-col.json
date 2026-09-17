@@ -1,0 +1,62 @@
+{
+  "id": "dimacs-color-coloring-school1-school1-nsh-col",
+  "name": "school1_nsh",
+  "filename": "school1_nsh.col",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "school1",
+  "graph": {
+    "vertices_declared": 352,
+    "edges_declared": 14612,
+    "edge_records": 14612,
+    "unique_undirected_edges": 14612,
+    "self_loops": 0,
+    "max_vertex_id": 352
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color/school1_nsh.col",
+    "sha256": "1176f8ff58d903d0486125f6020c195d7c6f99494fadc57076364b6b9274f1b1",
+    "size_bytes": 137498
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "41",
+      "File": "(*)school1_nsh.col",
+      "Vertices": "352",
+      "Edges": "14612",
+      "Sol": "?",
+      "Category": "SCH",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/school1_nsh.col",
+    "file_link_label": "(*)school1_nsh.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "?",
+      "value": null,
+      "is_lower_bound": false,
+      "status": "unknown"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "unknown",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

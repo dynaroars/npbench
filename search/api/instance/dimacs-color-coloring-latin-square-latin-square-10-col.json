@@ -1,0 +1,62 @@
+{
+  "id": "dimacs-color-coloring-latin-square-latin-square-10-col",
+  "name": "latin_square_10",
+  "filename": "latin_square_10.col",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "latin_square",
+  "graph": {
+    "vertices_declared": 900,
+    "edges_declared": 307350,
+    "edge_records": 307350,
+    "unique_undirected_edges": 307350,
+    "self_loops": 0,
+    "max_vertex_id": 900
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color/latin_square_10.col",
+    "sha256": "7c05fafb0a2dcd8157ac7b81d53bfc68fe618f15eadb73be94c7b48040e047b3",
+    "size_bytes": 2999870
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "22",
+      "File": "(*)latin_square_10.col",
+      "Vertices": "900",
+      "Edges": "307350",
+      "Sol": "?",
+      "Category": "LAT",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/latin_square_10.col",
+    "file_link_label": "(*)latin_square_10.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "?",
+      "value": null,
+      "is_lower_bound": false,
+      "status": "unknown"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "unknown",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "bhoslib-mis-frb53-frb53-24-1-mis",
+  "name": "frb53-24-1",
+  "filename": "frb53-24-1.mis",
+  "problem": [
+    "minimum-vertex-cover",
+    "maximum-independent-set"
+  ],
+  "collection": "bhoslib-mis",
+  "family": "frb53",
+  "graph": {
+    "vertices_declared": 1272,
+    "edges_declared": 94227,
+    "edge_records": 94227,
+    "unique_undirected_edges": 94227,
+    "self_loops": 0,
+    "max_vertex_id": 1272
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "mis",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/vertex_cover/benchmarks/frb53-24-mis/frb53-24-1.mis",
+    "sha256": "4f59bfc052596b338fb8a39610aad0b87b196a70964f3889e3d8bec02484bd61",
+    "size_bytes": 1063469
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

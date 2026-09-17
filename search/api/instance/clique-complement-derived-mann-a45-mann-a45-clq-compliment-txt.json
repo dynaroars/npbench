@@ -1,0 +1,54 @@
+{
+  "id": "clique-complement-derived-mann-a45-mann-a45-clq-compliment-txt",
+  "name": "MANN_a45.clq-compliment",
+  "filename": "MANN_a45.clq-compliment.txt",
+  "problem": [
+    "minimum-vertex-cover",
+    "maximum-independent-set"
+  ],
+  "collection": "clique-complement-derived",
+  "family": "MANN_a45",
+  "graph": {
+    "vertices_declared": 1035,
+    "edges_declared": 1980,
+    "edge_records": 1980,
+    "unique_undirected_edges": 1980,
+    "self_loops": 0,
+    "max_vertex_id": 1035
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "txt",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/vertex_cover/clique_complement/MANN_a45.clq-compliment.txt",
+    "sha256": "8366465ea40e8ab7782b678d04b31bb5550687118a4bac48d3c7aa81e57034af",
+    "size_bytes": 18575
+  },
+  "issues": [
+    "nonstandard_p_prefixed_edge_lines"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_of",
+      "target_ids": [
+        "color-additional-cliques-mann-a45-mann-a45-clq",
+        "dimacs-ii-clique-ftp-mirror-mann-a45-mann-a45-clq-b",
+        "dimacs-ii-clique-mann-a45-mann-a45-clq-b"
+      ],
+      "note": "This graph is the complement of the named clique instance(s): alpha(G) = omega(complement(G)) and tau(G) = |V| - alpha(G) (TODO.md \u00a710/\u00a752)."
+    }
+  ]
+}

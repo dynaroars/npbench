@@ -1,0 +1,53 @@
+{
+  "id": "clique-complement-derived-brock800-brock800-1-clq-compliment-txt",
+  "name": "brock800_1.clq-compliment",
+  "filename": "brock800_1.clq-compliment.txt",
+  "problem": [
+    "minimum-vertex-cover",
+    "maximum-independent-set"
+  ],
+  "collection": "clique-complement-derived",
+  "family": "brock800",
+  "graph": {
+    "vertices_declared": 800,
+    "edges_declared": 112095,
+    "edge_records": 112095,
+    "unique_undirected_edges": 112095,
+    "self_loops": 0,
+    "max_vertex_id": 800
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "txt",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/vertex_cover/clique_complement/brock800_1.clq-compliment.txt",
+    "sha256": "c5533767015f0a29d4fe4c6178732eaf4ce61124f11725f7f311fe72b366ac6f",
+    "size_bytes": 1090577
+  },
+  "issues": [
+    "nonstandard_p_prefixed_edge_lines"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_of",
+      "target_ids": [
+        "dimacs-ii-clique-ftp-mirror-brock800-brock800-1-clq-b",
+        "dimacs-ii-clique-brock800-brock800-1-clq-b"
+      ],
+      "note": "This graph is the complement of the named clique instance(s): alpha(G) = omega(complement(G)) and tau(G) = |V| - alpha(G) (TODO.md \u00a710/\u00a752)."
+    }
+  ]
+}

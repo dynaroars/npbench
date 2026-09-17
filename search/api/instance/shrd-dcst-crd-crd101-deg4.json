@@ -1,0 +1,58 @@
+{
+  "id": "shrd-dcst-crd-crd101-deg4",
+  "name": "crd101 (degree \u2264 4)",
+  "filename": "crd101",
+  "problem": [
+    "degree-constrained-spanning-tree"
+  ],
+  "collection": "shrd-dcst",
+  "family": "crd",
+  "graph": {
+    "vertices_declared": 100,
+    "edges_declared": 4950,
+    "format_detail": "coordinates-2d",
+    "parse_consistent": true,
+    "degree_bound": 4
+  },
+  "format": {
+    "name": "DCST-dense",
+    "variant": "coordinates-2d",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/spanning_tree/SHRD-Graphs/crd101",
+    "sha256": "6161fb591f783ea83ffbf2c3be6aa8a58f93d66843eb9dac1b76c36bce9cceee",
+    "size_bytes": 1020
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "spanningtree.org",
+    "section": "Spanning Tree Instances",
+    "table_name": "tab:spanningtree",
+    "row": {
+      "": "7",
+      "File": "crd101",
+      "Deg": "4",
+      "Sol[fn:1]": "*7004*"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/spanning_tree/SHRD-Graphs/crd101",
+    "file_link_label": "crd101"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol[fn:1]",
+      "raw": "*7004*",
+      "value": 7004,
+      "is_lower_bound": false,
+      "status": "historical-unverified-optimal"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified-optimal",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "dimacs-color-coloring-flat-flat300-28-0-col-b",
+  "name": "flat300_28_0",
+  "filename": "flat300_28_0.col.b",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "flat",
+  "graph": {
+    "vertices_declared": 300,
+    "edges_declared": 21695,
+    "unique_undirected_edges": 21695,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color_bin_format/flat300_28_0.col.b",
+    "sha256": "87ff21cc457edf53047fcf5a90081fb11329a4a8fd2a7af109147535965a54c3",
+    "size_bytes": 6214
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "bhoslib-clique-frb100-frb100-40-clq",
+  "name": "frb100-40",
+  "filename": "frb100-40.clq",
+  "problem": [
+    "maximum-clique"
+  ],
+  "collection": "bhoslib-clique",
+  "family": "frb100",
+  "graph": {
+    "vertices_declared": 4000,
+    "edges_declared": 7425226,
+    "edge_records": 7425226,
+    "unique_undirected_edges": 7425226,
+    "self_loops": 0,
+    "max_vertex_id": 4000
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "clq",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/clique/benchmarks/frb100-40.clq",
+    "sha256": "65f906a9b5b52551714ec291050761fcdc18e0c8d5652c2196964837a88a21b3",
+    "size_bytes": 92412177
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

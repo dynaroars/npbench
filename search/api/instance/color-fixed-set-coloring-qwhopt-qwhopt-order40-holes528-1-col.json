@@ -1,0 +1,53 @@
+{
+  "id": "color-fixed-set-coloring-qwhopt-qwhopt-order40-holes528-1-col",
+  "name": "qwhopt.order40.holes528.1",
+  "filename": "qwhopt.order40.holes528.1.col",
+  "problem": [
+    "fixed-set-coloring"
+  ],
+  "collection": "color-fixed-set-coloring",
+  "family": "qwhopt",
+  "graph": {
+    "vertices_declared": 1600,
+    "edges_declared": 62400,
+    "edge_records": 62400,
+    "unique_undirected_edges": 62400,
+    "self_loops": 0,
+    "max_vertex_id": 1600
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/fixed_set_color/qwhopt.order40.holes528.1.col",
+    "sha256": "4088dcd90726e08e665acff3e3f391c92c8ae33c8f973e4c4f84cc8736388f1a",
+    "size_bytes": 672996
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Coloring with Fixed Set instances",
+    "table_name": "tab:fixedset",
+    "row": {
+      "": "21",
+      "File": "qqwhopt.order40.holes528.1.col",
+      "Category": "GOM1",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/fixed_set_color/qwhopt.order40.holes528.1.col",
+    "file_link_label": "qqwhopt.order40.holes528.1.col"
+  },
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

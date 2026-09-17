@@ -1,0 +1,60 @@
+{
+  "id": "dimacs-color-coloring-5-fullins-5-fullins-3-col-b",
+  "name": "5-FullIns_3",
+  "filename": "5-FullIns_3.col.b",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "5-FullIns",
+  "graph": {
+    "vertices_declared": 154,
+    "edges_declared": 792,
+    "unique_undirected_edges": 792,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color_bin_format/5-FullIns_3.col.b",
+    "sha256": "b958585c49146d89833662621a30acc9af7e871e50eee0df9f7cb0622878f800",
+    "size_bytes": 1739
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "106",
+      "File": "(*)5-FullIns_3.col",
+      "Vertices": "154",
+      "Edges": "792",
+      "Sol": "?",
+      "Category": "CAR",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/5-FullIns_3.col",
+    "file_link_label": "(*)5-FullIns_3.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "?",
+      "value": null,
+      "is_lower_bound": false,
+      "status": "unknown"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "unknown",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

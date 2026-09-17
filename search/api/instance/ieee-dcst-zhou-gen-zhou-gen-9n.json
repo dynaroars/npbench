@@ -1,0 +1,40 @@
+{
+  "id": "ieee-dcst-zhou-gen-zhou-gen-9n",
+  "name": "zhou-gen-9n",
+  "filename": "zhou-gen-9n",
+  "problem": [
+    "degree-constrained-spanning-tree"
+  ],
+  "collection": "ieee-dcst",
+  "family": "zhou-gen",
+  "graph": {
+    "vertices_declared": 9,
+    "edges_declared": 36,
+    "format_detail": "dense-distance-matrix",
+    "parse_consistent": true,
+    "degree_bound": null
+  },
+  "format": {
+    "name": "DCST-dense",
+    "variant": "dense-distance-matrix",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/spanning_tree/IEEE-Graphs/zhou-gen-9n",
+    "sha256": "1692a555f2477ccf835cf6337e458e2618b11e6c43f3f552bc0a7e4260f581dd",
+    "size_bytes": 610
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

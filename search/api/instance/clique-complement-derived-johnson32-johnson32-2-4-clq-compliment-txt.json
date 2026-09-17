@@ -1,0 +1,53 @@
+{
+  "id": "clique-complement-derived-johnson32-johnson32-2-4-clq-compliment-txt",
+  "name": "johnson32-2-4.clq-compliment",
+  "filename": "johnson32-2-4.clq-compliment.txt",
+  "problem": [
+    "minimum-vertex-cover",
+    "maximum-independent-set"
+  ],
+  "collection": "clique-complement-derived",
+  "family": "johnson32",
+  "graph": {
+    "vertices_declared": 496,
+    "edges_declared": 14880,
+    "edge_records": 14880,
+    "unique_undirected_edges": 14880,
+    "self_loops": 0,
+    "max_vertex_id": 496
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "txt",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/vertex_cover/clique_complement/johnson32-2-4.clq-compliment.txt",
+    "sha256": "b3162883992a6a4eb7eec0374201646b14391944a0cee0c80dbe782085666c99",
+    "size_bytes": 142337
+  },
+  "issues": [
+    "nonstandard_p_prefixed_edge_lines"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_of",
+      "target_ids": [
+        "dimacs-ii-clique-ftp-mirror-johnson32-johnson32-2-4-clq-b",
+        "dimacs-ii-clique-johnson32-johnson32-2-4-clq-b"
+      ],
+      "note": "This graph is the complement of the named clique instance(s): alpha(G) = omega(complement(G)) and tau(G) = |V| - alpha(G) (TODO.md \u00a710/\u00a752)."
+    }
+  ]
+}

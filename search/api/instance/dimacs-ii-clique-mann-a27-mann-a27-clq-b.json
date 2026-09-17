@@ -1,0 +1,64 @@
+{
+  "id": "dimacs-ii-clique-mann-a27-mann-a27-clq-b",
+  "name": "MANN_a27",
+  "filename": "MANN_a27.clq.b",
+  "problem": [
+    "maximum-clique"
+  ],
+  "collection": "dimacs-ii-clique",
+  "family": "MANN_a27",
+  "graph": {
+    "vertices_declared": 378,
+    "edges_declared": 70551,
+    "unique_undirected_edges": 70551,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/clique/DIMACS_cliques/MANN_a27.clq.b",
+    "sha256": "c8193a725ab7b868d564f3b49ee8a996ba228ce8257b73226974ab3a21eb4fdd",
+    "size_bytes": 10071
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "clique.org",
+    "section": "DIMACS Instances",
+    "table_name": "tab:dimacs",
+    "row": {
+      "": "34",
+      "File": "MANN_a27",
+      "Max Clique[fn:1]": "126"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/clique/DIMACS_cliques/MANN_a27.clq.b",
+    "file_link_label": "MANN_a27"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Max Clique[fn:1]",
+      "raw": "126",
+      "value": 126,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_has_vertex_cover_instance",
+      "target_ids": [
+        "clique-complement-derived-mann-a27-mann-a27-clq-compliment-txt"
+      ],
+      "note": "The complement of this graph is hosted as a vertex-cover/independent-set instance."
+    }
+  ]
+}

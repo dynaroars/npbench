@@ -1,0 +1,53 @@
+{
+  "id": "clique-complement-derived-san1000-san1000-clq-compliment-txt",
+  "name": "san1000.clq-compliment",
+  "filename": "san1000.clq-compliment.txt",
+  "problem": [
+    "minimum-vertex-cover",
+    "maximum-independent-set"
+  ],
+  "collection": "clique-complement-derived",
+  "family": "san1000",
+  "graph": {
+    "vertices_declared": 1000,
+    "edges_declared": 249000,
+    "edge_records": 249000,
+    "unique_undirected_edges": 249000,
+    "self_loops": 0,
+    "max_vertex_id": 1000
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "txt",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/vertex_cover/clique_complement/san1000.clq-compliment.txt",
+    "sha256": "46dee07a69fadfad7161a702fb5c6d6dd59fd98f171bfcfd9af342c092af0772",
+    "size_bytes": 2436539
+  },
+  "issues": [
+    "nonstandard_p_prefixed_edge_lines"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_of",
+      "target_ids": [
+        "dimacs-ii-clique-ftp-mirror-san1000-san1000-clq-b",
+        "dimacs-ii-clique-san1000-san1000-clq-b"
+      ],
+      "note": "This graph is the complement of the named clique instance(s): alpha(G) = omega(complement(G)) and tau(G) = |V| - alpha(G) (TODO.md \u00a710/\u00a752)."
+    }
+  ]
+}

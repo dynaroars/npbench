@@ -1,0 +1,57 @@
+{
+  "id": "color-bandwidth-multicoloring-r-r75-1gb-col",
+  "name": "R75_1gb",
+  "filename": "R75_1gb.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "R",
+  "graph": {
+    "vertices_declared": 70,
+    "edges_declared": 251,
+    "edge_records": 251,
+    "unique_undirected_edges": 251,
+    "self_loops": 0,
+    "max_vertex_id": 70
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/R75_1gb.col",
+    "sha256": "fa2b596b9bf96ec8fc80433ad6805d8743b857dc11aebfc329e5f7fedeb73b83",
+    "size_bytes": 2836
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Bandwidth and Multicoloring instances",
+    "table_name": "tab:bandwidth",
+    "row": {
+      "": "68",
+      "File": "R75_1gb.col",
+      "Vertices": "",
+      "Edges": "",
+      "Sol": "",
+      "Category": "MUC",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/bandwidth_multicolor/Instances_g/R75_1gb.col",
+    "file_link_label": "R75_1gb.col"
+  },
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

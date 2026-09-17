@@ -1,0 +1,39 @@
+{
+  "id": "dimacs-dfmax-benchmark-r-r200-5-b",
+  "name": "r200.5",
+  "filename": "r200.5.b",
+  "problem": [],
+  "collection": "dimacs-dfmax-benchmark",
+  "family": "r",
+  "graph": {
+    "vertices_declared": 200,
+    "edges_declared": 20072,
+    "unique_undirected_edges": 10036,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/benchmark/r200.5.b",
+    "sha256": "54f3acc24352af8110b9b6ab3aa71fd58a2a812a5c3b3f75bf342986113f41f6",
+    "size_bytes": 2620
+  },
+  "issues": [
+    "declared_edges_is_2x_decoded_directed_count"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

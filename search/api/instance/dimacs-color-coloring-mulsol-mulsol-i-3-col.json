@@ -1,0 +1,62 @@
+{
+  "id": "dimacs-color-coloring-mulsol-mulsol-i-3-col",
+  "name": "mulsol.i.3",
+  "filename": "mulsol.i.3.col",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "mulsol",
+  "graph": {
+    "vertices_declared": 184,
+    "edges_declared": 3916,
+    "edge_records": 3916,
+    "unique_undirected_edges": 3916,
+    "self_loops": 0,
+    "max_vertex_id": 184
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color/mulsol.i.3.col",
+    "sha256": "d1529e02020620951561f938544cd71fb3b90cbb1d5b92580b6e81fc369b3102",
+    "size_bytes": 32861
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "37",
+      "File": "mulsol.i.3.col",
+      "Vertices": "184",
+      "Edges": "3916",
+      "Sol": "31",
+      "Category": "REG",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/mulsol.i.3.col",
+    "file_link_label": "mulsol.i.3.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "31",
+      "value": 31,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

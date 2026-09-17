@@ -1,0 +1,60 @@
+{
+  "id": "dimacs-color-coloring-ash608gpia-ash608gpia-col-b",
+  "name": "ash608GPIA",
+  "filename": "ash608GPIA.col.b",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "ash608GPIA",
+  "graph": {
+    "vertices_declared": 1216,
+    "edges_declared": 7844,
+    "unique_undirected_edges": 7844,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color_bin_format/ash608GPIA.col.b",
+    "sha256": "b1bc0ab9b9fc7aac03d961d15d52bf5bc9b6abdd9f09b067a928a6aa4a5d6ea5",
+    "size_bytes": 93493
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "80",
+      "File": "ash608GPIA.col",
+      "Vertices": "1216",
+      "Edges": "7844",
+      "Sol": "?",
+      "Category": "HOS",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/ash608GPIA.col",
+    "file_link_label": "ash608GPIA.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "?",
+      "value": null,
+      "is_lower_bound": false,
+      "status": "unknown"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "unknown",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

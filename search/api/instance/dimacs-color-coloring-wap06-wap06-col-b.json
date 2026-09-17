@@ -1,0 +1,41 @@
+{
+  "id": "dimacs-color-coloring-wap06-wap06-col-b",
+  "name": "wap06",
+  "filename": "wap06.col.b",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "wap06",
+  "graph": {
+    "vertices_declared": 947,
+    "edges_declared": 43571,
+    "unique_undirected_edges": 43532,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color_bin_format/wap06.col.b",
+    "sha256": "d345ca277639df1fb3134df79d43f77e0b6aad563d3225f5a11bc0a1c463d05a",
+    "size_bytes": 56547
+  },
+  "issues": [
+    "declared_edges_disagree_with_decoded"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

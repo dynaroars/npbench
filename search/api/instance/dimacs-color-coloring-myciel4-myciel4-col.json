@@ -1,0 +1,62 @@
+{
+  "id": "dimacs-color-coloring-myciel4-myciel4-col",
+  "name": "myciel4",
+  "filename": "myciel4.col",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "myciel4",
+  "graph": {
+    "vertices_declared": 23,
+    "edges_declared": 71,
+    "edge_records": 71,
+    "unique_undirected_edges": 71,
+    "self_loops": 0,
+    "max_vertex_id": 23
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color/myciel4.col",
+    "sha256": "7eb84027ef3ba0a8337c871b4342a06d97ea4a8e31121c9e2cee946f6a49afb3",
+    "size_bytes": 727
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "70",
+      "File": "myciel4.col",
+      "Vertices": "23",
+      "Edges": "71",
+      "Sol": "5",
+      "Category": "MYC",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/myciel4.col",
+    "file_link_label": "myciel4.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "5",
+      "value": 5,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

@@ -1,0 +1,54 @@
+{
+  "id": "clique-complement-derived-keller6-keller6-clq-compliment-txt",
+  "name": "keller6.clq-compliment",
+  "filename": "keller6.clq-compliment.txt",
+  "problem": [
+    "minimum-vertex-cover",
+    "maximum-independent-set"
+  ],
+  "collection": "clique-complement-derived",
+  "family": "keller6",
+  "graph": {
+    "vertices_declared": 3361,
+    "edges_declared": 1026582,
+    "edge_records": 1026582,
+    "unique_undirected_edges": 1026582,
+    "self_loops": 0,
+    "max_vertex_id": 3361
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "txt",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/vertex_cover/clique_complement/keller6.clq-compliment.txt",
+    "sha256": "4cf7658f1a25d1f926dfddceef6cec660b539678b2848b2e93248dd253772670",
+    "size_bytes": 11687696
+  },
+  "issues": [
+    "nonstandard_p_prefixed_edge_lines"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_of",
+      "target_ids": [
+        "color-additional-cliques-keller6-keller6-clq",
+        "dimacs-ii-clique-ftp-mirror-keller6-keller6-clq-b",
+        "dimacs-ii-clique-keller6-keller6-clq-b"
+      ],
+      "note": "This graph is the complement of the named clique instance(s): alpha(G) = omega(complement(G)) and tau(G) = |V| - alpha(G) (TODO.md \u00a710/\u00a752)."
+    }
+  ]
+}

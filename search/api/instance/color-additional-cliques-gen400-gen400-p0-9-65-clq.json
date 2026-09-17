@@ -1,0 +1,66 @@
+{
+  "id": "color-additional-cliques-gen400-gen400-p0-9-65-clq",
+  "name": "gen400_p0.9_65",
+  "filename": "gen400_p0.9_65.clq",
+  "problem": [
+    "maximum-clique"
+  ],
+  "collection": "color-additional-cliques",
+  "family": "gen400",
+  "graph": {
+    "vertices_declared": 400,
+    "edges_declared": 71820,
+    "edge_records": 71820,
+    "unique_undirected_edges": 71820,
+    "self_loops": 0,
+    "max_vertex_id": 400
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "clq",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/clique/Additional_cliques/gen400_p0.9_65.clq",
+    "sha256": "2c99c53bb3c124307edfe2214bfb4ffed0919324a6d75004821724aaf5140923",
+    "size_bytes": 679891
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "clique.org",
+    "section": "Additional Instances",
+    "table_name": null,
+    "row": {
+      "": "19",
+      "File": "gen400_p0.9_65",
+      "Max Clique[fn:1]": "65"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/clique/Additional_cliques/gen400_p0.9_65.clq",
+    "file_link_label": "gen400_p0.9_65 "
+  },
+  "solution": {
+    "legacy": {
+      "column": "Max Clique[fn:1]",
+      "raw": "65",
+      "value": 65,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_has_vertex_cover_instance",
+      "target_ids": [
+        "clique-complement-derived-gen400-gen400-p0-9-65-clq-compliment-txt"
+      ],
+      "note": "The complement of this graph is hosted as a vertex-cover/independent-set instance."
+    }
+  ]
+}

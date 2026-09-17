@@ -1,0 +1,53 @@
+{
+  "id": "clique-complement-derived-hamming8-hamming8-2-clq-compliment-txt",
+  "name": "hamming8-2.clq-compliment",
+  "filename": "hamming8-2.clq-compliment.txt",
+  "problem": [
+    "minimum-vertex-cover",
+    "maximum-independent-set"
+  ],
+  "collection": "clique-complement-derived",
+  "family": "hamming8",
+  "graph": {
+    "vertices_declared": 256,
+    "edges_declared": 1024,
+    "edge_records": 1024,
+    "unique_undirected_edges": 1024,
+    "self_loops": 0,
+    "max_vertex_id": 256
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "txt",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/vertex_cover/clique_complement/hamming8-2.clq-compliment.txt",
+    "sha256": "6ccff1b62a1e2bbbc59e16f01c8aec9660177a577d3f0cfb43f1343da1404efd",
+    "size_bytes": 9392
+  },
+  "issues": [
+    "nonstandard_p_prefixed_edge_lines"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_of",
+      "target_ids": [
+        "dimacs-ii-clique-ftp-mirror-hamming8-hamming8-2-clq-b",
+        "dimacs-ii-clique-hamming8-hamming8-2-clq-b"
+      ],
+      "note": "This graph is the complement of the named clique instance(s): alpha(G) = omega(complement(G)) and tau(G) = |V| - alpha(G) (TODO.md \u00a710/\u00a752)."
+    }
+  ]
+}

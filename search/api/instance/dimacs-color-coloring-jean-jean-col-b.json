@@ -1,0 +1,62 @@
+{
+  "id": "dimacs-color-coloring-jean-jean-col-b",
+  "name": "jean",
+  "filename": "jean.col.b",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "jean",
+  "graph": {
+    "vertices_declared": 80,
+    "edges_declared": 508,
+    "unique_undirected_edges": 254,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color_bin_format/jean.col.b",
+    "sha256": "89bd2e4e7d35be2605f202f99a1cb486ec18524e740714b8a9e9ab307769bdf6",
+    "size_bytes": 581
+  },
+  "issues": [
+    "declared_edges_is_2x_decoded_directed_count"
+  ],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "49",
+      "File": "jean.col",
+      "Vertices": "80",
+      "Edges": "254",
+      "Sol": "10",
+      "Category": "SGB",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/jean.col",
+    "file_link_label": "jean.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "10",
+      "value": 10,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

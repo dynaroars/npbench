@@ -1,0 +1,66 @@
+{
+  "id": "color-additional-cliques-hamming10-hamming10-4-clq",
+  "name": "hamming10-4",
+  "filename": "hamming10-4.clq",
+  "problem": [
+    "maximum-clique"
+  ],
+  "collection": "color-additional-cliques",
+  "family": "hamming10",
+  "graph": {
+    "vertices_declared": 1024,
+    "edges_declared": 434176,
+    "edge_records": 434176,
+    "unique_undirected_edges": 434176,
+    "self_loops": 0,
+    "max_vertex_id": 1024
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "clq",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/clique/Additional_cliques/hamming10-4.clq",
+    "sha256": "c712617bd88cda2fbafb599b79701794d14cde7e928cc0d52ff8da4d2033fb5b",
+    "size_bytes": 4271637
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "clique.org",
+    "section": "Additional Instances",
+    "table_name": null,
+    "row": {
+      "": "22",
+      "File": "hamming10-4",
+      "Max Clique[fn:1]": "40"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/clique/Additional_cliques/hamming10-4.clq",
+    "file_link_label": "hamming10-4"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Max Clique[fn:1]",
+      "raw": "40",
+      "value": 40,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_has_vertex_cover_instance",
+      "target_ids": [
+        "clique-complement-derived-hamming10-hamming10-4-clq-compliment-txt"
+      ],
+      "note": "The complement of this graph is hosted as a vertex-cover/independent-set instance."
+    }
+  ]
+}

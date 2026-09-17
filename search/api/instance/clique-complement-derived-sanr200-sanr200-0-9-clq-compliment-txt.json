@@ -1,0 +1,53 @@
+{
+  "id": "clique-complement-derived-sanr200-sanr200-0-9-clq-compliment-txt",
+  "name": "sanr200_0.9.clq-compliment",
+  "filename": "sanr200_0.9.clq-compliment.txt",
+  "problem": [
+    "minimum-vertex-cover",
+    "maximum-independent-set"
+  ],
+  "collection": "clique-complement-derived",
+  "family": "sanr200",
+  "graph": {
+    "vertices_declared": 200,
+    "edges_declared": 2037,
+    "edge_records": 2037,
+    "unique_undirected_edges": 2037,
+    "self_loops": 0,
+    "max_vertex_id": 200
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "txt",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/vertex_cover/clique_complement/sanr200_0.9.clq-compliment.txt",
+    "sha256": "98bc0471722daa964dd83918714a08ef94c3f5aac22a436c668a50db32b83dcd",
+    "size_bytes": 18150
+  },
+  "issues": [
+    "nonstandard_p_prefixed_edge_lines"
+  ],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_of",
+      "target_ids": [
+        "dimacs-ii-clique-ftp-mirror-sanr200-sanr200-0-9-clq-b",
+        "dimacs-ii-clique-sanr200-sanr200-0-9-clq-b"
+      ],
+      "note": "This graph is the complement of the named clique instance(s): alpha(G) = omega(complement(G)) and tau(G) = |V| - alpha(G) (TODO.md \u00a710/\u00a752)."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "color-fixed-set-coloring-qwhdec-qwhdec-order60-holes1080-bal-1-col",
+  "name": "qwhdec.order60.holes1080.bal.1",
+  "filename": "qwhdec.order60.holes1080.bal.1.col",
+  "problem": [
+    "fixed-set-coloring"
+  ],
+  "collection": "color-fixed-set-coloring",
+  "family": "qwhdec",
+  "graph": {
+    "vertices_declared": 3600,
+    "edges_declared": 212400,
+    "edge_records": 212400,
+    "unique_undirected_edges": 212400,
+    "self_loops": 0,
+    "max_vertex_id": 3600
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/fixed_set_color/qwhdec.order60.holes1080.bal.1.col",
+    "sha256": "f74c769f44798193d807ae1710b4c4a83c6ec88c920934eaca0a2d02cb8e1213",
+    "size_bytes": 2636215
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

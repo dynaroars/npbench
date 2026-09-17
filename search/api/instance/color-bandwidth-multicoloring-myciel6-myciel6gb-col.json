@@ -1,0 +1,63 @@
+{
+  "id": "color-bandwidth-multicoloring-myciel6-myciel6gb-col",
+  "name": "myciel6gb",
+  "filename": "myciel6gb.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "myciel6",
+  "graph": {
+    "vertices_declared": 95,
+    "edges_declared": 755,
+    "edge_records": 755,
+    "unique_undirected_edges": 755,
+    "self_loops": 0,
+    "max_vertex_id": 95
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/myciel6gb.col",
+    "sha256": "e3048d5bc4a907d9d058df7db5404c00099b77b7e9722fc63a2d7fa121454166",
+    "size_bytes": 6726
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Bandwidth and Multicoloring instances",
+    "table_name": "tab:bandwidth",
+    "row": {
+      "": "49",
+      "File": "myciel6gb.col",
+      "Vertices": "95",
+      "Edges": "755",
+      "Sol": "?",
+      "Category": "MYC",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/bandwidth_multicolor/Instances_g/myciel6gb.col",
+    "file_link_label": "myciel6gb.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "?",
+      "value": null,
+      "is_lower_bound": false,
+      "status": "unknown"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "unknown",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ieee-dcst-m200n2-m200n2",
+  "name": "m200n2",
+  "filename": "m200n2",
+  "problem": [
+    "degree-constrained-spanning-tree"
+  ],
+  "collection": "ieee-dcst",
+  "family": "m200n2",
+  "graph": {
+    "vertices_declared": 200,
+    "edges_declared": 19900,
+    "format_detail": "dense-distance-matrix",
+    "parse_consistent": true,
+    "degree_bound": null
+  },
+  "format": {
+    "name": "DCST-dense",
+    "variant": "dense-distance-matrix",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/spanning_tree/IEEE-Graphs/m200n2",
+    "sha256": "65cc643061debc801afc9a8729a3344a622e35de6e432258ff1c10073e339f95",
+    "size_bytes": 361800
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

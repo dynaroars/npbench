@@ -1,0 +1,64 @@
+{
+  "id": "dimacs-color-coloring-david-david-col",
+  "name": "david",
+  "filename": "david.col",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "david",
+  "graph": {
+    "vertices_declared": 87,
+    "edges_declared": 812,
+    "edge_records": 812,
+    "unique_undirected_edges": 406,
+    "self_loops": 0,
+    "max_vertex_id": 87
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color/david.col",
+    "sha256": "8a75efd18606b87cc2f9a4e0ec87f8b8ca3e237b7ecc710a1ef2f069fe212192",
+    "size_bytes": 6463
+  },
+  "issues": [
+    "both_uv_and_vu_present"
+  ],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "46",
+      "File": "david.col",
+      "Vertices": "87",
+      "Edges": "406",
+      "Sol": "11",
+      "Category": "SGB",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/david.col",
+    "file_link_label": "david.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "11",
+      "value": 11,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

@@ -148,7 +148,8 @@ def instance_page(inst, families_by_name, collections_by_id, family_id_by_name, 
 <table>{key_facts}</table>
 
 <h2>Downloads</h2>
-<p><a href="{file_rel}">Original file</a> ({inst['files']['size_bytes']} bytes)</p>
+<p><a href="{file_rel}">Original file</a> ({inst['files']['size_bytes']} bytes)
+&middot; <a href="{root_rel}api/instance/{esc(inst['id'])}.json">Metadata JSON</a></p>
 
 <h2>Integrity</h2>
 <p>SHA-256: <code style="word-break:break-all;">{esc(inst['files']['sha256'])}</code></p>

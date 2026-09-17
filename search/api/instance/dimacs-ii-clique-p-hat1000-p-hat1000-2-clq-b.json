@@ -1,0 +1,64 @@
+{
+  "id": "dimacs-ii-clique-p-hat1000-p-hat1000-2-clq-b",
+  "name": "p_hat1000-2",
+  "filename": "p_hat1000-2.clq.b",
+  "problem": [
+    "maximum-clique"
+  ],
+  "collection": "dimacs-ii-clique",
+  "family": "p_hat1000",
+  "graph": {
+    "vertices_declared": 1000,
+    "edges_declared": 244799,
+    "unique_undirected_edges": 244799,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/clique/DIMACS_cliques/p_hat1000-2.clq.b",
+    "sha256": "38060d43b3b36b4dfb2fef888fb95eadf62fc9fe8568cec56ca1881f1228fa8b",
+    "size_bytes": 63601
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "clique.org",
+    "section": "DIMACS Instances",
+    "table_name": "tab:dimacs",
+    "row": {
+      "": "47",
+      "File": "p_hat1000-2",
+      "Max Clique[fn:1]": "$\\ge$ 46"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/clique/DIMACS_cliques/p_hat1000-2.clq.b",
+    "file_link_label": "p_hat1000-2"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Max Clique[fn:1]",
+      "raw": "$\\ge$ 46",
+      "value": 46,
+      "is_lower_bound": true,
+      "status": "lower-bound-only-historical"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "lower-bound-only-historical",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_has_vertex_cover_instance",
+      "target_ids": [
+        "clique-complement-derived-p-hat1000-p-hat1000-2-clq-compliment-txt"
+      ],
+      "note": "The complement of this graph is hosted as a vertex-cover/independent-set instance."
+    }
+  ]
+}

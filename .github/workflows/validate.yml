@@ -25,8 +25,15 @@ jobs:
       - name: Validate generated pages are in sync with the catalog
         run: |
           python3 scripts/build_pages.py
-          git diff --exit-code -- search/instance/ search/collection/ search/problem/ search/family/ search/sitemap.xml search/robots.txt || {
+          git diff --exit-code -- search/instance/ search/collection/ search/problem/ search/family/ search/open/ search/sitemap.xml search/robots.txt || {
             echo "::error::generated pages are out of date; run scripts/build_pages.py and commit the result.";
+            exit 1;
+          }
+      - name: Validate static API mirror is in sync with the catalog
+        run: |
+          python3 scripts/build_api.py
+          git diff --exit-code -- search/api/ || {
+            echo "::error::search/api/*.json is out of date; run scripts/build_api.py and commit the result.";
             exit 1;
           }
       - name: Smoke-test the CLI and solution verifier

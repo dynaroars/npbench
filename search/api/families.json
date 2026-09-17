@@ -1,0 +1,1240 @@
+[
+  {
+    "id": "1-fullins",
+    "name": "1-FullIns",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 6
+  },
+  {
+    "id": "1-insertions",
+    "name": "1-Insertions",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 6
+  },
+  {
+    "id": "2-fullins",
+    "name": "2-FullIns",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 6
+  },
+  {
+    "id": "2-insertions",
+    "name": "2-Insertions",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 6
+  },
+  {
+    "id": "3-fullins",
+    "name": "3-FullIns",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 6
+  },
+  {
+    "id": "3-insertions",
+    "name": "3-Insertions",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 6
+  },
+  {
+    "id": "4-fullins",
+    "name": "4-FullIns",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 6
+  },
+  {
+    "id": "4-insertions",
+    "name": "4-Insertions",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "5-fullins",
+    "name": "5-FullIns",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "abb313gpia",
+    "name": "abb313GPIA",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "anna",
+    "name": "anna",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "ash331gpia",
+    "name": "ash331GPIA",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "ash608gpia",
+    "name": "ash608GPIA",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "ash958gpia",
+    "name": "ash958GPIA",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "brock200",
+    "name": "brock200",
+    "collections": [
+      "color-additional-cliques",
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 14
+  },
+  {
+    "id": "brock400",
+    "name": "brock400",
+    "collections": [
+      "color-additional-cliques",
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 14
+  },
+  {
+    "id": "brock800",
+    "name": "brock800",
+    "collections": [
+      "color-additional-cliques",
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 14
+  },
+  {
+    "id": "c-fat200",
+    "name": "c-fat200",
+    "collections": [
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 9
+  },
+  {
+    "id": "c-fat500",
+    "name": "c-fat500",
+    "collections": [
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 12
+  },
+  {
+    "id": "c1000-9",
+    "name": "C1000.9",
+    "collections": [
+      "color-additional-cliques",
+      "clique-complement-derived"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "c125-9",
+    "name": "C125.9",
+    "collections": [
+      "color-additional-cliques",
+      "clique-complement-derived"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "c2000-5",
+    "name": "C2000.5",
+    "collections": [
+      "color-additional-cliques",
+      "dimacs-ii-volume-color",
+      "clique-complement-derived"
+    ],
+    "instance_count": 3
+  },
+  {
+    "id": "c2000-9",
+    "name": "C2000.9",
+    "collections": [
+      "color-additional-cliques",
+      "clique-complement-derived"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "c250-9",
+    "name": "C250.9",
+    "collections": [
+      "color-additional-cliques",
+      "clique-complement-derived"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "c4000-5",
+    "name": "C4000.5",
+    "collections": [
+      "color-additional-cliques",
+      "dimacs-ii-volume-color",
+      "clique-complement-derived"
+    ],
+    "instance_count": 3
+  },
+  {
+    "id": "c500-9",
+    "name": "C500.9",
+    "collections": [
+      "color-additional-cliques",
+      "clique-complement-derived"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "crd",
+    "name": "crd",
+    "collections": [
+      "shrd-dcst"
+    ],
+    "instance_count": 160
+  },
+  {
+    "id": "david",
+    "name": "david",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "dsjc1000",
+    "name": "DSJC1000",
+    "collections": [
+      "color-additional-cliques",
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 8
+  },
+  {
+    "id": "dsjc125",
+    "name": "DSJC125",
+    "collections": [
+      "color-bandwidth-multicoloring",
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 12
+  },
+  {
+    "id": "dsjc250",
+    "name": "DSJC250",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 6
+  },
+  {
+    "id": "dsjc500",
+    "name": "DSJC500",
+    "collections": [
+      "color-additional-cliques",
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 8
+  },
+  {
+    "id": "dsjr500",
+    "name": "DSJR500",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 6
+  },
+  {
+    "id": "flat",
+    "name": "flat",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 6
+  },
+  {
+    "id": "fpsol2",
+    "name": "fpsol2",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 6
+  },
+  {
+    "id": "frb100",
+    "name": "frb100",
+    "collections": [
+      "bhoslib-clique",
+      "bhoslib-mis"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "frb30",
+    "name": "frb30",
+    "collections": [
+      "bhoslib-mis"
+    ],
+    "instance_count": 5
+  },
+  {
+    "id": "frb35",
+    "name": "frb35",
+    "collections": [
+      "bhoslib-mis"
+    ],
+    "instance_count": 5
+  },
+  {
+    "id": "frb40",
+    "name": "frb40",
+    "collections": [
+      "bhoslib-mis"
+    ],
+    "instance_count": 5
+  },
+  {
+    "id": "frb45",
+    "name": "frb45",
+    "collections": [
+      "bhoslib-mis"
+    ],
+    "instance_count": 5
+  },
+  {
+    "id": "frb50",
+    "name": "frb50",
+    "collections": [
+      "bhoslib-mis"
+    ],
+    "instance_count": 5
+  },
+  {
+    "id": "frb53",
+    "name": "frb53",
+    "collections": [
+      "bhoslib-mis"
+    ],
+    "instance_count": 5
+  },
+  {
+    "id": "frb56",
+    "name": "frb56",
+    "collections": [
+      "bhoslib-mis"
+    ],
+    "instance_count": 5
+  },
+  {
+    "id": "frb59",
+    "name": "frb59",
+    "collections": [
+      "bhoslib-mis"
+    ],
+    "instance_count": 5
+  },
+  {
+    "id": "games120",
+    "name": "games120",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "gen200",
+    "name": "gen200",
+    "collections": [
+      "color-additional-cliques",
+      "clique-complement-derived"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "gen400",
+    "name": "gen400",
+    "collections": [
+      "color-additional-cliques",
+      "clique-complement-derived"
+    ],
+    "instance_count": 6
+  },
+  {
+    "id": "geom",
+    "name": "GEOM",
+    "collections": [
+      "color-bandwidth-multicoloring"
+    ],
+    "instance_count": 33
+  },
+  {
+    "id": "hamming10",
+    "name": "hamming10",
+    "collections": [
+      "color-additional-cliques",
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 7
+  },
+  {
+    "id": "hamming6",
+    "name": "hamming6",
+    "collections": [
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 6
+  },
+  {
+    "id": "hamming8",
+    "name": "hamming8",
+    "collections": [
+      "color-additional-cliques",
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 7
+  },
+  {
+    "id": "homer",
+    "name": "homer",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "huck",
+    "name": "huck",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "inithx",
+    "name": "inithx",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 6
+  },
+  {
+    "id": "jean",
+    "name": "jean",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "johnson16",
+    "name": "johnson16",
+    "collections": [
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 3
+  },
+  {
+    "id": "johnson32",
+    "name": "johnson32",
+    "collections": [
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 3
+  },
+  {
+    "id": "johnson8",
+    "name": "johnson8",
+    "collections": [
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 6
+  },
+  {
+    "id": "keller4",
+    "name": "keller4",
+    "collections": [
+      "color-additional-cliques",
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "keller5",
+    "name": "keller5",
+    "collections": [
+      "color-additional-cliques",
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "keller6",
+    "name": "keller6",
+    "collections": [
+      "color-additional-cliques",
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "latin-square",
+    "name": "latin_square",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "le450",
+    "name": "le450",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 24
+  },
+  {
+    "id": "m050n1",
+    "name": "m050n1",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m050n2",
+    "name": "m050n2",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m050n3",
+    "name": "m050n3",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m100n1",
+    "name": "m100n1",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m100n2",
+    "name": "m100n2",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m100n3",
+    "name": "m100n3",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m200n1",
+    "name": "m200n1",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m200n2",
+    "name": "m200n2",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m200n3",
+    "name": "m200n3",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m300n1",
+    "name": "m300n1",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m400n1",
+    "name": "m400n1",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "m500n1",
+    "name": "m500n1",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "mann-a27",
+    "name": "MANN_a27",
+    "collections": [
+      "color-additional-cliques",
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "mann-a45",
+    "name": "MANN_a45",
+    "collections": [
+      "color-additional-cliques",
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "mann-a81",
+    "name": "MANN_a81",
+    "collections": [
+      "color-additional-cliques",
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "mann-a9",
+    "name": "MANN_a9",
+    "collections": [
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 3
+  },
+  {
+    "id": "miles1000",
+    "name": "miles1000",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "miles1500",
+    "name": "miles1500",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "miles250",
+    "name": "miles250",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "miles500",
+    "name": "miles500",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "miles750",
+    "name": "miles750",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "mug",
+    "name": "mug",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 8
+  },
+  {
+    "id": "mulsol",
+    "name": "mulsol",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 10
+  },
+  {
+    "id": "myciel3",
+    "name": "myciel3",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "myciel4",
+    "name": "myciel4",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "myciel5",
+    "name": "myciel5",
+    "collections": [
+      "color-bandwidth-multicoloring",
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "myciel6",
+    "name": "myciel6",
+    "collections": [
+      "color-bandwidth-multicoloring",
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "myciel7",
+    "name": "myciel7",
+    "collections": [
+      "color-bandwidth-multicoloring",
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "p-hat1000",
+    "name": "p_hat1000",
+    "collections": [
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 9
+  },
+  {
+    "id": "p-hat1500",
+    "name": "p_hat1500",
+    "collections": [
+      "color-additional-cliques",
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 12
+  },
+  {
+    "id": "p-hat300",
+    "name": "p_hat300",
+    "collections": [
+      "color-additional-cliques",
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 12
+  },
+  {
+    "id": "p-hat500",
+    "name": "p_hat500",
+    "collections": [
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 9
+  },
+  {
+    "id": "p-hat700",
+    "name": "p_hat700",
+    "collections": [
+      "color-additional-cliques",
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 12
+  },
+  {
+    "id": "qg-order",
+    "name": "qg.order",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 8
+  },
+  {
+    "id": "queen10",
+    "name": "queen10",
+    "collections": [
+      "color-bandwidth-multicoloring",
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "queen11",
+    "name": "queen11",
+    "collections": [
+      "color-bandwidth-multicoloring",
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "queen12",
+    "name": "queen12",
+    "collections": [
+      "color-bandwidth-multicoloring",
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "queen13",
+    "name": "queen13",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "queen14",
+    "name": "queen14",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "queen15",
+    "name": "queen15",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "queen16",
+    "name": "queen16",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "queen5",
+    "name": "queen5",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "queen6",
+    "name": "queen6",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "queen7",
+    "name": "queen7",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "queen8",
+    "name": "queen8",
+    "collections": [
+      "color-bandwidth-multicoloring",
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 6
+  },
+  {
+    "id": "queen9",
+    "name": "queen9",
+    "collections": [
+      "color-bandwidth-multicoloring",
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "qwhdec",
+    "name": "qwhdec",
+    "collections": [
+      "color-fixed-set-coloring"
+    ],
+    "instance_count": 15
+  },
+  {
+    "id": "qwhopt",
+    "name": "qwhopt",
+    "collections": [
+      "color-fixed-set-coloring"
+    ],
+    "instance_count": 15
+  },
+  {
+    "id": "r",
+    "name": "r",
+    "collections": [
+      "dimacs-dfmax-benchmark"
+    ],
+    "instance_count": 5
+  },
+  {
+    "id": "r",
+    "name": "R",
+    "collections": [
+      "color-bandwidth-multicoloring",
+      "dimacs-ii-volume-color"
+    ],
+    "instance_count": 27
+  },
+  {
+    "id": "r100n1",
+    "name": "R100n1",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "r100n2",
+    "name": "R100n2",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "r100n3",
+    "name": "R100n3",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "r200n1",
+    "name": "R200n1",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "r200n2",
+    "name": "R200n2",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "r200n3",
+    "name": "R200n3",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "r50n1",
+    "name": "R50n1",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "r50n2",
+    "name": "R50n2",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "r50n3",
+    "name": "R50n3",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  },
+  {
+    "id": "san1000",
+    "name": "san1000",
+    "collections": [
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 3
+  },
+  {
+    "id": "san200",
+    "name": "san200",
+    "collections": [
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 15
+  },
+  {
+    "id": "san400",
+    "name": "san400",
+    "collections": [
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 15
+  },
+  {
+    "id": "sanr200",
+    "name": "sanr200",
+    "collections": [
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 6
+  },
+  {
+    "id": "sanr400",
+    "name": "sanr400",
+    "collections": [
+      "dimacs-ii-clique-ftp-mirror",
+      "dimacs-ii-clique",
+      "clique-complement-derived"
+    ],
+    "instance_count": 6
+  },
+  {
+    "id": "school1",
+    "name": "school1",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "shrd",
+    "name": "shrd",
+    "collections": [
+      "shrd-dcst"
+    ],
+    "instance_count": 32
+  },
+  {
+    "id": "str",
+    "name": "str",
+    "collections": [
+      "shrd-dcst"
+    ],
+    "instance_count": 160
+  },
+  {
+    "id": "sym",
+    "name": "sym",
+    "collections": [
+      "shrd-dcst"
+    ],
+    "instance_count": 120
+  },
+  {
+    "id": "wap01",
+    "name": "wap01",
+    "collections": [
+      "dimacs-color-coloring",
+      "coloring-unknown-provenance"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "wap02",
+    "name": "wap02",
+    "collections": [
+      "dimacs-color-coloring",
+      "coloring-unknown-provenance"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "wap03",
+    "name": "wap03",
+    "collections": [
+      "dimacs-color-coloring",
+      "coloring-unknown-provenance"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "wap04",
+    "name": "wap04",
+    "collections": [
+      "dimacs-color-coloring",
+      "coloring-unknown-provenance"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "wap05",
+    "name": "wap05",
+    "collections": [
+      "dimacs-color-coloring",
+      "coloring-unknown-provenance"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "wap06",
+    "name": "wap06",
+    "collections": [
+      "dimacs-color-coloring",
+      "coloring-unknown-provenance"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "wap07",
+    "name": "wap07",
+    "collections": [
+      "dimacs-color-coloring",
+      "coloring-unknown-provenance"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "wap08",
+    "name": "wap08",
+    "collections": [
+      "dimacs-color-coloring",
+      "coloring-unknown-provenance"
+    ],
+    "instance_count": 4
+  },
+  {
+    "id": "will199gpia",
+    "name": "will199GPIA",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 2
+  },
+  {
+    "id": "zeroin",
+    "name": "zeroin",
+    "collections": [
+      "dimacs-color-coloring"
+    ],
+    "instance_count": 6
+  },
+  {
+    "id": "zhou-gen",
+    "name": "zhou-gen",
+    "collections": [
+      "ieee-dcst"
+    ],
+    "instance_count": 1
+  }
+]

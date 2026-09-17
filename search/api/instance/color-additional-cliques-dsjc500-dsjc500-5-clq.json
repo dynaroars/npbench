@@ -1,0 +1,60 @@
+{
+  "id": "color-additional-cliques-dsjc500-dsjc500-5-clq",
+  "name": "DSJC500.5",
+  "filename": "DSJC500.5.clq",
+  "problem": [
+    "maximum-clique"
+  ],
+  "collection": "color-additional-cliques",
+  "family": "DSJC500",
+  "graph": {
+    "vertices_declared": 500,
+    "edges_declared": 125248,
+    "edge_records": 62624,
+    "unique_undirected_edges": 62624,
+    "self_loops": 0,
+    "max_vertex_id": 500
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "clq",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/clique/Additional_cliques/DSJC500.5.clq",
+    "sha256": "33c9b6bd4456550db2b7dca779c0cc85d2b50be557fa8813c4c8ab6541422feb",
+    "size_bytes": 599513
+  },
+  "issues": [
+    "edge_record_count_mismatch"
+  ],
+  "legacy_metadata": {
+    "source_org_file": "clique.org",
+    "section": "Additional Instances",
+    "table_name": null,
+    "row": {
+      "": "14",
+      "File": "DSJC500.5",
+      "Max Clique[fn:1]": "$\\ge$ 13"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/clique/Additional_cliques/DSJC500.5.clq",
+    "file_link_label": "DSJC500.5 "
+  },
+  "solution": {
+    "legacy": {
+      "column": "Max Clique[fn:1]",
+      "raw": "$\\ge$ 13",
+      "value": 13,
+      "is_lower_bound": true,
+      "status": "lower-bound-only-historical"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "lower-bound-only-historical",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

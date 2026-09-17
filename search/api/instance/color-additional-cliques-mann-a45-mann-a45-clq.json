@@ -1,0 +1,66 @@
+{
+  "id": "color-additional-cliques-mann-a45-mann-a45-clq",
+  "name": "MANN_a45",
+  "filename": "MANN_a45.clq",
+  "problem": [
+    "maximum-clique"
+  ],
+  "collection": "color-additional-cliques",
+  "family": "MANN_a45",
+  "graph": {
+    "vertices_declared": 1035,
+    "edges_declared": 533115,
+    "edge_records": 533115,
+    "unique_undirected_edges": 533115,
+    "self_loops": 0,
+    "max_vertex_id": 1035
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "clq",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/clique/Additional_cliques/MANN_a45.clq",
+    "sha256": "7ff3ceb87f8985eb3f07026c2c77bf4cfdf2f16060d37d67814eff73a87aa275",
+    "size_bytes": 5260008
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "clique.org",
+    "section": "DIMACS Instances",
+    "table_name": "tab:dimacs",
+    "row": {
+      "": "35",
+      "File": "MANN_a45",
+      "Max Clique[fn:1]": "345"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/clique/DIMACS_cliques/MANN_a44.clq.b",
+    "file_link_label": "MANN_a45"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Max Clique[fn:1]",
+      "raw": "345",
+      "value": 345,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_has_vertex_cover_instance",
+      "target_ids": [
+        "clique-complement-derived-mann-a45-mann-a45-clq-compliment-txt"
+      ],
+      "note": "The complement of this graph is hosted as a vertex-cover/independent-set instance."
+    }
+  ]
+}

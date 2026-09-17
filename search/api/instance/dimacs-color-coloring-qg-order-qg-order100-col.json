@@ -1,0 +1,62 @@
+{
+  "id": "dimacs-color-coloring-qg-order-qg-order100-col",
+  "name": "qg.order100",
+  "filename": "qg.order100.col",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "qg.order",
+  "graph": {
+    "vertices_declared": 10000,
+    "edges_declared": 990000,
+    "edge_records": 990000,
+    "unique_undirected_edges": 990000,
+    "self_loops": 0,
+    "max_vertex_id": 10000
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color/qg.order100.col",
+    "sha256": "b9ef44eb624789c322387de7db7a51fea96933bf6d9f3858c9b15ddbe07f1165",
+    "size_bytes": 11661516
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "119",
+      "File": "qg.order100.col",
+      "Vertices": "10000",
+      "Edges": "990000",
+      "Sol": "100",
+      "Category": "GOM",
+      "Note": "# vertices \\gt 5000"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/qg.order100.col",
+    "file_link_label": "qg.order100.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "100",
+      "value": 100,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

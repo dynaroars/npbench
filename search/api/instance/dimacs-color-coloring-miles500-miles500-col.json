@@ -1,0 +1,64 @@
+{
+  "id": "dimacs-color-coloring-miles500-miles500-col",
+  "name": "miles500",
+  "filename": "miles500.col",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "miles500",
+  "graph": {
+    "vertices_declared": 128,
+    "edges_declared": 2340,
+    "edge_records": 2340,
+    "unique_undirected_edges": 1170,
+    "self_loops": 0,
+    "max_vertex_id": 128
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color/miles500.col",
+    "sha256": "1c2bdc5deffcb265663ef20c81baeea921cf5c2ea18fbfa4aa906d14f90fc473",
+    "size_bytes": 19732
+  },
+  "issues": [
+    "both_uv_and_vu_present"
+  ],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "54",
+      "File": "miles500.col",
+      "Vertices": "128",
+      "Edges": "1170",
+      "Sol": "20",
+      "Category": "SGB",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/miles500.col",
+    "file_link_label": "miles500.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "20",
+      "value": 20,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

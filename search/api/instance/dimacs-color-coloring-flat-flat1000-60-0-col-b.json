@@ -1,0 +1,39 @@
+{
+  "id": "dimacs-color-coloring-flat-flat1000-60-0-col-b",
+  "name": "flat1000_60_0",
+  "filename": "flat1000_60_0.col.b",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "flat",
+  "graph": {
+    "vertices_declared": 1000,
+    "edges_declared": 245830,
+    "unique_undirected_edges": 245830,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color_bin_format/flat1000_60_0.col.b",
+    "sha256": "2cd856facf1399081ef768416a02f71041f1a7065086acbbefa219aaf8d7d7fb",
+    "size_bytes": 63440
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

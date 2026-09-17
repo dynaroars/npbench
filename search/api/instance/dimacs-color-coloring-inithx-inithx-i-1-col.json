@@ -1,0 +1,62 @@
+{
+  "id": "dimacs-color-coloring-inithx-inithx-i-1-col",
+  "name": "inithx.i.1",
+  "filename": "inithx.i.1.col",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "inithx",
+  "graph": {
+    "vertices_declared": 864,
+    "edges_declared": 18707,
+    "edge_records": 18707,
+    "unique_undirected_edges": 18707,
+    "self_loops": 0,
+    "max_vertex_id": 864
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color/inithx.i.1.col",
+    "sha256": "a61233d939d4840159069c0f0f5c2f3e165d25d7d2ab39e76dc48e6c44c0f9e2",
+    "size_bytes": 166511
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "19",
+      "File": "inithx.i.1.col",
+      "Vertices": "864",
+      "Edges": "18707",
+      "Sol": "54",
+      "Category": "REG",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/inithx.i.1.col",
+    "file_link_label": "inithx.i.1.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "54",
+      "value": 54,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

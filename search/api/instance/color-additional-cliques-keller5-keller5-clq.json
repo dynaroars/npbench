@@ -1,0 +1,66 @@
+{
+  "id": "color-additional-cliques-keller5-keller5-clq",
+  "name": "keller5",
+  "filename": "keller5.clq",
+  "problem": [
+    "maximum-clique"
+  ],
+  "collection": "color-additional-cliques",
+  "family": "keller5",
+  "graph": {
+    "vertices_declared": 776,
+    "edges_declared": 225990,
+    "edge_records": 225990,
+    "unique_undirected_edges": 225990,
+    "self_loops": 0,
+    "max_vertex_id": 776
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "clq",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/clique/Additional_cliques/keller5.clq",
+    "sha256": "ad3d523c1db9c405bcb9e208f3efbae8cc6d2aee532556c0a027bd591587d29c",
+    "size_bytes": 2194816
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "clique.org",
+    "section": "Additional Instances",
+    "table_name": null,
+    "row": {
+      "": "24",
+      "File": "keller5",
+      "Max Clique[fn:1]": "27"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/clique/Additional_cliques/keller5.clq",
+    "file_link_label": "keller5"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Max Clique[fn:1]",
+      "raw": "27",
+      "value": 27,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_has_vertex_cover_instance",
+      "target_ids": [
+        "clique-complement-derived-keller5-keller5-clq-compliment-txt"
+      ],
+      "note": "The complement of this graph is hosted as a vertex-cover/independent-set instance."
+    }
+  ]
+}

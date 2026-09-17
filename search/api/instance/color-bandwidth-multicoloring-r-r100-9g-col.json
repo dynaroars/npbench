@@ -1,0 +1,57 @@
+{
+  "id": "color-bandwidth-multicoloring-r-r100-9g-col",
+  "name": "R100_9g",
+  "filename": "R100_9g.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "R",
+  "graph": {
+    "vertices_declared": 100,
+    "edges_declared": 4438,
+    "edge_records": 4438,
+    "unique_undirected_edges": 4438,
+    "self_loops": 0,
+    "max_vertex_id": 100
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/R100_9g.col",
+    "sha256": "83da7369b8734e115563ccbe6dc9d9d1ffb6c0928f6290b16b2f2e3c3d1d110f",
+    "size_bytes": 35859
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Bandwidth and Multicoloring instances",
+    "table_name": "tab:bandwidth",
+    "row": {
+      "": "64",
+      "File": "R100_9g.col",
+      "Vertices": "",
+      "Edges": "",
+      "Sol": "",
+      "Category": "MUC",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/bandwidth_multicolor/Instances_g/R100_9g.col",
+    "file_link_label": "R100_9g.col"
+  },
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

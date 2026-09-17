@@ -1,0 +1,157 @@
+[
+  {
+    "id": "bhoslib-clique",
+    "name": "BHOSLIB / FRB (clique form)",
+    "problems": [
+      "maximum-clique"
+    ],
+    "instance_count": 1,
+    "hosted": true,
+    "citation": "K. Xu, F. Boussemart, F. Hemery, and C. Lecoutre, \"Random Constraint Satisfaction: Easy Generation of Hard (Satisfiable) Instances,\" Artificial Intelligence, 171 (2007), pp. 514-534.",
+    "source_url": "http://www.nlsde.buaa.edu.cn/~kexu/benchmarks/graph-benchmarks.htm"
+  },
+  {
+    "id": "bhoslib-mis",
+    "name": "BHOSLIB / FRB (MIS/vertex-cover form)",
+    "problems": [
+      "minimum-vertex-cover",
+      "maximum-independent-set"
+    ],
+    "instance_count": 41,
+    "hosted": true,
+    "citation": "K. Xu, F. Boussemart, F. Hemery, and C. Lecoutre, \"Random Constraint Satisfaction: Easy Generation of Hard (Satisfiable) Instances,\" Artificial Intelligence, 171 (2007), pp. 514-534.",
+    "source_url": "http://www.nlsde.buaa.edu.cn/~kexu/benchmarks/graph-benchmarks.htm"
+  },
+  {
+    "id": "clique-complement-derived",
+    "name": "Clique-complement derived Vertex Cover instances",
+    "problems": [
+      "minimum-vertex-cover",
+      "maximum-independent-set"
+    ],
+    "instance_count": 78,
+    "hosted": true,
+    "citation": "Derived from the DIMACS-II clique instances (see dimacs-ii-clique citation) via graph complementation, per Muthubharathi Periannan's MS thesis, Penn State Harrisburg.",
+    "source_url": null
+  },
+  {
+    "id": "color-additional-cliques",
+    "name": "Additional cliques (via M. Trick / COLOR02)",
+    "problems": [
+      "maximum-clique"
+    ],
+    "instance_count": 37,
+    "hosted": true,
+    "citation": "M. Trick's COLOR02 clique page.",
+    "source_url": "http://mat.gsia.cmu.edu/COLOR02/clq.html"
+  },
+  {
+    "id": "color-bandwidth-multicoloring",
+    "name": "COLOR02-04 Bandwidth / Multicoloring",
+    "problems": [
+      "bandwidth-coloring",
+      "multicoloring"
+    ],
+    "instance_count": 73,
+    "hosted": true,
+    "citation": "M. Trick's COLOR02/03/04 collections (CP2002 / ISMP2003 / Discrete Applied Mathematics 2004).",
+    "source_url": "https://mat.tepper.cmu.edu/COLOR02/"
+  },
+  {
+    "id": "color-fixed-set-coloring",
+    "name": "COLOR02-04 Fixed-Set Coloring",
+    "problems": [
+      "fixed-set-coloring"
+    ],
+    "instance_count": 30,
+    "hosted": true,
+    "citation": "M. Trick's COLOR02/03/04 collections (CP2002 / ISMP2003 / Discrete Applied Mathematics 2004).",
+    "source_url": "https://mat.tepper.cmu.edu/COLOR02/"
+  },
+  {
+    "id": "coloring-unknown-provenance",
+    "name": "Graph coloring instances of unconfirmed provenance",
+    "problems": [
+      "graph-coloring"
+    ],
+    "instance_count": 8,
+    "hosted": true,
+    "citation": null,
+    "source_url": null
+  },
+  {
+    "id": "dimacs-color-coloring",
+    "name": "DIMACS II / COLOR02-04 Graph Coloring (ascii)",
+    "problems": [
+      "graph-coloring"
+    ],
+    "instance_count": 254,
+    "hosted": true,
+    "citation": "D. S. Johnson and M. A. Trick (eds.), DIMACS Series vol. 26 (1996); extended by M. Trick's COLOR02/03/04 collections (CP2002, ISMP2003, and Discrete Applied Mathematics special issue, 2004). Please check the individual instance's own header comments for per-family attribution.",
+    "source_url": "https://mat.tepper.cmu.edu/COLOR02/"
+  },
+  {
+    "id": "dimacs-dfmax-benchmark",
+    "name": "Historical DIMACS dfmax CPU benchmark",
+    "problems": [],
+    "instance_count": 5,
+    "hosted": true,
+    "citation": null,
+    "source_url": null
+  },
+  {
+    "id": "dimacs-ii-clique",
+    "name": "DIMACS II Clique (binary)",
+    "problems": [
+      "maximum-clique"
+    ],
+    "instance_count": 66,
+    "hosted": true,
+    "citation": "D. S. Johnson and M. A. Trick (eds.), Cliques, Coloring, and Satisfiability: Second DIMACS Implementation Challenge, DIMACS Series in Discrete Mathematics and Theoretical Computer Science, vol. 26, American Mathematical Society, 1996.",
+    "source_url": "https://archive.dimacs.rutgers.edu/pub/challenge/graph/benchmarks/clique/"
+  },
+  {
+    "id": "dimacs-ii-clique-ftp-mirror",
+    "name": "DIMACS II Clique FTP mirror",
+    "problems": [
+      "maximum-clique"
+    ],
+    "instance_count": 66,
+    "hosted": true,
+    "citation": "D. S. Johnson and M. A. Trick (eds.), Cliques, Coloring, and Satisfiability: Second DIMACS Implementation Challenge, DIMACS Series in Discrete Mathematics and Theoretical Computer Science, vol. 26, American Mathematical Society, 1996.",
+    "source_url": "https://archive.dimacs.rutgers.edu/pub/challenge/graph/benchmarks/clique/"
+  },
+  {
+    "id": "dimacs-ii-volume-color",
+    "name": "DIMACS Vol. 26 companion Coloring instances (volume/Color)",
+    "problems": [
+      "graph-coloring"
+    ],
+    "instance_count": 11,
+    "hosted": true,
+    "citation": "D. S. Johnson and M. A. Trick (eds.), Cliques, Coloring, and Satisfiability: Second DIMACS Implementation Challenge, DIMACS Series in Discrete Mathematics and Theoretical Computer Science, vol. 26, American Mathematical Society, 1996.",
+    "source_url": "https://archive.dimacs.rutgers.edu/pub/challenge/graph/benchmarks/volume/Color/"
+  },
+  {
+    "id": "ieee-dcst",
+    "name": "IEEE Degree-Constrained Spanning Tree",
+    "problems": [
+      "degree-constrained-spanning-tree"
+    ],
+    "instance_count": 22,
+    "hosted": true,
+    "citation": null,
+    "source_url": null
+  },
+  {
+    "id": "shrd-dcst",
+    "name": "SHRD Degree-Constrained Spanning Tree",
+    "problems": [
+      "degree-constrained-spanning-tree"
+    ],
+    "instance_count": 472,
+    "hosted": true,
+    "citation": "A. T. Ernst, M. Krishnamoorthy, and R. H. Sharaiha, \"Comparison of algorithms for the degree constrained minimum spanning tree.\" CRD/SYM instance sets originally from A. Volgenant.",
+    "source_url": null
+  }
+]

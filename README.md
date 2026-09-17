@@ -79,8 +79,13 @@ python3 scripts/scrape_legacy_org.py
 python3 scripts/build_catalog.py
 python3 scripts/build_search_index.py
 python3 scripts/build_pages.py
+python3 scripts/build_api.py
 python3 scripts/validate_catalog.py
 ```
+
+Static JSON "API" endpoints (no server) live under `search/api/`:
+`instances.json`, `collections.json`, `problems.json`, `families.json`,
+and every instance individually at `search/api/instance/<id>.json`.
 
 ## Command-line / programmatic access
 

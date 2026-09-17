@@ -1,0 +1,60 @@
+{
+  "id": "dimacs-color-coloring-zeroin-zeroin-i-2-col-b",
+  "name": "zeroin.i.2",
+  "filename": "zeroin.i.2.col.b",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "zeroin",
+  "graph": {
+    "vertices_declared": 211,
+    "edges_declared": 3541,
+    "unique_undirected_edges": 3541,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color_bin_format/zeroin.i.2.col.b",
+    "sha256": "23f201aef509a175563b16ec428336526f99418c1d78b21ce433c4f989bb31d3",
+    "size_bytes": 3147
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "43",
+      "File": "zeroin.i.2.col",
+      "Vertices": "211",
+      "Edges": "3541",
+      "Sol": "30",
+      "Category": "REG",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/zeroin.i.2.col",
+    "file_link_label": "zeroin.i.2.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "30",
+      "value": 30,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

@@ -1,0 +1,64 @@
+{
+  "id": "dimacs-color-coloring-queen5-queen5-5-col",
+  "name": "queen5_5",
+  "filename": "queen5_5.col",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "queen5",
+  "graph": {
+    "vertices_declared": 25,
+    "edges_declared": 320,
+    "edge_records": 320,
+    "unique_undirected_edges": 160,
+    "self_loops": 0,
+    "max_vertex_id": 25
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color/queen5_5.col",
+    "sha256": "d3b770332eb3897d35a7332baece51ea7bce99150bb900f49b27eff234d8cfac",
+    "size_bytes": 2504
+  },
+  "issues": [
+    "both_uv_and_vu_present"
+  ],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "56",
+      "File": "queen5_5.col",
+      "Vertices": "25",
+      "Edges": "160",
+      "Sol": "5",
+      "Category": "SGB",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/queen5_5.col",
+    "file_link_label": "queen5_5.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "5",
+      "value": 5,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

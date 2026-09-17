@@ -1,0 +1,39 @@
+{
+  "id": "dimacs-ii-volume-color-c4000-5-c4000-5-col-b",
+  "name": "C4000.5",
+  "filename": "C4000.5.col.b",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-ii-volume-color",
+  "family": "C4000.5",
+  "graph": {
+    "vertices_declared": 4000,
+    "edges_declared": 4000268,
+    "unique_undirected_edges": 4000268,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/coloring/dimacs_volume_color/C4000.5.col.b",
+    "sha256": "d6fb423816ce93328146eb842b9709be1e4e70b14d7cc0579b1ef1be2fdc4c22",
+    "size_bytes": 1002699
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

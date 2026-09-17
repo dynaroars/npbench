@@ -1,0 +1,64 @@
+{
+  "id": "dimacs-ii-clique-ftp-mirror-sanr400-sanr400-0-7-clq-b",
+  "name": "sanr400_0.7",
+  "filename": "sanr400_0.7.clq.b",
+  "problem": [
+    "maximum-clique"
+  ],
+  "collection": "dimacs-ii-clique-ftp-mirror",
+  "family": "sanr400",
+  "graph": {
+    "vertices_declared": 400,
+    "edges_declared": 55869,
+    "unique_undirected_edges": 55869,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/clique/DIMACS_FTP/sanr400_0.7.clq.b",
+    "sha256": "c677c8a2698c6a368bb451900818afc84fbbade98af18a6a7b8dee698dcaa770",
+    "size_bytes": 10709
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "clique.org",
+    "section": "DIMACS Instances",
+    "table_name": "tab:dimacs",
+    "row": {
+      "": "66",
+      "File": "sanr400_0.7",
+      "Max Clique[fn:1]": "21"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/clique/DIMACS_cliques/sanr400_0.7.clq.b",
+    "file_link_label": "sanr400_0.7"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Max Clique[fn:1]",
+      "raw": "21",
+      "value": 21,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_has_vertex_cover_instance",
+      "target_ids": [
+        "clique-complement-derived-sanr400-sanr400-0-7-clq-compliment-txt"
+      ],
+      "note": "The complement of this graph is hosted as a vertex-cover/independent-set instance."
+    }
+  ]
+}

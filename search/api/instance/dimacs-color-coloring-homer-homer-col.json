@@ -1,0 +1,67 @@
+{
+  "id": "dimacs-color-coloring-homer-homer-col",
+  "name": "homer",
+  "filename": "homer.col",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "homer",
+  "graph": {
+    "vertices_declared": 561,
+    "edges_declared": 3258,
+    "edge_records": 3258,
+    "unique_undirected_edges": 1628,
+    "self_loops": 2,
+    "max_vertex_id": 561
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color/homer.col",
+    "sha256": "38573989c4a1f1b2177f6f45fe86c87e75ea501ab6ef2035ac717e515aa0e22d",
+    "size_bytes": 31584
+  },
+  "issues": [
+    "self_loops",
+    "both_uv_and_vu_present",
+    "duplicate_edge_records",
+    "declared_edges_disagree_with_unique_undirected"
+  ],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "47",
+      "File": "homer.col",
+      "Vertices": "561",
+      "Edges": "1629",
+      "Sol": "13",
+      "Category": "SGB",
+      "Note": "# edges should be[fn:1] 1628 + 1 self-loop edge[fn:2]"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/homer.col",
+    "file_link_label": "homer.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "13",
+      "value": 13,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

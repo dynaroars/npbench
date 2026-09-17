@@ -1,0 +1,62 @@
+{
+  "id": "dimacs-color-coloring-queen7-queen7-7-col-b",
+  "name": "queen7_7",
+  "filename": "queen7_7.col.b",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "dimacs-color-coloring",
+  "family": "queen7",
+  "graph": {
+    "vertices_declared": 49,
+    "edges_declared": 952,
+    "unique_undirected_edges": 476,
+    "self_loops": 0
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/coloring/graph_color_bin_format/queen7_7.col.b",
+    "sha256": "2d2ebf7470ff636d51500547ba58d68f01f5241b637c0e632a16cb7cef79eb10",
+    "size_bytes": 351
+  },
+  "issues": [
+    "declared_edges_is_2x_decoded_directed_count"
+  ],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Graph Coloring instances",
+    "table_name": "tab:gc",
+    "row": {
+      "": "58",
+      "File": "queen7_7.col",
+      "Vertices": "49",
+      "Edges": "476",
+      "Sol": "7",
+      "Category": "SGB",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/graph_color/queen7_7.col",
+    "file_link_label": "queen7_7.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "7",
+      "value": 7,
+      "is_lower_bound": false,
+      "status": "historical-unverified"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "historical-unverified",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

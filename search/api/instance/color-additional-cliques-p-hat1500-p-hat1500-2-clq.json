@@ -1,0 +1,66 @@
+{
+  "id": "color-additional-cliques-p-hat1500-p-hat1500-2-clq",
+  "name": "p_hat1500-2",
+  "filename": "p_hat1500-2.clq",
+  "problem": [
+    "maximum-clique"
+  ],
+  "collection": "color-additional-cliques",
+  "family": "p_hat1500",
+  "graph": {
+    "vertices_declared": 1500,
+    "edges_declared": 568960,
+    "edge_records": 568960,
+    "unique_undirected_edges": 568960,
+    "self_loops": 0,
+    "max_vertex_id": 1500
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "clq",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/clique/Additional_cliques/p_hat1500-2.clq",
+    "sha256": "7c32ace9f7f6abc7e1c90b2ce5692287b603e69e319983241b58dd9dc7bc21d8",
+    "size_bytes": 5994457
+  },
+  "issues": [],
+  "legacy_metadata": {
+    "source_org_file": "clique.org",
+    "section": "Additional Instances",
+    "table_name": null,
+    "row": {
+      "": "36",
+      "File": "p_hat1500-2",
+      "Max Clique[fn:1]": "$\\ge$ 65"
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/clique/Additional_cliques/p_hat1500-2.clq",
+    "file_link_label": "p_hat1500-2"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Max Clique[fn:1]",
+      "raw": "$\\ge$ 65",
+      "value": 65,
+      "is_lower_bound": true,
+      "status": "lower-bound-only-historical"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "lower-bound-only-historical",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_has_vertex_cover_instance",
+      "target_ids": [
+        "clique-complement-derived-p-hat1500-p-hat1500-2-clq-compliment-txt"
+      ],
+      "note": "The complement of this graph is hosted as a vertex-cover/independent-set instance."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "coloring-unknown-provenance-wap01-wap01-col",
+  "name": "wap01",
+  "filename": "wap01.col",
+  "problem": [
+    "graph-coloring"
+  ],
+  "collection": "coloring-unknown-provenance",
+  "family": "wap01",
+  "graph": {
+    "vertices_declared": 2368,
+    "edges_declared": 110871,
+    "edge_records": 110871,
+    "unique_undirected_edges": 110871,
+    "self_loops": 0,
+    "max_vertex_id": 2367
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/unknown/wap01.col",
+    "sha256": "f2f9e9251e3dcd01db295f7a04a999555875e3df69bca1f6d296729d2fef25ae",
+    "size_bytes": 1382105
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}

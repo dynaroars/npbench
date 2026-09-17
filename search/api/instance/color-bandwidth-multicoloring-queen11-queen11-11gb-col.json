@@ -1,0 +1,65 @@
+{
+  "id": "color-bandwidth-multicoloring-queen11-queen11-11gb-col",
+  "name": "queen11_11gb",
+  "filename": "queen11_11gb.col",
+  "problem": [
+    "bandwidth-coloring",
+    "multicoloring"
+  ],
+  "collection": "color-bandwidth-multicoloring",
+  "family": "queen11",
+  "graph": {
+    "vertices_declared": 121,
+    "edges_declared": 3960,
+    "edge_records": 3960,
+    "unique_undirected_edges": 1980,
+    "self_loops": 0,
+    "max_vertex_id": 121
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "col",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "instances/coloring/bandwidth_multicolor/Instances_g/queen11_11gb.col",
+    "sha256": "01caf46b17c2ab999e695005135601ba6a6f12628c1027a43ddbe67b8241c0d3",
+    "size_bytes": 33601
+  },
+  "issues": [
+    "both_uv_and_vu_present"
+  ],
+  "legacy_metadata": {
+    "source_org_file": "graphcoloring.org",
+    "section": "Bandwidth and Multicoloring instances",
+    "table_name": "tab:bandwidth",
+    "row": {
+      "": "54",
+      "File": "queen11_11gb.col",
+      "Vertices": "121",
+      "Edges": "3960",
+      "Sol": "?",
+      "Category": "SGB",
+      "Note": ""
+    },
+    "file_link_url": "https://github.com/unsat/npbench/blob/master/instances/coloring/bandwidth_multicolor/Instances_g/queen11_11gb.col",
+    "file_link_label": "queen11_11gb.col"
+  },
+  "solution": {
+    "legacy": {
+      "column": "Sol",
+      "raw": "?",
+      "value": null,
+      "is_lower_bound": false,
+      "status": "unknown"
+    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "unknown",
+    "solution_source": "legacy npbench table (uncited)",
+    "last_verified": null
+  },
+  "tags": [],
+  "relationships": []
+}
