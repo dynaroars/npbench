@@ -204,6 +204,37 @@ def browse_index_page(kind, items, count_key="instance_count"):
                canonical, depth, body)
 
 
+def open_problems_page(instances):
+    """Task 50: /open/ -- instances whose legacy table literally recorded
+    '?' (unknown), which is the one status we can assert without doing
+    the literature verification of Task 38 ourselves."""
+    depth = 1
+    open_instances = [i for i in instances if (i.get("solution") or {}).get("status") == "unknown"]
+    rows = "".join(
+        f'<tr><td><a href="instance/{i["id"]}/index.html">{esc(i["name"])}</a></td>'
+        f'<td>{esc(", ".join(i["problem"]))}</td>'
+        f'<td>{i.get("graph", {}).get("vertices_declared") or ""}</td>'
+        f'<td>{esc(i["collection"])}</td></tr>'
+        for i in sorted(open_instances, key=lambda x: x["name"].lower())
+    )
+    body = f"""
+<h1>Unresolved / unknown-status benchmarks</h1>
+<p>{len(open_instances)} instance(s) whose legacy NPBench table literally
+recorded "?" for the solution value -- i.e. no historical value was ever
+recorded, not merely "not yet re-verified". This is <strong>not</strong> a
+literature-verified "still open in 2026" list (that is TODO §37/§38,
+future work) -- it only reflects what the old table already said.</p>
+<table>
+<thead><tr><th>Instance</th><th>Problem</th><th>|V|</th><th>Collection</th></tr></thead>
+<tbody>{rows}</tbody>
+</table>
+"""
+    write_page(os.path.join(SEARCH_DIR, "open", "index.html"),
+               "Unresolved benchmarks | NPBench",
+               f"{len(open_instances)} NPBench benchmarks with no recorded historical solution value.",
+               f"{SITE_BASE}/open/", depth, body)
+
+
 def main():
     instances = load("instances.json")
     collections = load("collections.json")
@@ -239,9 +270,11 @@ def main():
     browse_index_page("collection", collections)
     browse_index_page("problem", problems)
     browse_index_page("family", families)
+    open_problems_page(instances)
 
     # sitemap.xml + robots.txt
-    urls = [f"{SITE_BASE}/", f"{SITE_BASE}/collection/", f"{SITE_BASE}/problem/", f"{SITE_BASE}/family/"]
+    urls = [f"{SITE_BASE}/", f"{SITE_BASE}/collection/", f"{SITE_BASE}/problem/",
+            f"{SITE_BASE}/family/", f"{SITE_BASE}/open/"]
     urls += [f"{SITE_BASE}/instance/{i['id']}/" for i in instances]
     urls += [f"{SITE_BASE}/collection/{c['id']}/" for c in collections]
     urls += [f"{SITE_BASE}/problem/{p['id']}/" for p in problems]
