@@ -35,14 +35,12 @@ below describes where the project is headed, not only where it is today.
 
 ## By the numbers (current snapshot)
 
-- **895 files** (~615 MB) under `instances/`, hashed and inventoried in
+- **~912 files** (~615 MB) under `instances/`, hashed and inventoried in
   `catalog/inventory.json`
-- **653 graph instances** migrated into the canonical catalog
-  (`catalog/instances.json`), across **11 collections**, **115 families**,
-  and **7** first-class problems
-- Degree-constrained spanning tree instances (147 files, custom format)
-  are inventoried and hashed but not yet migrated into the canonical
-  catalog — see `reports/catalog-migration.md`
+- **1164 instances** in the canonical catalog (`catalog/instances.json`),
+  across **14 collections**, **142 families**, and **8** first-class
+  problems (graph coloring + generalizations, maximum clique, maximum
+  independent set, minimum vertex cover, degree-constrained spanning tree)
 
 ## Repository layout
 
@@ -50,6 +48,7 @@ below describes where the project is headed, not only where it is today.
 instances/          Original benchmark files (immutable archival bytes)
 catalog/            Machine-readable catalog: instances/collections/families/problems.json
 scripts/            Inventory, parsing, audit, catalog-build, and validation scripts
+npbench/, bin/      Python API + CLI over the catalog
 reports/            Human-readable audit/scouting/reconciliation reports
 search/             Prototype static client-side search UI (not yet the deployed site)
 docs/, *.org, *.html   Legacy hand-maintained pages (being superseded by the catalog)
@@ -81,6 +80,31 @@ python3 scripts/build_catalog.py
 python3 scripts/build_search_index.py
 python3 scripts/validate_catalog.py
 ```
+
+## Command-line / programmatic access
+
+A small CLI and Python API read directly from the catalog (not yet a
+published pip package — see `TODO.md` Task 34):
+
+```bash
+./bin/npbench search DSJC500
+./bin/npbench search --problem maximum-clique --min-vertices 1000
+./bin/npbench info <instance-id>
+./bin/npbench download <instance-id> --to ./mygraph.col
+./bin/npbench verify <instance-id> mysolution.sol --problem clique
+./bin/npbench convert <instance-id> --to edgelist
+```
+
+```python
+import npbench
+hits = npbench.search(problem="maximum-clique", min_vertices=1000)
+inst = npbench.get("DSJC500.5")   # raises if the name is ambiguous
+path = npbench.path(inst["id"])
+```
+
+`scripts/verify_solution.py` independently checks *feasibility* (not
+optimality) of a candidate clique/independent-set/vertex-cover/coloring
+solution against a hosted graph — it does not just trust a claimed value.
 
 ## Search (prototype)
 
