@@ -72,7 +72,7 @@ def write_page(path, title, description, canonical, depth, body):
         f.write(content)
 
 
-def instance_page(inst, families_by_name, collections_by_id, family_id_by_name):
+def instance_page(inst, families_by_name, collections_by_id, family_id_by_name, instances_by_id):
     depth = 2  # search/instance/<id>/index.html -- relative to search/
     root_rel = "../../"  # search/instance/<id>/ -> search/
     repo_root_rel = "../../../"  # search/instance/<id>/ -> repo root (instances/ lives there)
@@ -126,6 +126,20 @@ def instance_page(inst, families_by_name, collections_by_id, family_id_by_name):
         if related else "<p>None.</p>"
     )
 
+    relationships = inst.get("relationships") or []
+    if relationships:
+        rel_items = []
+        for r in relationships:
+            targets_html = ", ".join(
+                f'<a href="../{tid}/index.html">{esc(instances_by_id[tid]["name"])}</a>'
+                for tid in r["target_ids"] if tid in instances_by_id
+            )
+            rel_items.append(f"<li><strong>{esc(r['type'])}</strong>: {targets_html}<br>"
+                              f"<small>{esc(r['note'])}</small></li>")
+        relationships_html = "<ul>" + "".join(rel_items) + "</ul>"
+    else:
+        relationships_html = "<p>None recorded.</p>"
+
     body = f"""
 <h1>{esc(inst['name'])}</h1>
 <p>{esc(', '.join(inst['problem']))} &middot; {esc(inst['collection'])}</p>
@@ -144,6 +158,9 @@ def instance_page(inst, families_by_name, collections_by_id, family_id_by_name):
 
 <h2>Known issues</h2>
 {issues_html}
+
+<h2>Related transformations</h2>
+{relationships_html}
 
 <h2>Related instances (same family)</h2>
 {related_html}
@@ -247,9 +264,10 @@ def main():
 
     collections_by_id = {c["id"]: c for c in collections}
     family_id_by_name = {f["name"]: f["id"] for f in families}
+    instances_by_id = {i["id"]: i for i in instances}
 
     for inst in instances:
-        instance_page(inst, families_by_name, collections_by_id, family_id_by_name)
+        instance_page(inst, families_by_name, collections_by_id, family_id_by_name, instances_by_id)
 
     by_collection = {}
     by_problem = {}

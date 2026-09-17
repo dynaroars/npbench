@@ -129,6 +129,17 @@ def guess_family(name):
     return base
 
 
+def display_name(filename):
+    """Strip the full extension, including the DIMACS binary '.b' suffix
+    on top of '.clq'/'.col' (os.path.splitext only strips the outermost
+    one, which would otherwise leave e.g. 'brock200_1.clq' for
+    'brock200_1.clq.b')."""
+    for ext in (".clq.b", ".col.b"):
+        if filename.endswith(ext):
+            return filename[: -len(ext)]
+    return os.path.splitext(filename)[0]
+
+
 def slugify(*parts):
     s = "-".join(p for p in parts if p)
     s = s.lower()
@@ -257,6 +268,51 @@ def guess_dcst_family(name):
         if m:
             return m.group(0)
     return name
+
+
+def link_complement_relationships(instances):
+    """TODO §52: record known mathematical relationships explicitly
+    instead of duplicating graph data. clique_complement/*.txt files are
+    the graph-complement of an existing hosted clique instance
+    (alpha(G) = omega(complement(G)), tau(G) = |V| - alpha(G)); link them
+    both ways rather than treating them as unrelated instances."""
+    def normalize(name):
+        # binary files (*.clq.b) only have their outer ".b" stripped by
+        # splitext, leaving a trailing ".clq" that ascii names don't have.
+        return re.sub(r"\.clq$", "", name)
+
+    clique_by_name = {}
+    for inst in instances:
+        if "maximum-clique" in inst["problem"]:
+            clique_by_name.setdefault(normalize(inst["name"]), []).append(inst["id"])
+
+    linked = 0
+    for inst in instances:
+        inst.setdefault("relationships", [])
+        if inst["collection"] != "clique-complement-derived":
+            continue
+        base_name = re.sub(r"\.clq-compliment$", "", inst["name"])
+        targets = clique_by_name.get(base_name, [])
+        if not targets:
+            continue
+        inst["relationships"].append({
+            "type": "complement_of",
+            "target_ids": targets,
+            "note": ("This graph is the complement of the named clique instance(s): "
+                     "alpha(G) = omega(complement(G)) and "
+                     "tau(G) = |V| - alpha(G) (TODO.md §10/§52)."),
+        })
+        linked += 1
+        for tid in targets:
+            target = next(i for i in instances if i["id"] == tid)
+            target.setdefault("relationships", [])
+            target["relationships"].append({
+                "type": "complement_has_vertex_cover_instance",
+                "target_ids": [inst["id"]],
+                "note": "The complement of this graph is hosted as a vertex-cover/"
+                        "independent-set instance.",
+            })
+    return linked
 
 
 def build_dcst_instances(current, legacy_index):
@@ -416,7 +472,7 @@ def main():
 
         record = {
             "id": inst_id,
-            "name": os.path.splitext(filename)[0],
+            "name": display_name(filename),
             "filename": filename,
             "problem": probs,
             "collection": collection_id,
@@ -456,6 +512,8 @@ def main():
                    COLLECTION_NAMES[record["collection"]], record["problem"],
                    record["family"])
 
+    linked = link_complement_relationships(instances)
+
     with open(os.path.join(ROOT, "catalog", "instances.json"), "w") as f:
         json.dump(instances, f, indent=2)
     with open(os.path.join(ROOT, "catalog", "collections.json"), "w") as f:
@@ -472,6 +530,8 @@ def main():
         file=sys.stderr,
     )
     print(f"Legacy metadata matched for {matched_legacy}/{len(instances)} instances.",
+          file=sys.stderr)
+    print(f"Linked {linked} clique-complement instances to their source clique instance(s).",
           file=sys.stderr)
     if unmatched_dirs:
         print(f"Unmatched directories (fell back to 'uncategorized'): {sorted(unmatched_dirs)}",
