@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NPBench Search — Curated Benchmarks for NP-hard Combinatorial Optimization</title>
+<meta name="description" content="Search and filter NPBench's curated DIMACS and modern benchmark instances for graph coloring, maximum clique, vertex cover, independent set, and more.">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<header class="hero">
+  <h1>NPBench</h1>
+  <p class="subtitle">Curated benchmarks for NP-hard combinatorial optimization</p>
+  <p class="tagline">Classic DIMACS benchmarks, modern challenge datasets, known solutions,
+    provenance, and machine-readable metadata.</p>
+  <div id="stats" class="stats" aria-live="polite"></div>
+  <div class="searchbar">
+    <input id="q" type="search" placeholder="Search: DSJC500, brock, queen, DIMACS, BHOSLIB, 500 vertices..."
+           autocomplete="off" spellcheck="false">
+  </div>
+  <div id="quick-filters" class="quick-filters"></div>
+</header>
+
+<main>
+  <aside id="filters" class="filters">
+    <div class="filter-group">
+      <h3>Problem</h3>
+      <div id="f-problem" class="chip-list"></div>
+    </div>
+    <div class="filter-group">
+      <h3>Collection</h3>
+      <div id="f-collection" class="chip-list"></div>
+    </div>
+    <div class="filter-group">
+      <h3>Family</h3>
+      <select id="f-family"><option value="">All families</option></select>
+    </div>
+    <div class="filter-group">
+      <h3>Vertices</h3>
+      <div class="range-row">
+        <input id="f-vmin" type="number" placeholder="min" min="0">
+        <span>–</span>
+        <input id="f-vmax" type="number" placeholder="max" min="0">
+      </div>
+    </div>
+    <button id="clear-filters" class="clear-btn">Clear filters</button>
+  </aside>
+
+  <section class="results">
+    <div class="results-header">
+      <span id="result-count"></span>
+      <span class="hint">Click a column header to sort. Filters are reflected in the URL — bookmark or share freely.</span>
+    </div>
+    <div class="table-wrap">
+      <table id="results-table">
+        <thead>
+          <tr>
+            <th data-sort="name">Instance</th>
+            <th data-sort="problem">Problem</th>
+            <th data-sort="collection">Collection</th>
+            <th data-sort="family">Family</th>
+            <th data-sort="vertices" class="num">|V|</th>
+            <th data-sort="edges" class="num">|E|</th>
+            <th data-sort="legacy_value">Legacy Value</th>
+            <th data-sort="status">Status</th>
+            <th data-sort="format">Format</th>
+          </tr>
+        </thead>
+        <tbody id="results-body"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Data generated from <code>catalog/instances.json</code> —
+     see the <a href="https://github.com/dynaroars/npbench">NPBench repository</a> for provenance,
+     licensing, and how to cite each benchmark. Solution values marked "Legacy" are carried over
+     from prior NPBench tables and have not yet been re-verified against current literature.</p>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
