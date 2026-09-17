@@ -13907,6 +13907,424 @@
     "tags": []
   },
   {
+    "id": "dimacs-ii-volume-color-c2000-5-c2000-5-col-b",
+    "name": "C2000.5.col",
+    "filename": "C2000.5.col.b",
+    "problem": [
+      "graph-coloring"
+    ],
+    "collection": "dimacs-ii-volume-color",
+    "family": "C2000.5",
+    "graph": {
+      "vertices_declared": 2000,
+      "edges_declared": 999836,
+      "unique_undirected_edges": 999836,
+      "self_loops": 0
+    },
+    "format": {
+      "name": "DIMACS",
+      "variant": "b",
+      "encoding": "binary"
+    },
+    "files": {
+      "path": "instances/coloring/dimacs_volume_color/C2000.5.col.b",
+      "sha256": "a963e83ae653be98c92cc5001e4cc1b977fe235975688d0bd6db0c37e1276480",
+      "size_bytes": 251626
+    },
+    "issues": [],
+    "legacy_metadata": null,
+    "solution": {
+      "legacy": null,
+      "optimum": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "status": "not_researched",
+      "solution_source": null,
+      "last_verified": null
+    },
+    "tags": []
+  },
+  {
+    "id": "dimacs-ii-volume-color-c4000-5-c4000-5-col-b",
+    "name": "C4000.5.col",
+    "filename": "C4000.5.col.b",
+    "problem": [
+      "graph-coloring"
+    ],
+    "collection": "dimacs-ii-volume-color",
+    "family": "C4000.5",
+    "graph": {
+      "vertices_declared": 4000,
+      "edges_declared": 4000268,
+      "unique_undirected_edges": 4000268,
+      "self_loops": 0
+    },
+    "format": {
+      "name": "DIMACS",
+      "variant": "b",
+      "encoding": "binary"
+    },
+    "files": {
+      "path": "instances/coloring/dimacs_volume_color/C4000.5.col.b",
+      "sha256": "d6fb423816ce93328146eb842b9709be1e4e70b14d7cc0579b1ef1be2fdc4c22",
+      "size_bytes": 1002699
+    },
+    "issues": [],
+    "legacy_metadata": null,
+    "solution": {
+      "legacy": null,
+      "optimum": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "status": "not_researched",
+      "solution_source": null,
+      "last_verified": null
+    },
+    "tags": []
+  },
+  {
+    "id": "dimacs-ii-volume-color-r-r1000-1-col-b",
+    "name": "R1000.1.col",
+    "filename": "R1000.1.col.b",
+    "problem": [
+      "graph-coloring"
+    ],
+    "collection": "dimacs-ii-volume-color",
+    "family": "R",
+    "graph": {
+      "vertices_declared": 1000,
+      "edges_declared": 14378,
+      "unique_undirected_edges": 14378,
+      "self_loops": 0
+    },
+    "format": {
+      "name": "DIMACS",
+      "variant": "b",
+      "encoding": "binary"
+    },
+    "files": {
+      "path": "instances/coloring/dimacs_volume_color/R1000.1.col.b",
+      "sha256": "0954f1a40d544ec516937b79499a9cdc02d43fc9c5f80a2bbae08439f29feaeb",
+      "size_bytes": 63842
+    },
+    "issues": [],
+    "legacy_metadata": null,
+    "solution": {
+      "legacy": null,
+      "optimum": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "status": "not_researched",
+      "solution_source": null,
+      "last_verified": null
+    },
+    "tags": []
+  },
+  {
+    "id": "dimacs-ii-volume-color-r-r1000-1c-col-b",
+    "name": "R1000.1c.col",
+    "filename": "R1000.1c.col.b",
+    "problem": [
+      "graph-coloring"
+    ],
+    "collection": "dimacs-ii-volume-color",
+    "family": "R",
+    "graph": {
+      "vertices_declared": 1000,
+      "edges_declared": 485090,
+      "unique_undirected_edges": 485090,
+      "self_loops": 0
+    },
+    "format": {
+      "name": "DIMACS",
+      "variant": "b",
+      "encoding": "binary"
+    },
+    "files": {
+      "path": "instances/coloring/dimacs_volume_color/R1000.1c.col.b",
+      "sha256": "65ee110927ee0517a2c0887ffce887cc057f2ac60de5e57e68f98dcf1d21808b",
+      "size_bytes": 63868
+    },
+    "issues": [],
+    "legacy_metadata": null,
+    "solution": {
+      "legacy": null,
+      "optimum": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "status": "not_researched",
+      "solution_source": null,
+      "last_verified": null
+    },
+    "tags": []
+  },
+  {
+    "id": "dimacs-ii-volume-color-r-r1000-5-col-b",
+    "name": "R1000.5.col",
+    "filename": "R1000.5.col.b",
+    "problem": [
+      "graph-coloring"
+    ],
+    "collection": "dimacs-ii-volume-color",
+    "family": "R",
+    "graph": {
+      "vertices_declared": 1000,
+      "edges_declared": 238267,
+      "unique_undirected_edges": 238267,
+      "self_loops": 0
+    },
+    "format": {
+      "name": "DIMACS",
+      "variant": "b",
+      "encoding": "binary"
+    },
+    "files": {
+      "path": "instances/coloring/dimacs_volume_color/R1000.5.col.b",
+      "sha256": "eb82ecb85eb60ff7c35f3cbd0b46f9fe2cb0a068419caadfbc4f168df2af65c0",
+      "size_bytes": 63846
+    },
+    "issues": [],
+    "legacy_metadata": null,
+    "solution": {
+      "legacy": null,
+      "optimum": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "status": "not_researched",
+      "solution_source": null,
+      "last_verified": null
+    },
+    "tags": []
+  },
+  {
+    "id": "dimacs-ii-volume-color-r-r125-1-col-b",
+    "name": "R125.1.col",
+    "filename": "R125.1.col.b",
+    "problem": [
+      "graph-coloring"
+    ],
+    "collection": "dimacs-ii-volume-color",
+    "family": "R",
+    "graph": {
+      "vertices_declared": 125,
+      "edges_declared": 209,
+      "unique_undirected_edges": 209,
+      "self_loops": 0
+    },
+    "format": {
+      "name": "DIMACS",
+      "variant": "b",
+      "encoding": "binary"
+    },
+    "files": {
+      "path": "instances/coloring/dimacs_volume_color/R125.1.col.b",
+      "sha256": "d4bee52d806d86cbfcf1a1a2679592ae9d2d917893a74c9e93c1632635403283",
+      "size_bytes": 1869
+    },
+    "issues": [],
+    "legacy_metadata": null,
+    "solution": {
+      "legacy": null,
+      "optimum": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "status": "not_researched",
+      "solution_source": null,
+      "last_verified": null
+    },
+    "tags": []
+  },
+  {
+    "id": "dimacs-ii-volume-color-r-r125-1c-col-b",
+    "name": "R125.1c.col",
+    "filename": "R125.1c.col.b",
+    "problem": [
+      "graph-coloring"
+    ],
+    "collection": "dimacs-ii-volume-color",
+    "family": "R",
+    "graph": {
+      "vertices_declared": 125,
+      "edges_declared": 7501,
+      "unique_undirected_edges": 7501,
+      "self_loops": 0
+    },
+    "format": {
+      "name": "DIMACS",
+      "variant": "b",
+      "encoding": "binary"
+    },
+    "files": {
+      "path": "instances/coloring/dimacs_volume_color/R125.1c.col.b",
+      "sha256": "06c0fef339e8c67286cbd272db498e7b216e74c7901383a546c78f84c66125ad",
+      "size_bytes": 1897
+    },
+    "issues": [],
+    "legacy_metadata": null,
+    "solution": {
+      "legacy": null,
+      "optimum": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "status": "not_researched",
+      "solution_source": null,
+      "last_verified": null
+    },
+    "tags": []
+  },
+  {
+    "id": "dimacs-ii-volume-color-r-r125-5-col-b",
+    "name": "R125.5.col",
+    "filename": "R125.5.col.b",
+    "problem": [
+      "graph-coloring"
+    ],
+    "collection": "dimacs-ii-volume-color",
+    "family": "R",
+    "graph": {
+      "vertices_declared": 125,
+      "edges_declared": 3838,
+      "unique_undirected_edges": 3838,
+      "self_loops": 0
+    },
+    "format": {
+      "name": "DIMACS",
+      "variant": "b",
+      "encoding": "binary"
+    },
+    "files": {
+      "path": "instances/coloring/dimacs_volume_color/R125.5.col.b",
+      "sha256": "35e9254b36a41270c70187e401bd67fcad73434973f6a6a98a20bf62bd60cff4",
+      "size_bytes": 1875
+    },
+    "issues": [],
+    "legacy_metadata": null,
+    "solution": {
+      "legacy": null,
+      "optimum": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "status": "not_researched",
+      "solution_source": null,
+      "last_verified": null
+    },
+    "tags": []
+  },
+  {
+    "id": "dimacs-ii-volume-color-r-r250-1-col-b",
+    "name": "R250.1.col",
+    "filename": "R250.1.col.b",
+    "problem": [
+      "graph-coloring"
+    ],
+    "collection": "dimacs-ii-volume-color",
+    "family": "R",
+    "graph": {
+      "vertices_declared": 250,
+      "edges_declared": 867,
+      "unique_undirected_edges": 867,
+      "self_loops": 0
+    },
+    "format": {
+      "name": "DIMACS",
+      "variant": "b",
+      "encoding": "binary"
+    },
+    "files": {
+      "path": "instances/coloring/dimacs_volume_color/R250.1.col.b",
+      "sha256": "7e94a820fc287215291fa5d18d066f90cf82038a8d5da3cd1a96ff9d8e9eafd6",
+      "size_bytes": 4861
+    },
+    "issues": [],
+    "legacy_metadata": null,
+    "solution": {
+      "legacy": null,
+      "optimum": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "status": "not_researched",
+      "solution_source": null,
+      "last_verified": null
+    },
+    "tags": []
+  },
+  {
+    "id": "dimacs-ii-volume-color-r-r250-1c-col-b",
+    "name": "R250.1c.col",
+    "filename": "R250.1c.col.b",
+    "problem": [
+      "graph-coloring"
+    ],
+    "collection": "dimacs-ii-volume-color",
+    "family": "R",
+    "graph": {
+      "vertices_declared": 250,
+      "edges_declared": 30227,
+      "unique_undirected_edges": 30227,
+      "self_loops": 0
+    },
+    "format": {
+      "name": "DIMACS",
+      "variant": "b",
+      "encoding": "binary"
+    },
+    "files": {
+      "path": "instances/coloring/dimacs_volume_color/R250.1c.col.b",
+      "sha256": "b0fc653b9e5ded319fea9467c99c5ff0bfc0424ed0bd346377cb11af3dc4c56f",
+      "size_bytes": 4892
+    },
+    "issues": [],
+    "legacy_metadata": null,
+    "solution": {
+      "legacy": null,
+      "optimum": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "status": "not_researched",
+      "solution_source": null,
+      "last_verified": null
+    },
+    "tags": []
+  },
+  {
+    "id": "dimacs-ii-volume-color-r-r250-5-col-b",
+    "name": "R250.5.col",
+    "filename": "R250.5.col.b",
+    "problem": [
+      "graph-coloring"
+    ],
+    "collection": "dimacs-ii-volume-color",
+    "family": "R",
+    "graph": {
+      "vertices_declared": 250,
+      "edges_declared": 14849,
+      "unique_undirected_edges": 14849,
+      "self_loops": 0
+    },
+    "format": {
+      "name": "DIMACS",
+      "variant": "b",
+      "encoding": "binary"
+    },
+    "files": {
+      "path": "instances/coloring/dimacs_volume_color/R250.5.col.b",
+      "sha256": "54fab5c0c1ddc24989c34ac92adaed2d366630c2ab1f33365b40e8a5de9114d9",
+      "size_bytes": 4869
+    },
+    "issues": [],
+    "legacy_metadata": null,
+    "solution": {
+      "legacy": null,
+      "optimum": null,
+      "lower_bound": null,
+      "upper_bound": null,
+      "status": "not_researched",
+      "solution_source": null,
+      "last_verified": null
+    },
+    "tags": []
+  },
+  {
     "id": "color-fixed-set-coloring-qwhdec-qwhdec-order18-holes120-1-col",
     "name": "qwhdec.order18.holes120.1",
     "filename": "qwhdec.order18.holes120.1.col",

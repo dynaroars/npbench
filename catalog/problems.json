@@ -27,8 +27,9 @@
   {
     "id": "graph-coloring",
     "name": "Graph Coloring",
-    "instance_count": 262,
+    "instance_count": 273,
     "collections": [
+      "dimacs-ii-volume-color",
       "dimacs-color-coloring",
       "coloring-unknown-provenance"
     ]

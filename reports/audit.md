@@ -1,6 +1,6 @@
 # NPBench Phase 1 Audit Report
 
-Total files inventoried: 895
+Total files inventoried: 912
 
 ## Notes on interpreting issues
 
@@ -13,7 +13,7 @@ Total files inventoried: 895
 | Kind | Count |
 |---|---|
 | ascii_dimacs | 389 |
-| binary_dimacs | 264 |
+| binary_dimacs | 281 |
 | other | 179 |
 | other_txt | 36 |
 | sol | 27 |

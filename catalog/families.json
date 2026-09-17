@@ -187,9 +187,10 @@
     "name": "C2000.5",
     "collections": [
       "color-additional-cliques",
+      "dimacs-ii-volume-color",
       "clique-complement-derived"
     ],
-    "instance_count": 2
+    "instance_count": 3
   },
   {
     "id": "c2000-9",
@@ -214,9 +215,10 @@
     "name": "C4000.5",
     "collections": [
       "color-additional-cliques",
+      "dimacs-ii-volume-color",
       "clique-complement-derived"
     ],
-    "instance_count": 2
+    "instance_count": 3
   },
   {
     "id": "c500-9",
@@ -980,9 +982,10 @@
     "id": "r",
     "name": "R",
     "collections": [
-      "color-bandwidth-multicoloring"
+      "color-bandwidth-multicoloring",
+      "dimacs-ii-volume-color"
     ],
-    "instance_count": 18
+    "instance_count": 27
   },
   {
     "id": "r100n1",

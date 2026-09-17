@@ -100,6 +100,15 @@
     "hosted": true
   },
   {
+    "id": "dimacs-ii-volume-color",
+    "name": "DIMACS Vol. 26 companion Coloring instances (volume/Color)",
+    "problems": [
+      "graph-coloring"
+    ],
+    "instance_count": 11,
+    "hosted": true
+  },
+  {
     "id": "ieee-dcst",
     "name": "IEEE Degree-Constrained Spanning Tree",
     "problems": [

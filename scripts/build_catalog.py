@@ -35,6 +35,8 @@ DIR_RULES = [
      ["maximum-clique"]),
     ("instances/coloring/graph_color_bin_format", "dimacs-color-coloring",
      "DIMACS II / COLOR02-04 Graph Coloring (binary)", ["graph-coloring"]),
+    ("instances/coloring/dimacs_volume_color", "dimacs-ii-volume-color",
+     "DIMACS Vol. 26 companion Coloring instances (volume/Color)", ["graph-coloring"]),
     ("instances/coloring/graph_color", "dimacs-color-coloring",
      "DIMACS II / COLOR02-04 Graph Coloring (ascii)", ["graph-coloring"]),
     ("instances/coloring/fixed_set_color", "color-fixed-set-coloring",
