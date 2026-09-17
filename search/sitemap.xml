@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://dynaroars.github.io/npbench/search/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/collection/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/problem/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/dimacs-dfmax-benchmark-r-r100-5-b/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/dimacs-dfmax-benchmark-r-r200-5-b/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/dimacs-dfmax-benchmark-r-r300-5-b/</loc></url>

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "npbench"
+version = "0.1.0"
+description = "Programmatic access to the NPBench benchmark catalog"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "NOASSERTION" }
+
+[project.scripts]
+npbench = "npbench.cli:main"
+
+[tool.setuptools]
+packages = ["npbench"]

@@ -185,6 +185,25 @@ def listing_page(kind, item_id, item_name, instances, extra_note=""):
                title, description, canonical, depth, body)
 
 
+def browse_index_page(kind, items, count_key="instance_count"):
+    """search/<kind>/index.html -- 'Browse by Problem/Collection/Family'."""
+    depth = 1
+    rows = "".join(
+        f'<li><a href="{esc(it["id"])}/index.html">{esc(it["name"])}</a> '
+        f'({it.get(count_key, 0)} instances)</li>'
+        for it in sorted(items, key=lambda x: x["name"].lower())
+    )
+    body = f"""
+<h1>Browse by {esc(kind.title())}</h1>
+<ul>{rows}</ul>
+"""
+    title = f"Browse by {kind.title()} | NPBench"
+    description = f"All {len(items)} NPBench {kind}s."
+    canonical = f"{SITE_BASE}/{kind}/"
+    write_page(os.path.join(SEARCH_DIR, kind, "index.html"), title, description,
+               canonical, depth, body)
+
+
 def main():
     instances = load("instances.json")
     collections = load("collections.json")
@@ -217,8 +236,12 @@ def main():
     for fam in families:
         listing_page("family", fam["id"], fam["name"], by_family.get(fam["name"], []))
 
+    browse_index_page("collection", collections)
+    browse_index_page("problem", problems)
+    browse_index_page("family", families)
+
     # sitemap.xml + robots.txt
-    urls = [f"{SITE_BASE}/"]
+    urls = [f"{SITE_BASE}/", f"{SITE_BASE}/collection/", f"{SITE_BASE}/problem/", f"{SITE_BASE}/family/"]
     urls += [f"{SITE_BASE}/instance/{i['id']}/" for i in instances]
     urls += [f"{SITE_BASE}/collection/{c['id']}/" for c in collections]
     urls += [f"{SITE_BASE}/problem/{p['id']}/" for p in problems]
