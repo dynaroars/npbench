@@ -78,6 +78,7 @@ python3 scripts/build_audit.py
 python3 scripts/scrape_legacy_org.py
 python3 scripts/build_catalog.py
 python3 scripts/build_search_index.py
+python3 scripts/build_pages.py
 python3 scripts/validate_catalog.py
 ```
 
@@ -106,15 +107,19 @@ path = npbench.path(inst["id"])
 optimality) of a candidate clique/independent-set/vertex-cover/coloring
 solution against a hosted graph — it does not just trust a claimed value.
 
-## Search (prototype)
+## Search and permalink pages (prototype)
 
 A dependency-free static search/filter UI over the catalog lives in
-`search/` (see `search/index.html`). It is not yet wired into the
-deployed website. Try it locally:
+`search/` (see `search/index.html`), plus a generated, server-renderable
+permalink page for every instance/collection/problem/family
+(`search/{instance,collection,problem,family}/<id>/index.html`,
+`search/sitemap.xml`, `search/robots.txt` — Task 27-30/47). None of this
+is wired into the deployed `dynaroars.github.io/npbench` site yet. Try it
+locally:
 
 ```bash
-python3 -m http.server -d search 8000
-# open http://localhost:8000/
+python3 -m http.server 8000
+# open http://localhost:8000/search/
 ```
 
 ## Solution values
