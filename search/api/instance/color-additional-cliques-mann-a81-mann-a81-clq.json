@@ -49,9 +49,18 @@
     "optimum": null,
     "lower_bound": null,
     "upper_bound": null,
-    "status": "lower-bound-only-historical",
+    "status": "verified-proven-optimum",
     "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null
+    "last_verified": null,
+    "verified": {
+      "value": 1100,
+      "value_type": "proven-optimum",
+      "citation": "C. McCreesh and P. Prosser, \"The Shape of the Search Tree for the Maximum Clique Problem, and the Implications for Parallel Branch and Bound\", ACM Transactions on Parallel Computing 2(1) (2015), article 8.",
+      "citation_url": "https://doi.org/10.1145/2742359",
+      "year": 2015,
+      "agrees_with_legacy_value": true,
+      "notes": "MANN_a81 (3,321 vertices) was one of the longest-standing open 2nd-DIMACS-Challenge instances (best known clique >=1100 since Mascia et al. 2011). McCreesh & Prosser's 32-thread parallel branch-and-bound algorithm proved optimality (omega=1100) for the first time in 2015, together with C4000.5 and p_hat1500-3. This is a genuine legacy-lower-bound -> proven-optimum upgrade that NPBench should record."
+    }
   },
   "tags": [],
   "relationships": [

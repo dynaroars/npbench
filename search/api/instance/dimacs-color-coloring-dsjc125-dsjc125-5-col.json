@@ -53,9 +53,18 @@
     "optimum": null,
     "lower_bound": null,
     "upper_bound": null,
-    "status": "unknown",
+    "status": "verified-proven-optimum",
     "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null
+    "last_verified": null,
+    "verified": {
+      "value": 17,
+      "value_type": "proven-optimum",
+      "citation": "M. Zheng, R. Baldacci, F. Furini, and Q. Wu, \"Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results\", arXiv:2606.08356 (2026), Table EC.2 (compiled literature best-known bounds, LB=UB=17).",
+      "citation_url": "https://arxiv.org/abs/2606.08356",
+      "year": 2026,
+      "agrees_with_legacy_value": null,
+      "notes": "NPBench's legacy value for DSJC125.5 was '?' (unknown/no printed table value in the 1993 DIMACS materials). Current literature (compiled in this 2026 branch-and-price/ZDD paper's benchmark table) reports chromatic number proven exactly: LB=UB=17."
+    }
   },
   "tags": [],
   "relationships": []

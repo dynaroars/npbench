@@ -33,9 +33,18 @@
     "optimum": null,
     "lower_bound": null,
     "upper_bound": null,
-    "status": "not_researched",
+    "status": "verified-proven-optimum",
     "solution_source": null,
-    "last_verified": null
+    "last_verified": null,
+    "verified": {
+      "value": 100,
+      "value_type": "proven-optimum",
+      "citation": "O. U\u011furlu, \"frb100-40 After Two Decades: An Optimality Certificate and a Preregistered Search Study\", arXiv:2609.02804 (2026).",
+      "citation_url": "https://arxiv.org/abs/2609.02804",
+      "year": 2026,
+      "agrees_with_legacy_value": null,
+      "notes": "NOTABLE FINDING (already flagged in NPBench's own reports/benchmark-scouting.md): frb100-40 is a 4,000-vertex BHOSLIB/Model-RB graph whose maximum-independent-set size stood at a public record of 99 (out of a claimed-100 planted structure) since 2014, for two decades. In September 2026, Ugurlu published a directly checkable 100-vertex independent-set witness plus a verified partition of the graph into 100 disjoint 40-cliques, jointly proving max independent set = 100 and min vertex cover = 3,900. This resolves a long-standing gap between the best found solution and the conjectured/planted optimum. NPBench's frb100-40 catalog entries (bhoslib-clique-frb100-frb100-40-clq and bhoslib-mis-frb100-frb100-40-mis) currently have solution.legacy = null / status = not_researched, so there is no legacy value to compare against; this is a case where NPBench should ADD a modern verified value rather than correct an old one. Note the citation applies to the .mis (independent set / vertex cover) file; the .clq (clique) file's own clique number was not separately re-derived here."
+    }
   },
   "tags": [],
   "relationships": []

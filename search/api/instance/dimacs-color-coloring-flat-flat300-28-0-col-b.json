@@ -30,9 +30,18 @@
     "optimum": null,
     "lower_bound": null,
     "upper_bound": null,
-    "status": "not_researched",
+    "status": "verified-proven-optimum",
     "solution_source": null,
-    "last_verified": null
+    "last_verified": null,
+    "verified": {
+      "value": 28,
+      "value_type": "proven-optimum",
+      "citation": "M. Zheng, R. Baldacci, F. Furini, and Q. Wu, \"Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results\", arXiv:2606.08356 (2026), Table EC.2 (LB=UB=28).",
+      "citation_url": "https://arxiv.org/abs/2606.08356",
+      "year": 2026,
+      "agrees_with_legacy_value": null,
+      "notes": "flat300_28_0 was constructed (by Culberson's flat-graph generator) to have chromatic number 28 by design; the 2026 compiled table confirms LB=UB=28, i.e. this is now proven, not merely assumed from construction. Historically notable because for many years heuristic solvers could only reach 31 colors on this instance before exact/near-exact methods matched the planted value."
+    }
   },
   "tags": [],
   "relationships": []

@@ -53,7 +53,8 @@
     "upper_bound": null,
     "status": "lower-bound-only-historical",
     "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null
+    "last_verified": null,
+    "verified": null
   },
   "tags": [],
   "relationships": []

@@ -49,9 +49,18 @@
     "optimum": null,
     "lower_bound": null,
     "upper_bound": null,
-    "status": "historical-unverified",
+    "status": "verified-proven-optimum",
     "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null
+    "last_verified": null,
+    "verified": {
+      "value": 17,
+      "value_type": "proven-optimum",
+      "citation": "J. L. Walteros and A. Buchanan, \"Why is maximum clique often easy in practice?\", Operations Research 68(6) (2020) 1866-1895, Table 1, citing P. Prosser (2012).",
+      "citation_url": "https://optimization-online.org/wp-content/uploads/2018/07/6710.pdf",
+      "year": 2018,
+      "agrees_with_legacy_value": true,
+      "notes": "omega=17 for brock200_4 confirmed as an exact (proven) value, unchanged in the literature since at least 2012."
+    }
   },
   "tags": [],
   "relationships": [

@@ -49,9 +49,18 @@
     "optimum": null,
     "lower_bound": null,
     "upper_bound": null,
-    "status": "lower-bound-only-historical",
+    "status": "verified-proven-optimum",
     "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null
+    "last_verified": null,
+    "verified": {
+      "value": 94,
+      "value_type": "proven-optimum",
+      "citation": "C. McCreesh and P. Prosser, \"The Shape of the Search Tree for the Maximum Clique Problem, and the Implications for Parallel Branch and Bound\", ACM Transactions on Parallel Computing 2(1) (2015), article 8.",
+      "citation_url": "https://doi.org/10.1145/2742359",
+      "year": 2015,
+      "agrees_with_legacy_value": true,
+      "notes": "p_hat1500-3 (1,500-vertex random p_hat graph) was solved to proven optimality (omega=94) for the first time by McCreesh & Prosser (2015), matching the legacy lower bound of >=94. Upgrade from lower-bound-only to proven-optimum."
+    }
   },
   "tags": [],
   "relationships": [

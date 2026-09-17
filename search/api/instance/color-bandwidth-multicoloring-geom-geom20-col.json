@@ -52,7 +52,8 @@
     "upper_bound": null,
     "status": "not_researched",
     "solution_source": null,
-    "last_verified": null
+    "last_verified": null,
+    "verified": null
   },
   "tags": [],
   "relationships": []

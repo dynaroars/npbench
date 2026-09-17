@@ -55,9 +55,18 @@
     "optimum": null,
     "lower_bound": null,
     "upper_bound": null,
-    "status": "historical-unverified",
+    "status": "verified-proven-optimum",
     "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null
+    "last_verified": null,
+    "verified": {
+      "value": 13,
+      "value_type": "proven-optimum",
+      "citation": "M. Zheng, R. Baldacci, F. Furini, and Q. Wu, \"Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results\", arXiv:2606.08356 (2026), Table EC.2 (LB=UB=13).",
+      "citation_url": "https://arxiv.org/abs/2606.08356",
+      "year": 2026,
+      "agrees_with_legacy_value": true,
+      "notes": "queen13_13 chromatic number = 13 confirmed proven; matches legacy value. Notably the 2026 paper's own solver (BPCOL+) needed the full ZDD/branch-and-price machinery and still could only confirm the UPPER bound in <=0.01s while other exact solvers (exactcolors, DSATUR, gc-cdcl, POP-S) all timed out, illustrating how hard the lower-bound (proof of no 12-coloring) side is even though the answer itself has long been believed to be 13."
+    }
   },
   "tags": [],
   "relationships": []

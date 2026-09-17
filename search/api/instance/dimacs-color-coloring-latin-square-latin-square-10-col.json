@@ -53,9 +53,18 @@
     "optimum": null,
     "lower_bound": null,
     "upper_bound": null,
-    "status": "unknown",
+    "status": "verified-upper-bound",
     "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null
+    "last_verified": null,
+    "verified": {
+      "value": 97,
+      "value_type": "upper-bound",
+      "citation": "M. Zheng, R. Baldacci, F. Furini, and Q. Wu, \"Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results\", arXiv:2606.08356 (2026), Table EC.2 (best known bounds: LB=90, UB=97).",
+      "citation_url": "https://arxiv.org/abs/2606.08356",
+      "year": 2026,
+      "agrees_with_legacy_value": null,
+      "notes": "latin_square_10 (900 vertices, from an order-10 Latin square) is one of the notoriously hardest COLOR02/03/04 instances. It remains OPEN as of 2026: best known bounds LB=90, UB=97 -- no exact solver in the 2026 comparison (including the paper's own new BPCOL+ algorithm) closes this instance within the 1-hour time limit."
+    }
   },
   "tags": [],
   "relationships": []

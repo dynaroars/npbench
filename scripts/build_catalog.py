@@ -349,6 +349,43 @@ def guess_dcst_family(name):
     return name
 
 
+def apply_result_sources(instances):
+    """TODO §38: merge literature-verified solution status from
+    catalog/result-sources.json (a curated, cited, human/agent-researched
+    side file -- see reports/result-sources.md) into each matching
+    instance as `solution.verified`, kept explicitly separate from
+    `solution.legacy` rather than overwriting it. Only a sample of
+    instances have an entry; absence means 'not yet researched', not
+    'no solution'."""
+    path = os.path.join(ROOT, "catalog", "result-sources.json")
+    if not os.path.exists(path):
+        return 0
+    with open(path) as f:
+        sources = json.load(f)
+
+    by_id = {}
+    for inst in instances:
+        by_id[inst["id"]] = inst
+
+    applied = 0
+    for src in sources:
+        inst = by_id.get(src["instance_id"])
+        if inst is None:
+            continue  # stale reference; instance_id no longer exists in this build
+        inst["solution"]["verified"] = {
+            "value": src["claimed_value"],
+            "value_type": src["value_type"],
+            "citation": src["citation"],
+            "citation_url": src.get("citation_url"),
+            "year": src.get("year"),
+            "agrees_with_legacy_value": src.get("agrees_with_legacy_value"),
+            "notes": src.get("notes"),
+        }
+        inst["solution"]["status"] = f"verified-{src['value_type']}"
+        applied += 1
+    return applied
+
+
 def link_complement_relationships(instances):
     """TODO §52: record known mathematical relationships explicitly
     instead of duplicating graph data. clique_complement/*.txt files are
@@ -591,6 +628,10 @@ def main():
                    COLLECTION_NAMES[record["collection"]], record["problem"],
                    record["family"])
 
+    for inst in instances:
+        inst["solution"].setdefault("verified", None)
+    verified_count = apply_result_sources(instances)
+
     linked = link_complement_relationships(instances)
 
     with open(os.path.join(ROOT, "catalog", "instances.json"), "w") as f:
@@ -609,6 +650,8 @@ def main():
         file=sys.stderr,
     )
     print(f"Legacy metadata matched for {matched_legacy}/{len(instances)} instances.",
+          file=sys.stderr)
+    print(f"Applied literature-verified solution status to {verified_count} instances.",
           file=sys.stderr)
     print(f"Linked {linked} clique-complement instances to their source clique instance(s).",
           file=sys.stderr)

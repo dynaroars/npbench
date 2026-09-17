@@ -101,14 +101,34 @@ def instance_page(inst, families_by_name, collections_by_id, family_id_by_name, 
 
     key_facts = "\n".join(f"<tr><th>{esc(k)}</th><td>{v}</td></tr>" for k, v in rows)
 
+    verified = sol.get("verified")
     solution_html = f"<p>Status: <strong>{esc(sol.get('status'))}</strong></p>"
+    if verified:
+        agree = verified.get("agrees_with_legacy_value")
+        agree_note = {
+            True: "matches the legacy table value",
+            False: "<strong>differs from the legacy table value above</strong> — the legacy value is outdated",
+            None: "",
+        }.get(agree, "")
+        solution_html += (
+            f'<div style="border-left:3px solid #5b8def;padding-left:0.75rem;margin:0.5rem 0;">'
+            f"<p><strong>Literature-verified ({verified.get('year')}): {esc(verified.get('value'))} "
+            f"({esc(verified.get('value_type'))})</strong>{f' &mdash; {agree_note}' if agree_note else ''}</p>"
+            f"<p>{esc(verified.get('citation'))}"
+            + (f' <a href="{esc(verified["citation_url"])}">{esc(verified["citation_url"])}</a>'
+               if verified.get("citation_url") else "")
+            + "</p>"
+            + (f"<p><small>{esc(verified.get('notes'))}</small></p>" if verified.get("notes") else "")
+            + "</div>"
+        )
     if legacy:
         solution_html += (
             f"<p>Legacy value ({esc(legacy.get('column'))}): <code>{esc(legacy.get('raw'))}</code> "
-            f"&mdash; carried over from a prior NPBench table, <strong>not independently verified</strong>. "
-            f"See <code>TODO.md</code> §38.</p>"
+            f"&mdash; carried over from a prior NPBench table"
+            + ("." if verified else ", <strong>not independently verified</strong>. See <code>TODO.md</code> §38.")
+            + "</p>"
         )
-    else:
+    if not legacy and not verified:
         solution_html += "<p>No legacy or verified solution value recorded.</p>"
 
     issues = inst.get("issues", [])

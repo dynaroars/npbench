@@ -53,9 +53,18 @@
     "optimum": null,
     "lower_bound": null,
     "upper_bound": null,
-    "status": "unknown",
+    "status": "verified-upper-bound",
     "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null
+    "last_verified": null,
+    "verified": {
+      "value": 28,
+      "value_type": "upper-bound",
+      "citation": "M. Zheng, R. Baldacci, F. Furini, and Q. Wu, \"Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results\", arXiv:2606.08356 (2026), Table EC.2 (best known bounds: LB=26, UB=28).",
+      "citation_url": "https://arxiv.org/abs/2606.08356",
+      "year": 2026,
+      "agrees_with_legacy_value": null,
+      "notes": "DSJC250.5 chromatic number remains OPEN as of 2026: best known bounds are LB=26 (clique/LP-based), UB=28 (best coloring found); no exact algorithm has closed the gap. NPBench should record this as a bounded-open instance (LB 26 / UB 28), not 'unknown'."
+    }
   },
   "tags": [],
   "relationships": []

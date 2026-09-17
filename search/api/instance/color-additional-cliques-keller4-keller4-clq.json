@@ -49,9 +49,18 @@
     "optimum": null,
     "lower_bound": null,
     "upper_bound": null,
-    "status": "historical-unverified",
+    "status": "verified-proven-optimum",
     "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null
+    "last_verified": null,
+    "verified": {
+      "value": 11,
+      "value_type": "proven-optimum",
+      "citation": "P. R. J. \u00d6sterg\u00e5rd, \"A fast algorithm for the maximum clique problem\", Discrete Applied Mathematics 120 (2002) 197-207.",
+      "citation_url": "https://doi.org/10.1016/S0166-218X(01)00290-6",
+      "year": 2002,
+      "agrees_with_legacy_value": true,
+      "notes": "Small (171-vertex) DIMACS clique instance; clique number 11 was established early (already treated as solved in the 1993 DIMACS challenge volume) and reconfirmed by exact algorithms since, including Ostergard (2002). No literature found disputing 11."
+    }
   },
   "tags": [],
   "relationships": [

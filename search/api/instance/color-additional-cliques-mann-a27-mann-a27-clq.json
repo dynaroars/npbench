@@ -49,9 +49,18 @@
     "optimum": null,
     "lower_bound": null,
     "upper_bound": null,
-    "status": "historical-unverified",
+    "status": "verified-proven-optimum",
     "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null
+    "last_verified": null,
+    "verified": {
+      "value": 126,
+      "value_type": "proven-optimum",
+      "citation": "P. R. J. \u00d6sterg\u00e5rd, \"A fast algorithm for the maximum clique problem\", Discrete Applied Mathematics 120 (2002) 197-207.",
+      "citation_url": "https://doi.org/10.1016/S0166-218X(01)00290-6",
+      "year": 2002,
+      "agrees_with_legacy_value": true,
+      "notes": "MANN_a27 (378 vertices, Steiner-triple derived) is a comparatively easy DIMACS clique instance and was solved to proven optimality well before 2002; Ostergard (2002) reconfirms omega=126."
+    }
   },
   "tags": [],
   "relationships": [

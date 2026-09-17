@@ -49,9 +49,18 @@
     "optimum": null,
     "lower_bound": null,
     "upper_bound": null,
-    "status": "historical-unverified-optimal",
+    "status": "verified-proven-optimum",
     "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null
+    "last_verified": null,
+    "verified": {
+      "value": 4472,
+      "value_type": "proven-optimum",
+      "citation": "A. T. Ernst, M. Krishnamoorthy, and Y. M. Sharaiha, \"Comparison of Algorithms for the Degree Constrained Minimum Spanning Tree\", Journal of Heuristics 7(6) (2001) 587-611.",
+      "citation_url": "https://doi.org/10.1023/A:1011977126230",
+      "year": 2001,
+      "agrees_with_legacy_value": true,
+      "notes": "Degree-2 constrained spanning tree (i.e. Hamiltonian-path-like) instance; value marked '*' (proven optimal) in the paper's own bestSolutions.txt table. Self-reported optimality by the originating paper; no independent later re-verification found."
+    }
   },
   "tags": [],
   "relationships": []
