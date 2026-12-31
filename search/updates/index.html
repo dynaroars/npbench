@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New datasets and papers · NPBench</title>
+<link rel="stylesheet" href="../assets/app.css">
+<style>
+body {max-width: 54rem; margin: auto; padding: 1.2rem; line-height: 1.5; overflow-wrap: anywhere}
+h1 {line-height: 1.2}
+select, input {font: inherit; padding: .5rem; background: var(--panel); color: inherit; border: 1px solid var(--border); border-radius: 5px; max-width: 100%}
+form {display: flex; flex-wrap: wrap; gap: .6rem}
+input {flex: 1; min-width: 10rem}
+ul {list-style: none; padding: 0}
+li {padding: .85rem 0; border-top: 1px solid var(--border)}
+li a {display: block; font-size: 1.1rem; color: #93baff}
+small, #checked {color: #adb5c4}
+</style>
+<body>
+<nav><a href="../">NPBench</a> / Discoveries</nav>
+<h1>New datasets and papers</h1>
+<p>We check DataCite and Crossref daily for titles related to NPBench problems.
+These leads await review and may cover variants of a problem.
+Dates show DOI registration.</p>
+<p id="checked"></p>
+<form role="search">
+<select id="kind" aria-label="Source"><option value="">All sources</option><option value="DataCite">Datasets</option><option value="Crossref">Papers</option></select>
+<select id="topic" aria-label="Problem"><option value="">All problems</option></select>
+<input id="term" type="search" placeholder="Search titles or DOIs" aria-label="Search titles or DOIs">
+</form>
+<p id="status" role="status">Loading discoveries…</p>
+<nav><a id="data" href="https://raw.githubusercontent.com/dynaroars/npbench/discovery/updates.json">Download JSON</a> · <a href="https://github.com/dynaroars/npbench/actions/workflows/discover.yml">Run history</a></nav>
+<ul id="items"></ul>
+<script>
+const el = id => document.getElementById(id);
+const form = document.querySelector("form");
+form.onsubmit = event => event.preventDefault();
+
+async function loadFeed() {
+  const response = await fetch(el("data").href);
+  if (!response.ok) throw Error(response.status);
+  const feed = await response.json();
+  const rows = Object.entries(feed).flatMap(([source, group]) =>
+    group.items.map(item => ({...item, source})));
+  rows.sort((a,b) => b.registered.localeCompare(a.registered));
+  el("checked").textContent = Object.entries(feed).map(([s,g]) =>
+    s + " checked " + g.checked).join(" · ");
+  for (const topic of [...new Set(rows.flatMap(row => row.topics))].sort())
+    el("topic").add(new Option(topic, topic));
+
+  function render() {
+    const query = el("term").value.trim().toLowerCase();
+    const matches = rows.filter(row =>
+      (!el("kind").value || row.source === el("kind").value) &&
+      (!el("topic").value || row.topics.includes(el("topic").value)) &&
+      (row.title + " " + row.doi).toLowerCase().includes(query));
+    el("status").textContent = matches.length + " of " + rows.length + " titles";
+    el("items").replaceChildren(...matches.map(row => {
+      const item = document.createElement("li");
+      const link = document.createElement("a");
+      link.textContent = row.title;
+      link.href = "https://doi.org/" + row.doi.split("/").map(encodeURIComponent).join("/");
+      const meta = document.createElement("small");
+      meta.textContent = [row.registered, row.source, ...row.topics].join(" · ");
+      item.append(link, meta);
+      return item;
+    }));
+  }
+  form.oninput = render;
+  render();
+}
+loadFeed().catch(() => {
+  el("status").textContent = "Could not load the feed. Try the JSON link or check the latest run.";
+});
+</script>
+</body>
+</html>

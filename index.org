@@ -6,6 +6,8 @@
 #+HTML_HEAD: <link rel="alternative stylesheet" href="https://nguyenthanhvuh.github.io/files/org-orig.css">
 
 
+[[./search/][Search benchmarks]] · [[./search/updates/][New datasets and papers]]
+
 1. [[./graphcoloring.html][Graph Coloring and its Generalizations]]
 - [[./clique.html][Clique]]
 - [[./vertexcovering.html][Vertex Cover]]
