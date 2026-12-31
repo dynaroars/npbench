@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#15181c" media="(prefers-color-scheme: dark)" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run an experiment | NPBench</title>
+<meta name="description" content="Try a greedy solver on two small coloring graphs, then run your own solver on the same inputs.">
+<link rel="canonical" href="https://npbench.roars.dev/search/experiments/">
+
+<link rel="stylesheet" href="../assets/app.css?v=topics1">
+</head>
+<body>
+<header>  <div class="mast">
+    <a class="brand" href="../../" aria-label="NPBench home">
+      <svg width="33" height="33" viewBox="0 0 36 36" aria-hidden="true" fill="currentColor">
+        <path d="M5 27 9 8 26 5 31 23 17 31 9 8 31 23 5 27 26 5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+        <circle cx="5" cy="27" r="3.5"/><circle cx="9" cy="8" r="3.5"/><circle cx="26" cy="5" r="3.5"/><circle cx="31" cy="23" r="3.5"/><circle cx="17" cy="31" r="3.5"/>
+      </svg>NPBench
+    </a>
+    <nav aria-label="Main"><a href="../../">Browse</a><a href="../suites/">Suites</a><a href="../coverage/">Results</a><a href="../experiments/" aria-current="page">Experiments</a><a href="../graphs/">Graphs</a></nav>
+  </div>
+</header>
+<main style="display:block; max-width:900px;">
+<h1>Run an experiment</h1>
+<p>Try a greedy solver on two small coloring graphs, then run your own solver on the same inputs.</p>
+
+<h2>1. Get NPBench</h2>
+<p>Use Git and Python 3. Clone the repository once, or start in your existing checkout.</p>
+<pre>git clone https://github.com/dynaroars/npbench.git
+cd npbench</pre>
+<h2>2. Choose inputs</h2>
+<p>Browse the <a href="../suites/">versioned suites</a> or choose files in <a href="../../">Browse</a>.
+For a custom set, check the rows you want and choose <strong>Export or compare → Download manifest</strong>.
+With no boxes checked, the export includes all matches across pages.</p>
+<details><summary>Download a custom selection</summary>
+<p>Save <code>npbench.json</code> in the checkout and choose a new destination directory.
+Linked inputs need a network connection the first time.</p>
+<pre>./bin/npbench download --manifest npbench.json --to inputs</pre>
+<p>The directory includes the checked files, manifest, collection references and a blank CSV.</p></details>
+<h2>3. Run and verify</h2>
+<p>Run five seeds on <a href="../?suite=coloring-tiny">coloring-tiny</a>.
+The runner checks each coloring and saves the trials in a new CSV.</p>
+<pre>./bin/npbench run --suite coloring-tiny --seeds 5 --out trials.csv
+./bin/npbench report trials.csv</pre>
+<p>For your own selection replace <code>--suite coloring-tiny</code> with <code>--manifest npbench.json</code>.
+The runner accepts one objective per experiment, either maximum clique or graph coloring on simple DIMACS graphs.</p>
+<details><summary>Use another solver or generate a LaTeX table</summary>
+<p>Read the <a href="https://github.com/dynaroars/npbench/blob/master/docs/experiments.md">solver interface</a> for the JSON output format, time limits and seed handling.</p>
+<pre>./bin/npbench run --suite clique-tiny --solver './solver {instance} {seed}' --out clique.csv
+./bin/npbench report clique.csv --format latex &gt; clique.tex</pre></details>
+<h2 id="difficulty">Compare difficulty</h2>
+<p>The <a href="https://github.com/dynaroars/npbench/blob/master/reports/heuristics.md">five-seed study</a> gave CliqueFox and ColorBee one second per run on one thread.
+A hit means the solver reached the recorded target.
+Open Details on a graph to compare budgets and thread counts.</p>
+<p><a href="../?difficulty=hard&amp;copies=unique">No hits</a> · <a href="../?difficulty=mixed&amp;copies=unique">Some hits</a> · <a href="../?difficulty=easy&amp;copies=unique">Five hits</a></p></main>
+<footer>
+  <p>Generated from <code>catalog/instances.json</code> —
+     see the <a href="https://github.com/dynaroars/npbench">NPBench repository</a>.</p>
+</footer>
+</body>
+</html>

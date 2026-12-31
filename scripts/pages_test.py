@@ -54,3 +54,29 @@ class PageTests(unittest.TestCase):
             self.assertEqual(metadata(page)["@id"], dataset["@id"])
         for download in metadata(ROOT / "search/results/index.html")["distribution"]:
             self.assertTrue((ROOT / download["contentUrl"][len(SITE_ROOT) + 1:]).is_file())
+
+    def test_topic_navigation(self):
+        from html import unescape
+        from urllib.parse import urljoin, urlsplit
+
+        search = ROOT / "search"
+        cache = {}
+        for slug in ("coverage", "suites", "gaps", "experiments", "graphs"):
+            page = (search / slug / "index.html").read_text()
+            nav = page.split('<nav aria-label="Main">')[1].split("</nav>")[0]
+            self.assertEqual(nav.count('aria-current="page"'), 1)
+            for href in re.findall(r'href="([^"]+)"', page):
+                link = urlsplit(urljoin(f"{SITE_BASE}/{slug}/", unescape(href)))
+                if link.netloc != urlsplit(SITE_ROOT).netloc:
+                    continue
+                path = ROOT / link.path.lstrip("/")
+                if path.is_dir():
+                    path = path / "index.html"
+                self.assertTrue(path.is_file(), (slug, href))
+                if link.fragment:
+                    if path not in cache:
+                        cache[path] = set(re.findall(r' id="([^"]+)"', path.read_text()))
+                    self.assertIn(link.fragment, cache[path], (slug, href))
+        suites = json.loads((ROOT / "catalog/suites-v1.json").read_text())
+        page = (search / "suites/index.html").read_text()
+        self.assertEqual(set(re.findall(r'href="../\?suite=([^"]+)"', page)), set(suites))

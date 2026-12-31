@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#15181c" media="(prefers-color-scheme: dark)" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Results and solutions | NPBench</title>
+<meta name="description" content="Choose a problem to read the results or a count to browse the corresponding files.">
+<link rel="canonical" href="https://npbench.roars.dev/search/coverage/">
+
+<link rel="stylesheet" href="../assets/app.css?v=topics1">
+</head>
+<body>
+<header>  <div class="mast">
+    <a class="brand" href="../../" aria-label="NPBench home">
+      <svg width="33" height="33" viewBox="0 0 36 36" aria-hidden="true" fill="currentColor">
+        <path d="M5 27 9 8 26 5 31 23 17 31 9 8 31 23 5 27 26 5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+        <circle cx="5" cy="27" r="3.5"/><circle cx="9" cy="8" r="3.5"/><circle cx="26" cy="5" r="3.5"/><circle cx="31" cy="23" r="3.5"/><circle cx="17" cy="31" r="3.5"/>
+      </svg>NPBench
+    </a>
+    <nav aria-label="Main"><a href="../../">Browse</a><a href="../suites/">Suites</a><a href="../coverage/" aria-current="page">Results</a><a href="../experiments/">Experiments</a><a href="../graphs/">Graphs</a></nav>
+  </div>
+<nav class="subnav" aria-label="Results"><a href="../coverage/" aria-current="page">Overview</a><a href="../gaps/">Open bounds</a><a href="../results/">All results</a><a href="../open/">Missing results</a></nav></header>
+<main style="display:block; max-width:900px;">
+<h1>Results and solutions</h1>
+<p>Choose a problem to read the results or a count to browse the corresponding files.</p>
+
+<p><a href="../?view=results">Search results by solver</a> · <a href="../api/results.csv" download>Download results CSV</a> · <a href="../api/results.json">Source history</a></p>
+<h2>Coverage by problem</h2>
+<p>Each encoding counts as one file.
+Missing means no cited result.
+A witness is a checked feasible solution and can exist even when a citation is missing.</p><div class="table-wrap"><table><thead><tr><th>Problem</th><th>Files</th><th>Proven</th><th>Missing</th><th>Witnesses</th></tr></thead><tbody><tr><td><a href="../results/#0-1-knapsack">0–1 Knapsack</a></td><td>130</td><td><a href="../?problem=0-1-knapsack&amp;status=proven">130</a></td><td>0</td><td><a href="../?problem=0-1-knapsack&amp;witness=yes">130</a></td></tr><tr><td><a href="../results/#bandwidth-coloring">Bandwidth Coloring</a></td><td>365</td><td><a href="../?problem=bandwidth-coloring&amp;status=proven">26</a></td><td><a href="../?problem=bandwidth-coloring&amp;status=unknown">332</a></td><td><a href="../?problem=bandwidth-coloring&amp;witness=yes">327</a></td></tr><tr><td><a href="../results/#degree-constrained-spanning-tree">Degree Constrained Spanning Tree</a></td><td>494</td><td><a href="../?problem=degree-constrained-spanning-tree&amp;status=proven">349</a></td><td><a href="../?problem=degree-constrained-spanning-tree&amp;status=unknown">22</a></td><td><a href="../?problem=degree-constrained-spanning-tree&amp;witness=yes">472</a></td></tr><tr><td><a href="../results/#dominating-set">Minimum Dominating Set</a></td><td>100</td><td>0</td><td><a href="../?problem=dominating-set&amp;status=unknown">100</a></td><td><a href="../?problem=dominating-set&amp;witness=yes">100</a></td></tr><tr><td><a href="../results/#fixed-set-coloring">Fixed Set Coloring</a></td><td>30</td><td>0</td><td><a href="../?problem=fixed-set-coloring&amp;status=unknown">30</a></td><td><a href="../?problem=fixed-set-coloring&amp;witness=yes">15</a></td></tr><tr><td><a href="../results/#graph-coloring">Graph Coloring</a></td><td>313</td><td><a href="../?problem=graph-coloring&amp;status=proven">220</a></td><td><a href="../?problem=graph-coloring&amp;status=unknown">18</a></td><td><a href="../?problem=graph-coloring&amp;witness=yes">303</a></td></tr><tr><td><a href="../results/#maximum-clique">Maximum Clique</a></td><td>210</td><td><a href="../?problem=maximum-clique&amp;status=proven">159</a></td><td>0</td><td><a href="../?problem=maximum-clique&amp;witness=yes">210</a></td></tr><tr><td><a href="../results/#maximum-cut">Max-Cut</a></td><td>178</td><td><a href="../?problem=maximum-cut&amp;status=proven">178</a></td><td>0</td><td><a href="../?problem=maximum-cut&amp;witness=yes">178</a></td></tr><tr><td><a href="../results/#maximum-independent-set">Maximum Independent Set</a></td><td>119</td><td><a href="../?problem=maximum-independent-set&amp;status=proven">71</a></td><td>0</td><td><a href="../?problem=maximum-independent-set&amp;witness=yes">119</a></td></tr><tr><td><a href="../results/#minimum-vertex-cover">Minimum Vertex Cover</a></td><td>119</td><td><a href="../?problem=minimum-vertex-cover&amp;status=proven">71</a></td><td>0</td><td><a href="../?problem=minimum-vertex-cover&amp;witness=yes">119</a></td></tr><tr><td><a href="../results/#multicoloring">Multicoloring</a></td><td>365</td><td>0</td><td><a href="../?problem=multicoloring&amp;status=unknown">365</a></td><td><a href="../?problem=multicoloring&amp;witness=yes">327</a></td></tr><tr><td><a href="../results/#traveling-salesman-problem">Traveling Salesman Problem</a></td><td>111</td><td><a href="../?problem=traveling-salesman-problem&amp;status=proven">111</a></td><td>0</td><td><a href="../?problem=traveling-salesman-problem&amp;witness=yes">111</a></td></tr></tbody></table></div>
+<h2>Download a solution</h2>
+<p>Choose a count under Witnesses, open <strong>Details</strong> on a row, then select <strong>Download checked witness</strong>.
+The witness can differ from the best published result.
+Select a best known value to read its sources.</p>
+<p><a href="../submit/">Submit a source</a> · <a href="https://github.com/dynaroars/npbench/blob/master/docs/coverage.md">Baseline methods and related collections</a></p></main>
+<footer>
+  <p>Generated from <code>catalog/instances.json</code> —
+     see the <a href="https://github.com/dynaroars/npbench">NPBench repository</a>.</p>
+</footer>
+</body>
+</html>

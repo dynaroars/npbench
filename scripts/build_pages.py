@@ -44,12 +44,10 @@ PAGE_HEAD = """<!doctype html>
 <meta name="description" content="{description}">
 <link rel="canonical" href="{canonical}">
 {metadata}
-<link rel="stylesheet" href="{css_path}assets/app.css?v=groups1">
+<link rel="stylesheet" href="{css_path}assets/app.css?v=topics1">
 </head>
 <body>
-<header class="hero" style="padding:1.5rem 1rem;">
-  <p class="tagline"><a href="{root_path}../">&larr; Back to NPBench search</a></p>
-</header>
+<header>{navigation}</header>
 <main style="display:block; max-width:900px;">
 """
 
@@ -70,7 +68,15 @@ def structured_data(record):
 
 def write_page(path, title, description, canonical, depth, body, dataset=None):
     css_path = "../" * depth
-    root_path = "../" * depth
+    section = canonical[len(SITE_BASE) + 1:].split("/")[0]
+    current = "coverage" if section in RESULT_PAGES else section
+    navigation = mast(css_path, current if current in TOPICS else "")
+    if section in RESULT_PAGES:
+        navigation += '<nav class="subnav" aria-label="Results">'
+        for slug, label in RESULT_PAGES.items():
+            active = ' aria-current="page"' if section == slug else ""
+            navigation += f'<a href="../{slug}/"{active}>{label}</a>'
+        navigation += '</nav>'
     metadata = ""
     if dataset is not None:
         metadata = structured_data({
@@ -80,7 +86,7 @@ def write_page(path, title, description, canonical, depth, body, dataset=None):
         })
     content = (
         PAGE_HEAD.format(title=esc(title), description=esc(description),
-                          canonical=esc(canonical), css_path=css_path, root_path=root_path, metadata=metadata)
+                          canonical=esc(canonical), css_path=css_path, navigation=navigation, metadata=metadata)
         + body
         + PAGE_FOOT
     )
@@ -523,6 +529,159 @@ A paper may already report a solution.</p>
                f"{SITE_BASE}/open/", 1, body)
 
 
+TOPICS = {"suites": "Suites", "coverage": "Results", "experiments": "Experiments", "graphs": "Graphs"}
+RESULT_PAGES = {"coverage": "Overview", "gaps": "Open bounds", "results": "All results", "open": "Missing results"}
+
+
+def mast(prefix="", current=""):
+    with open(os.path.join(ROOT, "scripts", "mast.html")) as source:
+        template = source.read()
+    links = []
+    for slug, label in {"": "Browse", **TOPICS}.items():
+        href = prefix + (slug + "/" if slug else "../")
+        active = ' aria-current="page"' if slug == current else ""
+        links.append(f'<a href="{href}"{active}>{label}</a>')
+    return template.format(prefix=prefix, links="".join(links))
+
+
+def topic_pages(instances_by_id):
+    def publish(slug, title, description, content):
+        body = f'<h1>{esc(title)}</h1>\n<p>{esc(description)}</p>\n' + content
+        write_page(os.path.join(SEARCH_DIR, slug, "index.html"), title + " | NPBench",
+                   description, f"{SITE_BASE}/{slug}/", 1, body)
+
+    suites = load("suites-v1.json")
+    groups = {"clique": "Maximum clique", "coloring": "Graph coloring", "": "Applications and teaching"}
+    content = ['''<p><a href="#clique">Maximum clique</a> · <a href="#coloring">Graph coloring</a> · <a href="#teaching-suites">Applications and teaching</a></p>
+<p>Start with a tiny suite to check your solver or a standard suite to compare several graph families.
+<a href="../experiments/">Run your first experiment</a> or <a href="../../catalog/suites-v1.json" download>download all v1 manifests</a>.</p>''']
+    grouped = defaultdict(list)
+    for name, suite in suites.items():
+        category = name.split("-", 1)[0]
+        grouped[category if category in groups else ""].append((name, suite))
+    for prefix, heading in groups.items():
+        content.append(f'<h2 id="{prefix or "teaching-suites"}">{heading}</h2>')
+        for name, suite in grouped[prefix]:
+            count = len(suite["instances"])
+            content.append(f'''<section class="suite" id="{name}">
+<h3><a href="../?suite={name}">{name}</a> <small>{count} graphs</small></h3>
+<p>{esc(suite["description"])}</p>
+<details><summary>Files and download command</summary>
+<p>{", ".join(f'<a href="../{instance_link(instances_by_id[item["id"]])}">{esc(instances_by_id[item["id"]]["filename"])}</a>' for item in suite["instances"])}</p>
+<pre>./bin/npbench download --suite {name}</pre></details></section>''')
+    publish("suites", "Benchmark suites", "Choose a set of graphs to browse or run. Version 1 fixes the input files, checksums and targets.", "".join(content))
+
+    publish("experiments", "Run an experiment", "Try a greedy solver on two small coloring graphs, then run your own solver on the same inputs.", """
+<h2>1. Get NPBench</h2>
+<p>Use Git and Python 3. Clone the repository once, or start in your existing checkout.</p>
+<pre>git clone https://github.com/dynaroars/npbench.git
+cd npbench</pre>
+<h2>2. Choose inputs</h2>
+<p>Browse the <a href="../suites/">versioned suites</a> or choose files in <a href="../../">Browse</a>.
+For a custom set, check the rows you want and choose <strong>Export or compare → Download manifest</strong>.
+With no boxes checked, the export includes all matches across pages.</p>
+<details><summary>Download a custom selection</summary>
+<p>Save <code>npbench.json</code> in the checkout and choose a new destination directory.
+Linked inputs need a network connection the first time.</p>
+<pre>./bin/npbench download --manifest npbench.json --to inputs</pre>
+<p>The directory includes the checked files, manifest, collection references and a blank CSV.</p></details>
+<h2>3. Run and verify</h2>
+<p>Run five seeds on <a href="../?suite=coloring-tiny">coloring-tiny</a>.
+The runner checks each coloring and saves the trials in a new CSV.</p>
+<pre>./bin/npbench run --suite coloring-tiny --seeds 5 --out trials.csv
+./bin/npbench report trials.csv</pre>
+<p>For your own selection replace <code>--suite coloring-tiny</code> with <code>--manifest npbench.json</code>.
+The runner accepts one objective per experiment, either maximum clique or graph coloring on simple DIMACS graphs.</p>
+<details><summary>Use another solver or generate a LaTeX table</summary>
+<p>Read the <a href="https://github.com/dynaroars/npbench/blob/master/docs/experiments.md">solver interface</a> for the JSON output format, time limits and seed handling.</p>
+<pre>./bin/npbench run --suite clique-tiny --solver './solver {instance} {seed}' --out clique.csv
+./bin/npbench report clique.csv --format latex &gt; clique.tex</pre></details>
+<h2 id="difficulty">Compare difficulty</h2>
+<p>The <a href="https://github.com/dynaroars/npbench/blob/master/reports/heuristics.md">five-seed study</a> gave CliqueFox and ColorBee one second per run on one thread.
+A hit means the solver reached the recorded target.
+Open Details on a graph to compare budgets and thread counts.</p>
+<p><a href="../?difficulty=hard&amp;copies=unique">No hits</a> · <a href="../?difficulty=mixed&amp;copies=unique">Some hits</a> · <a href="../?difficulty=easy&amp;copies=unique">Five hits</a></p>""")
+
+    graphs = load("graph-resources.json")
+    splits = {g["identity"]: g["split"] for g in graphs.values()}
+    links = "".join(f'<li><a href="../?split={key}&amp;copies=unique">{label}</a> · {list(splits.values()).count(key)} graphs</li>'
+                    for key, label in [("train", "Training"), ("validation", "Validation"), ("test", "Test")])
+    publish("graphs", "Graphs and ML splits", f"Explore {len(splits)} distinct labeled graphs across {len(graphs)} files. Open Details in Browse to see similar graphs, complements and checked assignments.", f"""
+<h2>Find a graph</h2>
+<ul>
+<li><a href="../?graph=connected&amp;density=0.1&amp;copies=unique">Connected graphs with density at most 0.1</a></li>
+<li><a href="../?graph=paired&amp;copies=unique">Graphs with archived complements</a></li>
+<li><a href="../?suite=pathological">Triangle-free graphs with increasing chromatic number</a></li>
+<li><a href="../?vmax=50&amp;copies=unique&amp;graph=connected">Small connected graphs with previews</a></li>
+</ul>
+<h2>Choose a machine learning split</h2>
+<p>Copies, labeled complements and members of the same normalized family stay together.
+Each link keeps one encoding per graph and objective, so a graph with two objectives can appear twice.</p>
+<ul>{links}</ul>
+<p>The grouping cannot detect every vertex relabeling.
+Keep assignments and target values out of model inputs.</p>
+<h2>Work with the data</h2>
+<p><a href="../../catalog/graph-resources.json" download>Download properties, splits and witnesses</a> · <a href="https://github.com/dynaroars/npbench/blob/master/docs/graph-resources.md">Read the definitions</a></p>
+<pre>import npbench
+graph = npbench.resources("dimacs-color-coloring-myciel3-myciel3-col")
+print(graph["degeneracy"], graph["split"])</pre>""")
+
+    baselines = load("baselines.json")
+    weighted = load("weighted-witnesses.json")
+    totals = defaultdict(lambda: [0, 0, 0, 0])
+    for key, item in instances_by_id.items():
+        for p in item["problem"]:
+            result = item["solution"].get("results", {}).get(p, {})
+            counts = totals[p]
+            counts[0] += 1
+            counts[1] += result.get("status") in {"proven-optimum", "matching-bounds"}
+            counts[2] += not result
+            counts[3] += (p in graphs.get(key, {}).get("witnesses", {}) or
+                          p in baselines.get(key, {}) or key in weighted)
+    rows = []
+    def cell(problem, count, query):
+        return f'<td><a href="../?problem={problem}&amp;{query}">{count}</a></td>' if count else '<td>0</td>'
+
+    for problem, label in PROBLEM_NAMES.items():
+        total, proven, missing, verified = totals[problem]
+        rows.append(f'<tr><td><a href="../results/#{problem}">{esc(label)}</a></td><td>{total}</td>'
+                    + cell(problem, proven, "status=proven") + cell(problem, missing, "status=unknown") + cell(problem, verified, "witness=yes") + "</tr>")
+    publish("coverage", "Results and solutions", "Choose a problem to read the results or a count to browse the corresponding files.", """
+<p><a href="../?view=results">Search results by solver</a> · <a href="../api/results.csv" download>Download results CSV</a> · <a href="../api/results.json">Source history</a></p>
+<h2>Coverage by problem</h2>
+<p>Each encoding counts as one file.
+Missing means no cited result.
+A witness is a checked feasible solution and can exist even when a citation is missing.</p>"""
+            + table(["Problem", "Files", "Proven", "Missing", "Witnesses"], rows) + """
+<h2>Download a solution</h2>
+<p>Choose a count under Witnesses, open <strong>Details</strong> on a row, then select <strong>Download checked witness</strong>.
+The witness can differ from the best published result.
+Select a best known value to read its sources.</p>
+<p><a href="../submit/">Submit a source</a> · <a href="https://github.com/dynaroars/npbench/blob/master/docs/coverage.md">Baseline methods and related collections</a></p>""")
+
+    bounded = []
+    one_sided = defaultdict(int)
+    for r in load("results.json"):
+        if r["status"] == "bounded":
+            gap = r["upper_bound"] - r["lower_bound"]
+            target = instance_link(instances_by_id[r["instances"][0]])
+            row = (f'<tr><td><a href="../{target}--sources-{r["problem"]}">{esc(r["name"])}</a></td>'
+                   f'<td>{esc(PROBLEM_NAMES[r["problem"]])}</td><td>{r["lower_bound"]}</td>'
+                   f'<td>{r["upper_bound"]}</td><td>{gap}</td></tr>')
+            bounded.append((gap, r["name"], row))
+        elif r["status"] in {"lower-bound", "upper-bound"}:
+            one_sided[r["problem"], r["status"]] += 1
+    links = "".join(f'<li><a href="../?view=results&amp;problem={p}&amp;status={status}&amp;copies=unique">{esc(PROBLEM_NAMES[p])}</a> · {n} with only {"an upper bound" if status == "upper-bound" else "a lower bound"}</li>'
+                    for (p, status), n in sorted(one_sided.items()))
+    publish("gaps", "Open bounds", "These gaps reflect the sources in NPBench. Check newer papers before claiming an improvement.",
+            """<p><a href="../?view=results&amp;gap=one&amp;copies=unique">Browse gaps of one</a> · <a href="../submit/">Submit a better bound</a></p>
+<h2>Both bounds known</h2>
+<p>Gap is the upper bound minus the lower bound. Select an instance to see the evidence.</p>"""
+            + table(["Instance", "Problem", "Lower", "Upper", "Gap"], [entry[2] for entry in sorted(bounded)])
+            + f'<h2>One bound known</h2><ul>{links}</ul>'
+            + '<p><a href="../?q=crd300">Review the disputed crd300 optimum</a> or <a href="../open/">browse files without a cited result</a>.</p>')
+
+
 def homepages(instances, collections, problems):
     with open(os.path.join(ROOT, "scripts", "search.html")) as source:
         template = source.read()
@@ -543,7 +702,8 @@ def homepages(instances, collections, problems):
             for c in collections
         ],
     })
-    page = (template.replace("<!-- counts -->", counts)
+    page = (template.replace("<!-- mast -->", mast())
+            .replace("<!-- counts -->", counts)
             .replace("<!-- problem directory -->", directory)
             .replace("<!-- catalog metadata -->", metadata))
     for directory, base in ((SEARCH_DIR, ""), (ROOT, '<base href="search/">')):
@@ -560,6 +720,7 @@ def main():
 
     family_ids = {f["name"]: f["id"] for f in families}
     instances_by_id = {i["id"]: i for i in instances}
+    topic_pages(instances_by_id)
     results = result_pages(instances_by_id)
     by_collection = {}
     by_problem = {}
@@ -586,6 +747,7 @@ def main():
     # sitemap.xml + robots.txt
     urls = [SITE_ROOT + "/", SITE_BASE + "/updates/", SITE_BASE + "/submit/", f"{SITE_BASE}/collection/", f"{SITE_BASE}/problem/",
             f"{SITE_BASE}/family/", f"{SITE_BASE}/open/", f"{SITE_BASE}/results/"]
+    urls += [f"{SITE_BASE}/{slug}/" for slug in [*TOPICS, "gaps"]]
     urls += [f"{SITE_BASE}/collection/{c['id']}/" for c in collections]
     urls += [f"{SITE_BASE}/problem/{p['id']}/" for p in problems]
 

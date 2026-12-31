@@ -9,8 +9,11 @@ This reads directly from catalog/instances.json in the repository this
 package lives in -- it is not (yet) a standalone installable data
 package; see TODO.md Task 34.
 """
+import gzip
 import json
 import os
+from copy import deepcopy
+from functools import lru_cache
 
 _ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 _CATALOG_PATH = os.path.join(_ROOT, "catalog", "instances.json")
@@ -110,3 +113,43 @@ def load(name):
             {"fixed-set-coloring", "bandwidth-coloring", "multicoloring"}):
         raise ValueError("This benchmark uses its own format. Use npbench download for the original file.")
     return load_graph_edges(path(name), strict=True)
+
+
+@lru_cache(maxsize=None)
+def _catalog(name):
+    compressed = name == "baseline-witnesses"
+    filename = name + (".json.gz" if compressed else ".json")
+    reader = gzip.open if compressed else open
+    with reader(os.path.join(_ROOT, "catalog", filename), "rt") as stream:
+        return json.load(stream)
+
+
+def suites():
+    """Return all frozen v1 suite manifests."""
+    return deepcopy(_catalog("suites-v1"))
+
+
+def suite(name):
+    """Return a fresh copy of a named manifest, including frozen targets."""
+    return deepcopy(_catalog("suites-v1")[name])
+
+
+def resources(name):
+    """Return graph properties, split, related records and checked witnesses."""
+    return deepcopy(_catalog("graph-resources")[get(name)["id"]])
+
+
+def solution(name, problem):
+    """Return a checked feasible solution, or raise KeyError if none is archived."""
+    key = get(name)["id"]
+    if problem in {"degree-constrained-spanning-tree", "0-1-knapsack", "traveling-salesman-problem", "maximum-cut"}:
+        weighted = _catalog("weighted-witnesses")[key]
+        if weighted["problem"] != problem:
+            raise KeyError(problem)
+        return deepcopy(weighted)
+    witness = _catalog("graph-resources").get(key, {}).get("witnesses", {}).get(problem)
+    if witness:
+        return deepcopy(witness)
+    baseline = _catalog("baselines")[key][problem]
+    assignment = _catalog("baseline-witnesses")[key][problem]
+    return dict(baseline, assignment=deepcopy(assignment), source="NPBench baseline")

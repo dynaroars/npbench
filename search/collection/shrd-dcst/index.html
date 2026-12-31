@@ -10,11 +10,18 @@
 <meta name="description" content="Browse 472 SHRD Degree-Constrained Spanning Tree benchmark inputs on NPBench. Find downloads, instance sizes, known results and source references.">
 <link rel="canonical" href="https://npbench.roars.dev/search/collection/shrd-dcst/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "@id": "https://npbench.roars.dev/search/collection/shrd-dcst/", "url": "https://npbench.roars.dev/search/collection/shrd-dcst/", "description": "Browse 472 SHRD Degree-Constrained Spanning Tree benchmark inputs on NPBench. Find downloads, instance sizes, known results and source references.", "includedInDataCatalog": {"@type": "DataCatalog", "name": "NPBench", "url": "https://npbench.roars.dev/"}, "name": "SHRD Degree-Constrained Spanning Tree", "citation": "A. T. Ernst, M. Krishnamoorthy, and R. H. Sharaiha, \"Comparison of algorithms for the degree constrained minimum spanning tree.\" CRD/SYM instance sets originally from A. Volgenant."}</script>
-<link rel="stylesheet" href="../../assets/app.css?v=groups1">
+<link rel="stylesheet" href="../../assets/app.css?v=topics1">
 </head>
 <body>
-<header class="hero" style="padding:1.5rem 1rem;">
-  <p class="tagline"><a href="../../../">&larr; Back to NPBench search</a></p>
+<header>  <div class="mast">
+    <a class="brand" href="../../../" aria-label="NPBench home">
+      <svg width="33" height="33" viewBox="0 0 36 36" aria-hidden="true" fill="currentColor">
+        <path d="M5 27 9 8 26 5 31 23 17 31 9 8 31 23 5 27 26 5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+        <circle cx="5" cy="27" r="3.5"/><circle cx="9" cy="8" r="3.5"/><circle cx="26" cy="5" r="3.5"/><circle cx="31" cy="23" r="3.5"/><circle cx="17" cy="31" r="3.5"/>
+      </svg>NPBench
+    </a>
+    <nav aria-label="Main"><a href="../../../" aria-current="page">Browse</a><a href="../../suites/">Suites</a><a href="../../coverage/">Results</a><a href="../../experiments/">Experiments</a><a href="../../graphs/">Graphs</a></nav>
+  </div>
 </header>
 <main style="display:block; max-width:900px;">
 
@@ -1399,7 +1406,7 @@
 &middot; <a href="../../api/instance/shrd-dcst-crd-crd300-deg2.json">Metadata JSON</a></p>
 
 <h3>Known results</h3>
-<h3 id="shrd-dcst-crd-crd300-deg2--sources-degree-constrained-spanning-tree"><a href="../../results/#degree-constrained-spanning-tree">Degree Constrained Spanning Tree</a></h3><div class="evidence"><p>Best known <strong>4472</strong> · Proven bound <strong>≥4472</strong> · Gap <strong>0</strong></p><p>Solver <strong>Not identified in the catalog</strong><br>Proof Solver <strong>Not identified in the catalog</strong></p><article><strong>Optimality source · 4472</strong><br><a href="https://doi.org/10.1023/A:1011977126230">A. T. Ernst, M. Krishnamoorthy, and Y. M. Sharaiha, &quot;Comparison of Algorithms for the Degree Constrained Minimum Spanning Tree&quot;, Journal of Heuristics 7(6) (2001) 587-611.</a><details><summary>Source notes</summary>Degree-2 constrained spanning tree (i.e. Hamiltonian-path-like) instance; value marked &#x27;*&#x27; (proven optimal) in the paper&#x27;s own bestSolutions.txt table. Self-reported optimality by the originating paper; no independent later re-verification found.</details></article><article><strong>Optimality source · 4472</strong><br><a href="https://github.com/dynaroars/npbench/blob/master/instances/spanning_tree/SHRD-Graphs/bestSolutions.txt#L42">Ernst, Krishnamoorthy and Sharaiha (2001), archived bestSolutions.txt</a></article></div><p>Historical table entry (unverified) <code>*4472*</code></p>
+<h3 id="shrd-dcst-crd-crd300-deg2--sources-degree-constrained-spanning-tree"><a href="../../results/#degree-constrained-spanning-tree">Degree Constrained Spanning Tree</a></h3><div class="evidence"><p>Best known <strong>4297</strong></p><p>Solver <strong>NPBench nearest-neighbor path</strong><br>Optimality is unproven in the catalog.</p><article><strong>Upper bound · 4297</strong> · solution by NPBench nearest-neighbor path<br><a href="https://github.com/dynaroars/npbench/blob/master/docs/suites.md#crd300">Checked spanning path on crd300 with rounded Euclidean lengths</a> · checked feasible solution<details><summary>Source notes</summary>The archive marks 4472 optimal. This path costs 4297 rounded or 4288 truncated.</details></article><article><strong>Author-reported optimum · 4472</strong><br><a href="https://doi.org/10.1023/A:1011977126230">A. T. Ernst, M. Krishnamoorthy, and Y. M. Sharaiha, &quot;Comparison of Algorithms for the Degree Constrained Minimum Spanning Tree&quot;, Journal of Heuristics 7(6) (2001) 587-611.</a><details><summary>Source notes</summary>Degree-2 constrained spanning tree (i.e. Hamiltonian-path-like) instance; value marked &#x27;*&#x27; (proven optimal) in the paper&#x27;s own bestSolutions.txt table. A checked path costs 4297 with rounded distances and 4288 with truncated distances. Treat the original claim as disputed.</details></article><article><strong>Author-reported optimum · 4472</strong><br><a href="https://github.com/dynaroars/npbench/blob/master/instances/spanning_tree/SHRD-Graphs/bestSolutions.txt#L42">Ernst, Krishnamoorthy and Sharaiha (2001), archived bestSolutions.txt</a></article></div><p>Historical table entry (unverified) <code>*4472*</code></p>
 
 <h3>Key facts</h3>
 <table><tr><th>Vertices</th><td>30</td></tr>

@@ -53,6 +53,21 @@ def cmd_info(args):
 
 
 def cmd_download(args):
+    if args.suite or args.manifest:
+        from npbench.bundle import materialize
+        try:
+            if args.suite:
+                manifest = npbench.suite(args.suite)
+            else:
+                with open(args.manifest) as stream:
+                    manifest = json.load(stream)
+            dest = args.to or args.suite or "selection"
+            count = materialize(manifest, dest)
+        except (KeyError, ValueError, OSError, TypeError, AttributeError) as exc:
+            print(f"Cannot download selection: {exc}", file=sys.stderr)
+            return 1
+        print(f"Verified {count} files in {dest}")
+        return 0
     try:
         src = npbench.path(args.name)
     except (KeyError, ValueError, OSError) as e:
@@ -87,19 +102,22 @@ def cmd_convert(args):
         print(f"ERROR: {e}", file=sys.stderr)
         return 1
 
+    count = len(edges)
+    if args.complement:
+        from itertools import combinations
+        count = num_vertices * (num_vertices - 1) // 2 - count
+        pairs = (pair for pair in combinations(range(1, num_vertices + 1), 2)
+                 if frozenset(pair) not in edges)
+    else:
+        pairs = sorted(tuple(sorted(e)) for e in edges)
     out = open(args.out, "w") if args.out else sys.stdout
     try:
-        if args.to == "edgelist":
-            for e in sorted(tuple(sorted(e)) for e in edges):
-                out.write(f"{e[0]} {e[1]}\n")
-        elif args.to == "dimacs":
-            out.write(f"p edge {num_vertices} {len(edges)}\n")
-            for e in sorted(tuple(sorted(e)) for e in edges):
-                out.write(f"e {e[0]} {e[1]}\n")
-        else:
-            print(f"ERROR: unsupported --to format {args.to!r} "
-                  f"(supported: edgelist, dimacs)", file=sys.stderr)
-            return 1
+        prefix = ""
+        if args.to == "dimacs":
+            out.write(f"p edge {num_vertices} {count}\n")
+            prefix = "e "
+        for u, v in pairs:
+            out.write(f"{prefix}{u} {v}\n")
     finally:
         if args.out:
             out.close()
@@ -127,7 +145,10 @@ def main():
     sp.set_defaults(func=cmd_info)
 
     sp = sub.add_parser("download", help="copy a hosted or linked instance to a local path")
-    sp.add_argument("name")
+    source = sp.add_mutually_exclusive_group(required=True)
+    source.add_argument("name", nargs="?")
+    source.add_argument("--suite")
+    source.add_argument("--manifest", help="JSON selection exported by the catalog")
     sp.add_argument("--to")
     sp.set_defaults(func=cmd_download)
 
@@ -142,9 +163,16 @@ def main():
     sp = sub.add_parser("convert", help="convert a hosted instance to another format")
     sp.add_argument("name")
     sp.add_argument("--to", required=True, choices=["edgelist", "dimacs"])
+    sp.add_argument("--complement", action="store_true", help="write the simple graph complement")
     sp.add_argument("--out")
     sp.set_defaults(func=cmd_convert)
 
+    sp = sub.add_parser("suites", help="list the v1 benchmark suites")
+    sp.set_defaults(func=lambda _: print("\n".join(
+        f"{name:20} {len(s['instances']):2}  {s['description']}" for name, s in npbench.suites().items()
+    )))
+    from npbench import experiments
+    experiments.register(sub)
     args = ap.parse_args()
     return args.func(args)
 

@@ -554,12 +554,12 @@
     "instance_name": "crd300 (degree <= 2)",
     "problem": "degree-constrained-spanning-tree",
     "claimed_value": 4472,
-    "value_type": "proven-optimum",
+    "value_type": "author-reported-optimum",
     "citation": "A. T. Ernst, M. Krishnamoorthy, and Y. M. Sharaiha, \"Comparison of Algorithms for the Degree Constrained Minimum Spanning Tree\", Journal of Heuristics 7(6) (2001) 587-611.",
     "citation_url": "https://doi.org/10.1023/A:1011977126230",
     "year": 2001,
     "agrees_with_legacy_value": true,
-    "notes": "Degree-2 constrained spanning tree (i.e. Hamiltonian-path-like) instance; value marked '*' (proven optimal) in the paper's own bestSolutions.txt table. Self-reported optimality by the originating paper; no independent later re-verification found."
+    "notes": "Degree-2 constrained spanning tree (i.e. Hamiltonian-path-like) instance; value marked '*' (proven optimal) in the paper's own bestSolutions.txt table. A checked path costs 4297 with rounded distances and 4288 with truncated distances. Treat the original claim as disputed."
   },
   {
     "instance_id": "shrd-dcst-crd-crd300-deg3",

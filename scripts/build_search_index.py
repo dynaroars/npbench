@@ -2,19 +2,37 @@
 canonical catalog (catalog/instances.json) for the new static search UI
 under search/. Pure static JSON output — no server, no database."""
 
+import csv
 import json
 import os
 import sys
+from collections import defaultdict
 
-from results import result_credits, result_summary
-
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+from graph_identity import adjacency
+from results import ROOT, read, result_credits, result_summary
 
 
 def main():
     with open(os.path.join(ROOT, "catalog", "instances.json")) as f:
         instances = json.load(f)
 
+    graphs = read("graph-resources.json")
+    baselines = read("baselines.json")
+    weighted = read("weighted-witnesses.json")
+    trials = defaultdict(list)
+    with open(os.path.join(ROOT, "reports", "comparisons.csv")) as stream:
+        for row in csv.DictReader(stream):
+            trials[row["sha256"]].append(row)
+    hits = {
+        (t["sha256"], t["problem"]): int(t["hits"])
+        for group in trials.values()
+        for t in group
+        if t["solver"] in {"cliquefox", "colorbee"}
+        and t["runs"] == "5"
+        and t["file"] in {"reports/clique-trials.csv", "reports/coloring-trials.csv"}
+        and t["threads"] == t["budget_s"] == "1"
+        and t["hits"]
+    }
     summaries = {}
     with open(os.path.join(ROOT, "catalog", "results.json")) as f:
         for row in json.load(f):
@@ -27,6 +45,10 @@ def main():
                     "bks": best,
                     "bound": bound,
                     "gap": gap,
+                    "hits": hits.get((row["identity"], row["problem"])),
+                    "year": max(
+                        (h.get("year") or 0 for h in row["history"]), default=0
+                    ),
                     "optimal": optimal,
                     "solver": solver,
                     "proof": proof,
@@ -34,13 +56,39 @@ def main():
                 }
 
     compact = []
+    previews = {}
     for inst in instances:
         graph = inst["graph"]
+        features = graphs.get(inst["id"], {})
+        solution = weighted.get(inst["id"])
+        if (
+            features
+            and features["vertices"] <= 50
+            and features["identity"] not in previews
+        ):
+            matrix = adjacency(
+                ROOT / inst["files"]["path"], features["vertices"], features["edges"]
+            )
+            previews[features["identity"]] = [
+                [u, v]
+                for u, row in enumerate(matrix)
+                for v, adjacent in enumerate(row)
+                if adjacent
+            ]
         compact.append(
             {
                 "id": inst["id"],
                 "name": inst["name"],
                 "filename": inst["filename"],
+                "sha256": inst["files"]["sha256"],
+                "features": {k: v for k, v in features.items() if k != "witnesses"},
+                "weighted": solution["value"] if solution else None,
+                "verified": {
+                    p: w["value"] for p, w in features.get("witnesses", {}).items()
+                },
+                "baselines": {
+                    p: w["value"] for p, w in baselines.get(inst["id"], {}).items()
+                },
                 "problem": inst["problem"],
                 "collection": inst["collection"],
                 "family": inst["family"],
@@ -55,6 +103,10 @@ def main():
 
     out_dir = os.path.join(ROOT, "search", "assets")
     os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "trials.json"), "w") as stream:
+        json.dump(trials, stream, separators=(",", ":"))
+    with open(os.path.join(out_dir, "previews.json"), "w") as stream:
+        json.dump(previews, stream, separators=(",", ":"))
     out_path = os.path.join(out_dir, "search-index.json")
     with open(out_path, "w") as f:
         json.dump(compact, f, separators=(",", ":"))
@@ -80,6 +132,7 @@ def main():
             {
                 "problems": sorted(p["id"] for p in problems),
                 "collections": {c["id"]: c["name"] for c in collections},
+                "citations": {c["id"]: c.get("citation") for c in collections},
                 "familyNames": {f["id"]: f["name"] for f in families},
                 "families": sorted({i["family"] for i in compact if i["family"]}),
             },

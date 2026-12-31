@@ -8,6 +8,11 @@
   <url><loc>https://npbench.roars.dev/search/family/</loc></url>
   <url><loc>https://npbench.roars.dev/search/open/</loc></url>
   <url><loc>https://npbench.roars.dev/search/results/</loc></url>
+  <url><loc>https://npbench.roars.dev/search/suites/</loc></url>
+  <url><loc>https://npbench.roars.dev/search/coverage/</loc></url>
+  <url><loc>https://npbench.roars.dev/search/experiments/</loc></url>
+  <url><loc>https://npbench.roars.dev/search/graphs/</loc></url>
+  <url><loc>https://npbench.roars.dev/search/gaps/</loc></url>
   <url><loc>https://npbench.roars.dev/search/collection/bhoslib-clique/</loc></url>
   <url><loc>https://npbench.roars.dev/search/collection/bhoslib-mis/</loc></url>
   <url><loc>https://npbench.roars.dev/search/collection/biqmac/</loc></url>

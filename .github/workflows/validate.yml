@@ -22,6 +22,7 @@ jobs:
           python3 scripts/graph_identity.py
           python3 scripts/build_catalog.py
           python3 scripts/compare_results.py
+          python3 scripts/graph_resources.py --check
       - name: Rebuild all generated site directories in the disposable checkout
         run: |
           rm -rf search/{api,instance,collection,problem,family,open,results}

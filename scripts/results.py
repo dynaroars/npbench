@@ -112,11 +112,27 @@ def tree_sources(instances):
         x = lookup.get((Path(name).name, int(degree)))
         if x is None:
             raise ValueError(row)
+        if x["filename"] == "crd300" and int(degree) == 2:
+            from weighted_witnesses import path_tree
+
+            data = (ROOT / x["files"]["path"]).read_bytes()
+            cost, order = path_tree(data, x["graph"]["vertices_declared"], True)
+            if cost >= int(value):
+                raise ValueError("Revisit the crd300 discrepancy")
+            yield {
+                "instance_id": x["id"], "problem": TREE, "claimed_value": cost,
+                "value_type": "upper-bound", "solver": "NPBench nearest-neighbor path",
+                "citation": "Checked spanning path on crd300 with rounded Euclidean lengths",
+                "citation_url": "https://github.com/dynaroars/npbench/blob/master/docs/suites.md#crd300",
+                "tree_path": order,
+                "notes": "The archive marks 4472 optimal. This path costs 4297 rounded or 4288 truncated.",
+            }
+            flag = "disputed"
         yield {
             "instance_id": x["id"],
             "problem": TREE,
             "claimed_value": int(value),
-            "value_type": {"*": "proven-optimum", "H": "upper-bound"}[flag],
+            "value_type": {"*": "proven-optimum", "H": "upper-bound", "disputed": "author-reported-optimum"}[flag],
             "citation": "Ernst, Krishnamoorthy and Sharaiha (2001), archived bestSolutions.txt",
             "citation_url": f"https://github.com/dynaroars/npbench/blob/master/{path}#L{line}",
             "year": 2001,
@@ -227,7 +243,7 @@ def build_results(instances):
                 if independent is not None:
                     claim["cover_vertices"] = checked_cover(x, independent, claim["claimed_value"])
         for claim in claims:
-            if "cover_vertices" in claim or "witness" in claim or "vertices" in claim:
+            if "tree_path" in claim or "cover_vertices" in claim or "witness" in claim or "vertices" in claim:
                 claim["evidence"] = "checked-witness"
             elif "selected_items" in claim:
                 claim["evidence"] = "exact-computation"

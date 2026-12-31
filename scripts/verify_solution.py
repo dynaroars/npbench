@@ -14,13 +14,30 @@ both accepted.
 Use --shift 1 to check a zero-based certificate against a one-based graph.
 """
 import argparse
+import json
 import re
 import sys
 
 from parse_graph import load_graph_edges
 
 
-def parse_candidate_vertices(path):
+def parse_candidate_vertices(path, problem=None):
+    if str(path).endswith(".json"):
+        with open(path) as stream:
+            data = json.load(stream)
+        objective = {"coloring": "graph-coloring", "clique": "maximum-clique",
+                     "independent-set": "maximum-independent-set", "vertex-cover": "minimum-vertex-cover"}
+        if not isinstance(data, dict) or data.get("problem") != objective.get(problem):
+            raise ValueError("Wrong objective for JSON witness")
+        values = data.get("assignment")
+        if (not isinstance(values, list) or any(type(x) is not int for x in values)
+                or len(set(values)) != data.get("value")):
+            raise ValueError("Invalid JSON assignment or objective value")
+        if problem == "coloring":
+            return [], dict(enumerate(values, 1))
+        if len(values) != len(set(values)):
+            raise ValueError("Duplicate vertex")
+        return values, {}
     vertices = []
     coloring = {}
     declared = None
@@ -111,7 +128,7 @@ def main():
     args = ap.parse_args()
     try:
         num_vertices, edges, _ = load_graph_edges(args.graph_file, strict=True)
-        vertex_list, coloring = parse_candidate_vertices(args.solution_file)
+        vertex_list, coloring = parse_candidate_vertices(args.solution_file, args.problem)
     except (ValueError, OSError) as error:
         ap.error(str(error))
     if args.shift:

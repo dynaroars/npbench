@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#15181c" media="(prefers-color-scheme: dark)" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graphs and ML splits | NPBench</title>
+<meta name="description" content="Explore 379 distinct labeled graphs across 592 files. Open Details in Browse to see similar graphs, complements and checked assignments.">
+<link rel="canonical" href="https://npbench.roars.dev/search/graphs/">
+
+<link rel="stylesheet" href="../assets/app.css?v=topics1">
+</head>
+<body>
+<header>  <div class="mast">
+    <a class="brand" href="../../" aria-label="NPBench home">
+      <svg width="33" height="33" viewBox="0 0 36 36" aria-hidden="true" fill="currentColor">
+        <path d="M5 27 9 8 26 5 31 23 17 31 9 8 31 23 5 27 26 5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+        <circle cx="5" cy="27" r="3.5"/><circle cx="9" cy="8" r="3.5"/><circle cx="26" cy="5" r="3.5"/><circle cx="31" cy="23" r="3.5"/><circle cx="17" cy="31" r="3.5"/>
+      </svg>NPBench
+    </a>
+    <nav aria-label="Main"><a href="../../">Browse</a><a href="../suites/">Suites</a><a href="../coverage/">Results</a><a href="../experiments/">Experiments</a><a href="../graphs/" aria-current="page">Graphs</a></nav>
+  </div>
+</header>
+<main style="display:block; max-width:900px;">
+<h1>Graphs and ML splits</h1>
+<p>Explore 379 distinct labeled graphs across 592 files. Open Details in Browse to see similar graphs, complements and checked assignments.</p>
+
+<h2>Find a graph</h2>
+<ul>
+<li><a href="../?graph=connected&amp;density=0.1&amp;copies=unique">Connected graphs with density at most 0.1</a></li>
+<li><a href="../?graph=paired&amp;copies=unique">Graphs with archived complements</a></li>
+<li><a href="../?suite=pathological">Triangle-free graphs with increasing chromatic number</a></li>
+<li><a href="../?vmax=50&amp;copies=unique&amp;graph=connected">Small connected graphs with previews</a></li>
+</ul>
+<h2>Choose a machine learning split</h2>
+<p>Copies, labeled complements and members of the same normalized family stay together.
+Each link keeps one encoding per graph and objective, so a graph with two objectives can appear twice.</p>
+<ul><li><a href="../?split=train&amp;copies=unique">Training</a> · 237 graphs</li><li><a href="../?split=validation&amp;copies=unique">Validation</a> · 31 graphs</li><li><a href="../?split=test&amp;copies=unique">Test</a> · 111 graphs</li></ul>
+<p>The grouping cannot detect every vertex relabeling.
+Keep assignments and target values out of model inputs.</p>
+<h2>Work with the data</h2>
+<p><a href="../../catalog/graph-resources.json" download>Download properties, splits and witnesses</a> · <a href="https://github.com/dynaroars/npbench/blob/master/docs/graph-resources.md">Read the definitions</a></p>
+<pre>import npbench
+graph = npbench.resources("dimacs-color-coloring-myciel3-myciel3-col")
+print(graph["degeneracy"], graph["split"])</pre></main>
+<footer>
+  <p>Generated from <code>catalog/instances.json</code> —
+     see the <a href="https://github.com/dynaroars/npbench">NPBench repository</a>.</p>
+</footer>
+</body>
+</html>

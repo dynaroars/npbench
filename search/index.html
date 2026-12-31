@@ -11,27 +11,21 @@
 <link rel="canonical" href="https://npbench.roars.dev/">
 <title>NPBench — NP-hard optimization benchmarks and best known results</title>
 <meta name="description" content="Find graph coloring, maximum clique, TSP, knapsack and other optimization benchmarks. Compare best known solutions, proven bounds, solvers and citations.">
-<link rel="stylesheet" href="assets/app.css?v=groups1">
-<script defer src="assets/app.js?v=groups1"></script>
+<link rel="stylesheet" href="assets/app.css?v=topics1">
+<script defer src="assets/app.js?v=topics1"></script>
 </head>
 <body class="catalog">
 <header>
-  <div class="mast">
+    <div class="mast">
     <a class="brand" href="../" aria-label="NPBench home">
       <svg width="33" height="33" viewBox="0 0 36 36" aria-hidden="true" fill="currentColor">
         <path d="M5 27 9 8 26 5 31 23 17 31 9 8 31 23 5 27 26 5" fill="none" stroke="currentColor" stroke-width="1.7"/>
         <circle cx="5" cy="27" r="3.5"/><circle cx="9" cy="8" r="3.5"/><circle cx="26" cy="5" r="3.5"/><circle cx="31" cy="23" r="3.5"/><circle cx="17" cy="31" r="3.5"/>
       </svg>NPBench
     </a>
-    <nav aria-label="Main">
-      <a id="benchmarks" href="../" aria-current="page">Benchmarks</a>
-      <a id="results" href="results/">Results</a>
-      <a href="updates/">Discoveries</a>
-      <a href="submit/">Submit</a>
-      <a href="../paper/paper.pdf">Paper</a>
-      <a href="https://github.com/dynaroars/npbench">GitHub</a>
-    </nav>
+    <nav aria-label="Main"><a href="../" aria-current="page">Browse</a><a href="suites/">Suites</a><a href="coverage/">Results</a><a href="experiments/">Experiments</a><a href="graphs/">Graphs</a></nav>
   </div>
+
   <h1>Benchmarks for NP-hard optimization</h1>
   <div class="context">
     <span id="stats"><strong>2,015</strong> instances · <strong>12</strong> problems · <strong>18</strong> collections</span>
@@ -50,9 +44,11 @@
       <select class="field-select" name="problem" aria-label="Problem"><option value="">All problems</option></select>
       <select class="field-select" name="collection" aria-label="Collection"><option value="">All collections</option></select>
     </div>
+    <div id="suite-note"></div>
     <details id="advanced">
-      <summary>Advanced filters</summary>
+      <summary>More filters</summary>
       <div class="controls">
+        <select name="suite" aria-label="Benchmark suite"><option value="">All suites</option></select>
         <select class="field-select" name="family" aria-label="Family"><option value="">All families</option></select>
         <select class="field-select" name="status" aria-label="Optimality">
           <option value="">All statuses</option>
@@ -64,10 +60,47 @@
         <input name="vmin" type="number" min="0" placeholder="Min size" aria-label="Minimum size">
         <input name="vmax" type="number" min="0" placeholder="Max size" aria-label="Maximum size">
       </div>
+      <details>
+        <summary>Graph properties and ML splits</summary>
+        <div class="controls">
+        <select name="graph" aria-label="Graph type"><option value="">All graphs</option><option value="connected">Connected</option><option value="bipartite">Bipartite</option><option value="paired">Has complement</option></select>
+        <input name="density" type="number" min="0" max="1" step="any" placeholder="Max density" aria-label="Maximum density">
+        <input name="core" type="number" min="0" placeholder="Max degeneracy" aria-label="Maximum degeneracy">
+        <select name="split" aria-label="ML split"><option value="">All splits</option><option>train</option><option>validation</option><option>test</option></select>
+        <select name="copies" aria-label="Graph encodings"><option value="">All encodings</option><option value="unique">One per labeled graph and objective</option></select>
+        </div>
+      </details>
+      <details>
+        <summary>Results and solver trials</summary>
+        <div class="controls">
+        <select name="gap" aria-label="Bound gap"><option value="">Any gap</option><option value="one">Gap of one</option><option value="positive">Positive gap</option></select>
+        <input name="relative" type="number" min="0" step="any" placeholder="Min gap (%)" aria-label="Minimum gap as percent of best known value">
+        <input name="year" type="number" min="0" placeholder="Latest citation by year" aria-label="Latest dated source no later than">
+        <select name="witness" aria-label="Feasible witness"><option value="">Any witness</option><option value="yes">Has witness</option><option value="no">Missing witness</option></select>
+        <select name="difficulty" aria-label="One-second trials"><option value="">One-second trials</option><option value="hard">No hits in 5 runs</option><option value="mixed">1–4 hits in 5 runs</option><option value="easy">5 hits in 5 runs</option></select>
+        </div>
+        <small>Hits count successful trials in the <a href="experiments/#difficulty">five-seed study</a>. Relative gap uses the absolute best known value as denominator.</small>
+      </details>
     </details>
     <button type="button" id="clear" hidden>Clear filters</button>
   </form>
   <p id="filter-warning" role="status" hidden></p>
+  <div class="browse-actions">
+    <a id="view-toggle" href="?view=results">Show bounds and solvers</a>
+    <details id="selection">
+      <summary id="selection-title">Export or compare</summary>
+      <div class="tools" id="exports">
+        <button id="manifest">Download manifest</button>
+        <button id="python">Copy Python</button>
+        <button id="bib">Copy BibTeX</button>
+        <button id="share">Copy link</button>
+        <button id="random">Random instance</button>
+        <button id="compare">Compare</button>
+        <button id="reset-picks" hidden>Clear selection</button>
+        <span id="feedback" role="status"></span>
+      </div>
+    </details>
+  </div>
   <div class="mobile-sort">
     <label for="mobile-sort">Sort by</label>
     <select class="field-select" id="mobile-sort"></select>
@@ -94,6 +127,11 @@
   </noscript>
   <details id="directory"><summary>Browse benchmarks by problem</summary><ul><li><a href="problem/0-1-knapsack/">0–1 Knapsack</a> (130)</li><li><a href="problem/bandwidth-coloring/">Bandwidth Coloring</a> (365)</li><li><a href="problem/degree-constrained-spanning-tree/">Degree Constrained Spanning Tree</a> (494)</li><li><a href="problem/dominating-set/">Minimum Dominating Set</a> (100)</li><li><a href="problem/fixed-set-coloring/">Fixed Set Coloring</a> (30)</li><li><a href="problem/graph-coloring/">Graph Coloring</a> (313)</li><li><a href="problem/maximum-clique/">Maximum Clique</a> (210)</li><li><a href="problem/maximum-cut/">Max-Cut</a> (178)</li><li><a href="problem/maximum-independent-set/">Maximum Independent Set</a> (119)</li><li><a href="problem/minimum-vertex-cover/">Minimum Vertex Cover</a> (119)</li><li><a href="problem/multicoloring/">Multicoloring</a> (365)</li><li><a href="problem/traveling-salesman-problem/">Traveling Salesman Problem</a> (111)</li></ul></details>
 </main>
+<dialog id="inspect" aria-labelledby="inspect-title">
+  <form method="dialog"><button aria-label="Close details">×</button></form>
+  <h2 id="inspect-title"></h2>
+  <div id="inspect-body"></div>
+</dialog>
 <dialog id="citations" aria-labelledby="citation-title">
   <form method="dialog"><button aria-label="Close sources">×</button></form>
   <h2 id="citation-title"></h2>
@@ -101,7 +139,7 @@
   <a id="citation-page">View full instance and references →</a>
 </dialog>
 <footer>
-  <a href="results/">Full results table</a> · <a href="api/results.csv" download>Results CSV</a> · <a href="api/results.json">Source history</a> · <a href="problem/">Problems</a> · <a href="collection/">Collections</a> · <a href="family/">Families</a> · <a href="open/">Missing results</a> · <a href="../legacy.html">Original tables</a> · <a href="https://github.com/dynaroars/npbench">GitHub</a>
+  <a href="problem/">Problems</a> · <a href="collection/">Collections</a> · <a href="family/">Families</a> · <a href="gaps/">Open bounds</a> · <a href="submit/">Submit a source</a> · <a href="../legacy.html">Original tables</a> · <a href="../paper/paper.pdf">Paper</a> · <a href="https://github.com/dynaroars/npbench">GitHub</a>
 </footer>
 </body>
 </html>

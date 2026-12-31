@@ -1,0 +1,795 @@
+{
+  "clique-tiny": {
+    "version": 1,
+    "problem": "maximum-clique",
+    "description": "Check small Johnson and Hamming graphs with known answers.",
+    "instances": [
+      {
+        "id": "dimacs-ii-clique-johnson8-johnson8-2-4-clq-b",
+        "sha256": "54763989a569982283d6067be6d81489a388c7d492d0329d26aef62c868185b9",
+        "bks": 4,
+        "lower_bound": 4,
+        "upper_bound": 4,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-ii-clique-hamming6-hamming6-4-clq-b",
+        "sha256": "5b79fca632de51be3c20a795ce5c7a63f4cb19c5f3e71ad603ae75a477153f07",
+        "bks": 4,
+        "lower_bound": 4,
+        "upper_bound": 4,
+        "status": "proven-optimum"
+      }
+    ]
+  },
+  "coloring-tiny": {
+    "version": 1,
+    "problem": "graph-coloring",
+    "description": "Check a triangle-free graph and a chessboard graph.",
+    "instances": [
+      {
+        "id": "dimacs-color-coloring-myciel3-myciel3-col",
+        "sha256": "45aa999c3142028995869f383e0c1936fb133bdf3b1589ad5633289a3228b2e4",
+        "bks": 4,
+        "lower_bound": 4,
+        "upper_bound": 4,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-queen5-queen5-5-col",
+        "sha256": "d3b770332eb3897d35a7332baece51ea7bce99150bb900f49b27eff234d8cfac",
+        "bks": 5,
+        "lower_bound": 5,
+        "upper_bound": 5,
+        "status": "proven-optimum"
+      }
+    ]
+  },
+  "clique-quick": {
+    "version": 1,
+    "problem": "maximum-clique",
+    "description": "Try four families with at most 200 vertices.",
+    "instances": [
+      {
+        "id": "dimacs-ii-clique-johnson8-johnson8-4-4-clq-b",
+        "sha256": "13c80fd9667c962fc5612668815308907da860ff03ff58bcc2f38a1d41bcbb51",
+        "bks": 14,
+        "lower_bound": 14,
+        "upper_bound": 14,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-ii-clique-hamming6-hamming6-2-clq-b",
+        "sha256": "ebded15c7f06420ca92441e4415ab7342a44b08b6119c0254aceb9245edc05c8",
+        "bks": 32,
+        "lower_bound": 32,
+        "upper_bound": 32,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-ii-clique-brock200-brock200-1-clq-b",
+        "sha256": "5262154c1f809f5bb231c004126631f995966e49436c220167989c1787e2f9ca",
+        "bks": 21,
+        "lower_bound": 21,
+        "upper_bound": 21,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-ii-clique-c-fat200-c-fat200-1-clq-b",
+        "sha256": "ab4534546d9ecc7341ffa05d01467fe1934dff591e3bfe3dcd25374bdbc0f618",
+        "bks": 12,
+        "lower_bound": 12,
+        "upper_bound": 12,
+        "status": "proven-optimum"
+      }
+    ]
+  },
+  "coloring-quick": {
+    "version": 1,
+    "problem": "graph-coloring",
+    "description": "Try four families with at most 125 vertices.",
+    "instances": [
+      {
+        "id": "dimacs-color-coloring-myciel4-myciel4-col",
+        "sha256": "7eb84027ef3ba0a8337c871b4342a06d97ea4a8e31121c9e2cee946f6a49afb3",
+        "bks": 5,
+        "lower_bound": 5,
+        "upper_bound": 5,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-queen8-queen8-8-col",
+        "sha256": "1579f7e1cf2d5ab7a0bdd1682a4dad3131084dca54c4690547383dbf44731948",
+        "bks": 9,
+        "lower_bound": 9,
+        "upper_bound": 9,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-dsjc125-dsjc125-1-col",
+        "sha256": "391a413b3eda8dc7efeedbcca75d4670c6d68e9846737941012abcb5f0782ba7",
+        "bks": 5,
+        "lower_bound": 5,
+        "upper_bound": 5,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-games120-games120-col",
+        "sha256": "30bcc1004a11b6cbed6e96727d48e1927e74a36383d966ec04eead8b68cb38f9",
+        "bks": 9,
+        "lower_bound": 9,
+        "upper_bound": 9,
+        "status": "proven-optimum"
+      }
+    ]
+  },
+  "clique-standard": {
+    "version": 1,
+    "problem": "maximum-clique",
+    "description": "Compare structured, random and planted instances, including an FRB graph.",
+    "instances": [
+      {
+        "id": "dimacs-ii-clique-johnson16-johnson16-2-4-clq-b",
+        "sha256": "942daec7d621524d156eb6c03f817aad42bc3dfa1e7e6f453b10297a6c214c5e",
+        "bks": 8,
+        "lower_bound": 8,
+        "upper_bound": 8,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "color-additional-cliques-hamming8-hamming8-4-clq",
+        "sha256": "e1b7e746eb1a81de6e6b5646f12b652051d1fc5ccc4d42ee5447f1f25389be04",
+        "bks": 16,
+        "lower_bound": 16,
+        "upper_bound": 16,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "color-additional-cliques-mann-a27-mann-a27-clq",
+        "sha256": "371ab170a97effeeeb222bcf854558f6c7ab382b865d82d710471c8d93a39fac",
+        "bks": 126,
+        "lower_bound": 126,
+        "upper_bound": 126,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "color-additional-cliques-brock200-brock200-2-clq",
+        "sha256": "75658ed5e1c683344ef78a8b65f4bb354704bf2ddd5163df60e4b37f6b1e6adb",
+        "bks": 12,
+        "lower_bound": 12,
+        "upper_bound": 12,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "color-additional-cliques-brock400-brock400-2-clq",
+        "sha256": "f2cd5d5508fa21c66512b2eb09b4f097eec4941b51e717ae25232179921305f5",
+        "bks": 29,
+        "lower_bound": 29,
+        "upper_bound": 29,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-ii-clique-c-fat500-c-fat500-2-clq-b",
+        "sha256": "c48bebb64af478c666c35b8f305430d197db08e49c808bb2d0bc1aa362583109",
+        "bks": 26,
+        "lower_bound": 26,
+        "upper_bound": 26,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "color-additional-cliques-c250-9-c250-9-clq",
+        "sha256": "b4c0c254ac61d9844d61675c6ea4da31b3ebe530a6d4cfdbfb5fc55085027ab2",
+        "bks": 44,
+        "lower_bound": 44,
+        "upper_bound": 44,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "color-additional-cliques-p-hat300-p-hat300-2-clq",
+        "sha256": "c1a5f5e8670017819ff23925073a9b700376c7b691724fe09a9a65725e561f6e",
+        "bks": 25,
+        "lower_bound": 25,
+        "upper_bound": 25,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-ii-clique-san200-san200-0-7-1-clq-b",
+        "sha256": "61dc2547968200adf5971dfc0944b3a770e9f2501d0ed353052849a44c48aeb2",
+        "bks": 30,
+        "lower_bound": 30,
+        "upper_bound": 30,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "color-additional-cliques-keller4-keller4-clq",
+        "sha256": "9b8e4e71b3057b625ab00e748128f916ce8301bb05acc4163a9152a863feecda",
+        "bks": 11,
+        "lower_bound": 11,
+        "upper_bound": 11,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "bhoslib-clique-frb30-frb30-15-1-clq-b",
+        "sha256": "ca8fd016d11b09454a6a88f97fbc12c193a2e9cd88d33b85d6fb977140e11b3a",
+        "bks": 30,
+        "lower_bound": null,
+        "upper_bound": null,
+        "status": "author-reported-optimum"
+      }
+    ]
+  },
+  "coloring-standard": {
+    "version": 1,
+    "problem": "graph-coloring",
+    "description": "Compare random, geometric, structured and application graphs.",
+    "instances": [
+      {
+        "id": "dimacs-color-coloring-dsjc125-dsjc125-5-col",
+        "sha256": "397532eba35e3ec48967b07da9e4e52f59570292a0adf23618d507ac99baaec6",
+        "bks": 17,
+        "lower_bound": 17,
+        "upper_bound": 17,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-dsjc250-dsjc250-1-col",
+        "sha256": "9b0b7bc29f06ade94da16504079b4f8517827f5022cace2c580a0670f77eb735",
+        "bks": 8,
+        "lower_bound": 7,
+        "upper_bound": 8,
+        "status": "bounded"
+      },
+      {
+        "id": "dimacs-color-coloring-dsjc500-dsjc500-5-col",
+        "sha256": "6ad680975652ea6c1d57652c90aba96cba25c4b921b670281c813edbd2ef7708",
+        "bks": 47,
+        "lower_bound": 43,
+        "upper_bound": 47,
+        "status": "bounded"
+      },
+      {
+        "id": "dimacs-color-coloring-dsjr500-dsjr500-1-col",
+        "sha256": "c3817d2df8a2608f8f4a7752b6c7cbfb84af567e96c98a53648331421b5ad0f9",
+        "bks": 12,
+        "lower_bound": 12,
+        "upper_bound": 12,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-queen8-queen8-8-col",
+        "sha256": "1579f7e1cf2d5ab7a0bdd1682a4dad3131084dca54c4690547383dbf44731948",
+        "bks": 9,
+        "lower_bound": 9,
+        "upper_bound": 9,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-queen16-queen16-16-col",
+        "sha256": "40c2057c353c0e344949f952e0b03ac52938594fe73c272fb43f4df562be9fed",
+        "bks": 17,
+        "lower_bound": 16,
+        "upper_bound": 17,
+        "status": "bounded"
+      },
+      {
+        "id": "dimacs-color-coloring-myciel6-myciel6-col",
+        "sha256": "5bb1be3fcb0da7bada24b90fa4e1ef67a02cdbcb1aa1e69587b2a75e287f61b1",
+        "bks": 7,
+        "lower_bound": 7,
+        "upper_bound": 7,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-le450-le450-15a-col",
+        "sha256": "8536ae4db665d8129b347f187cbfb3ad2927fdca57bf776aa161da12b5f83b63",
+        "bks": 15,
+        "lower_bound": 15,
+        "upper_bound": 15,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-flat-flat300-26-0-col-b",
+        "sha256": "479faeab680f34f349f2f1cc3d1a1c7576744d62007e5d3c532729beca5f21b3",
+        "bks": 26,
+        "lower_bound": 26,
+        "upper_bound": 26,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-school1-school1-col",
+        "sha256": "6e1ed2fe10d04c46cff6dd62506f2deffedce47e310400d37d3d5f7bfc20db2f",
+        "bks": 14,
+        "lower_bound": 14,
+        "upper_bound": 14,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-miles500-miles500-col",
+        "sha256": "1c2bdc5deffcb265663ef20c81baeea921cf5c2ea18fbfa4aa906d14f90fc473",
+        "bks": 20,
+        "lower_bound": 20,
+        "upper_bound": 20,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-anna-anna-col",
+        "sha256": "94907497db819e1375db6f20273cc582f2b6601bfa21e9bdf72b47d3533cf22a",
+        "bks": 11,
+        "lower_bound": 11,
+        "upper_bound": 11,
+        "status": "proven-optimum"
+      }
+    ]
+  },
+  "clique-hard": {
+    "version": 1,
+    "problem": "maximum-clique",
+    "description": "Stress test dense, hidden-clique and FRB inputs.",
+    "instances": [
+      {
+        "id": "color-additional-cliques-brock800-brock800-2-clq",
+        "sha256": "50cb5d5b425eae894900bdfe1d52040d51e86b3879bd46882d6b9235973cf043",
+        "bks": 24,
+        "lower_bound": 24,
+        "upper_bound": 24,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "color-additional-cliques-c1000-9-c1000-9-clq",
+        "sha256": "3c63c9b0f172788a96f0940cf165a6b4ff9464e9cd261ea24c1c5724d0402129",
+        "bks": 68,
+        "lower_bound": 68,
+        "upper_bound": null,
+        "status": "lower-bound"
+      },
+      {
+        "id": "color-additional-cliques-keller6-keller6-clq",
+        "sha256": "7568c97a0a7882012467dc65d4540f010bc72094e3ec31d8ba1adca994c30614",
+        "bks": 59,
+        "lower_bound": 59,
+        "upper_bound": null,
+        "status": "lower-bound"
+      },
+      {
+        "id": "bhoslib-clique-frb50-frb50-23-1-clq-b",
+        "sha256": "2121af6f159e82977f2c5a7227780a1a85ca19297ec0a4f5b785795727f9c37c",
+        "bks": 50,
+        "lower_bound": null,
+        "upper_bound": null,
+        "status": "author-reported-optimum"
+      }
+    ]
+  },
+  "coloring-hard": {
+    "version": 1,
+    "problem": "graph-coloring",
+    "description": "Stress test large random graphs at three densities and a flat graph.",
+    "instances": [
+      {
+        "id": "dimacs-color-coloring-dsjc1000-dsjc1000-1-col",
+        "sha256": "fe7fc0c54929b183a0bac97f760e6116acf1cc88a21f8b98378feaa56ce774ca",
+        "bks": 20,
+        "lower_bound": 10,
+        "upper_bound": 20,
+        "status": "bounded"
+      },
+      {
+        "id": "dimacs-color-coloring-dsjc1000-dsjc1000-5-col",
+        "sha256": "17b395030fbab1e2a6564396c3a161dbb3248423953e6b462377a018b8f4bb6c",
+        "bks": 82,
+        "lower_bound": 73,
+        "upper_bound": 82,
+        "status": "bounded"
+      },
+      {
+        "id": "dimacs-color-coloring-dsjc1000-dsjc1000-9-col",
+        "sha256": "b73613d4ec2eb988ff124258ebff728a2c08e603c778c7547a15f320a79f61c6",
+        "bks": 222,
+        "lower_bound": 216,
+        "upper_bound": 222,
+        "status": "bounded"
+      },
+      {
+        "id": "dimacs-color-coloring-flat-flat1000-76-0-col-b",
+        "sha256": "e6150fcd64f37732b3d7974410ce51a19cd067f1021b295bc616b41b861a6e82",
+        "bks": 81,
+        "lower_bound": 72,
+        "upper_bound": 81,
+        "status": "bounded"
+      }
+    ]
+  },
+  "clique-open": {
+    "version": 1,
+    "problem": "maximum-clique",
+    "description": "Eight graphs with only a lower bound in the v1 catalog.",
+    "instances": [
+      {
+        "id": "color-additional-cliques-c1000-9-c1000-9-clq",
+        "sha256": "3c63c9b0f172788a96f0940cf165a6b4ff9464e9cd261ea24c1c5724d0402129",
+        "bks": 68,
+        "lower_bound": 68,
+        "upper_bound": null,
+        "status": "lower-bound"
+      },
+      {
+        "id": "color-additional-cliques-c2000-9-c2000-9-clq",
+        "sha256": "aa4b1d7df7f9c1afbf8c9f35fcf5bdfc6370fd27db5c9f3fd5409dfd0d164f16",
+        "bks": 80,
+        "lower_bound": 80,
+        "upper_bound": null,
+        "status": "lower-bound"
+      },
+      {
+        "id": "color-additional-cliques-c500-9-c500-9-clq",
+        "sha256": "333fd5b53f980fdf531c653d81fc31315cc8e0161ab6914010e869a561926cd0",
+        "bks": 57,
+        "lower_bound": 57,
+        "upper_bound": null,
+        "status": "lower-bound"
+      },
+      {
+        "id": "color-additional-cliques-gen400-gen400-p0-9-55-clq",
+        "sha256": "8f376d7c0f45e66f525a03662f6475a381302838530356567065335a2bbf6b58",
+        "bks": 55,
+        "lower_bound": 55,
+        "upper_bound": null,
+        "status": "lower-bound"
+      },
+      {
+        "id": "color-additional-cliques-gen400-gen400-p0-9-65-clq",
+        "sha256": "2c99c53bb3c124307edfe2214bfb4ffed0919324a6d75004821724aaf5140923",
+        "bks": 65,
+        "lower_bound": 65,
+        "upper_bound": null,
+        "status": "lower-bound"
+      },
+      {
+        "id": "color-additional-cliques-gen400-gen400-p0-9-75-clq",
+        "sha256": "2e1c5b67cc95b94693dbd31ef831095a55cd848fc260c1f702348c961c8f3135",
+        "bks": 75,
+        "lower_bound": 75,
+        "upper_bound": null,
+        "status": "lower-bound"
+      },
+      {
+        "id": "color-additional-cliques-keller6-keller6-clq",
+        "sha256": "7568c97a0a7882012467dc65d4540f010bc72094e3ec31d8ba1adca994c30614",
+        "bks": 59,
+        "lower_bound": 59,
+        "upper_bound": null,
+        "status": "lower-bound"
+      },
+      {
+        "id": "dimacs-ii-clique-p-hat1000-p-hat1000-3-clq-b",
+        "sha256": "df4f76d1b5abf56e2c9dbb74975907b3ead35d450319b3ac5a709588a33c62a7",
+        "bks": 68,
+        "lower_bound": 68,
+        "upper_bound": null,
+        "status": "lower-bound"
+      }
+    ]
+  },
+  "coloring-open": {
+    "version": 1,
+    "problem": "graph-coloring",
+    "description": "Close a one-color gap in the v1 catalog.",
+    "instances": [
+      {
+        "id": "dimacs-color-coloring-dsjc250-dsjc250-1-col",
+        "sha256": "9b0b7bc29f06ade94da16504079b4f8517827f5022cace2c580a0670f77eb735",
+        "bks": 8,
+        "lower_bound": 7,
+        "upper_bound": 8,
+        "status": "bounded"
+      },
+      {
+        "id": "dimacs-color-coloring-queen16-queen16-16-col",
+        "sha256": "40c2057c353c0e344949f952e0b03ac52938594fe73c272fb43f4df562be9fed",
+        "bks": 17,
+        "lower_bound": 16,
+        "upper_bound": 17,
+        "status": "bounded"
+      },
+      {
+        "id": "dimacs-color-coloring-wap07-wap07a-col",
+        "sha256": "6b16bcf925721da53f707def096d9cb12d4317b0779bb537e2ee0d2c1754ebcb",
+        "bks": 41,
+        "lower_bound": 40,
+        "upper_bound": 41,
+        "status": "bounded"
+      }
+    ]
+  },
+  "real-world": {
+    "version": 1,
+    "problem": "graph-coloring",
+    "description": "Compare character co-occurrence, scheduling and register allocation inputs.",
+    "instances": [
+      {
+        "id": "dimacs-color-coloring-anna-anna-col",
+        "sha256": "94907497db819e1375db6f20273cc582f2b6601bfa21e9bdf72b47d3533cf22a",
+        "bks": 11,
+        "lower_bound": 11,
+        "upper_bound": 11,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-david-david-col",
+        "sha256": "8a75efd18606b87cc2f9a4e0ec87f8b8ca3e237b7ecc710a1ef2f069fe212192",
+        "bks": 11,
+        "lower_bound": 11,
+        "upper_bound": 11,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-huck-huck-col",
+        "sha256": "b635483fe5da294e3f35d890969d8f8b31c818e11e2b18521c2e5546fe2eb3ba",
+        "bks": 11,
+        "lower_bound": 11,
+        "upper_bound": 11,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-jean-jean-col",
+        "sha256": "ad92a264160d87a2a55a9e1f0f41a9f584ca11c3f3ea1f6f1a7630d495e81790",
+        "bks": 10,
+        "lower_bound": 10,
+        "upper_bound": 10,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-school1-school1-col",
+        "sha256": "6e1ed2fe10d04c46cff6dd62506f2deffedce47e310400d37d3d5f7bfc20db2f",
+        "bks": 14,
+        "lower_bound": 14,
+        "upper_bound": 14,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-school1-school1-nsh-col",
+        "sha256": "1176f8ff58d903d0486125f6020c195d7c6f99494fadc57076364b6b9274f1b1",
+        "bks": 14,
+        "lower_bound": 14,
+        "upper_bound": 14,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-fpsol2-fpsol2-i-1-col",
+        "sha256": "39462d19547086d3795d18a4ce949ef96886900c9f3c6b3c5199eb0c5432b8a2",
+        "bks": 65,
+        "lower_bound": 65,
+        "upper_bound": 65,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-mulsol-mulsol-i-1-col",
+        "sha256": "dd4d55ff7926e4e207c61bebf9cdb6011cd31eead8761aed9ef64343038ca8dd",
+        "bks": 49,
+        "lower_bound": 49,
+        "upper_bound": 49,
+        "status": "proven-optimum"
+      }
+    ]
+  },
+  "teaching": {
+    "version": 1,
+    "problem": "graph-coloring",
+    "description": "Compare clique lower bounds with the number of colors needed on small graphs.",
+    "instances": [
+      {
+        "id": "dimacs-color-coloring-myciel3-myciel3-col",
+        "sha256": "45aa999c3142028995869f383e0c1936fb133bdf3b1589ad5633289a3228b2e4",
+        "bks": 4,
+        "lower_bound": 4,
+        "upper_bound": 4,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-myciel4-myciel4-col",
+        "sha256": "7eb84027ef3ba0a8337c871b4342a06d97ea4a8e31121c9e2cee946f6a49afb3",
+        "bks": 5,
+        "lower_bound": 5,
+        "upper_bound": 5,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-queen5-queen5-5-col",
+        "sha256": "d3b770332eb3897d35a7332baece51ea7bce99150bb900f49b27eff234d8cfac",
+        "bks": 5,
+        "lower_bound": 5,
+        "upper_bound": 5,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-queen6-queen6-6-col",
+        "sha256": "ab44cb3ab4c30b3b9f4b8c8afbdb87947d287af8cdb7428e0f75d17199da512c",
+        "bks": 7,
+        "lower_bound": 7,
+        "upper_bound": 7,
+        "status": "proven-optimum"
+      }
+    ]
+  },
+  "pathological": {
+    "version": 1,
+    "problem": "graph-coloring",
+    "description": "Test the weakness of clique bounds as the chromatic number grows on triangle-free graphs.",
+    "instances": [
+      {
+        "id": "dimacs-color-coloring-myciel3-myciel3-col",
+        "sha256": "45aa999c3142028995869f383e0c1936fb133bdf3b1589ad5633289a3228b2e4",
+        "bks": 4,
+        "lower_bound": 4,
+        "upper_bound": 4,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-myciel4-myciel4-col",
+        "sha256": "7eb84027ef3ba0a8337c871b4342a06d97ea4a8e31121c9e2cee946f6a49afb3",
+        "bks": 5,
+        "lower_bound": 5,
+        "upper_bound": 5,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-myciel5-myciel5-col",
+        "sha256": "ed37347e72cac98bef064bf5a39ff2881f47cb2121e3fb8bad3ac68bc175a530",
+        "bks": 6,
+        "lower_bound": 6,
+        "upper_bound": 6,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-myciel6-myciel6-col",
+        "sha256": "5bb1be3fcb0da7bada24b90fa4e1ef67a02cdbcb1aa1e69587b2a75e287f61b1",
+        "bks": 7,
+        "lower_bound": 7,
+        "upper_bound": 7,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-myciel7-myciel7-col",
+        "sha256": "8037aaba268f3da68d8278c17694db04a18dacd9fbca669660f8edb1e6010602",
+        "bks": 8,
+        "lower_bound": 8,
+        "upper_bound": 8,
+        "status": "proven-optimum"
+      }
+    ]
+  },
+  "clique-classic": {
+    "version": 1,
+    "problem": "maximum-clique",
+    "description": "Sample eight DIMACS clique families from the historical archive.",
+    "instances": [
+      {
+        "id": "dimacs-ii-clique-brock200-brock200-1-clq-b",
+        "sha256": "5262154c1f809f5bb231c004126631f995966e49436c220167989c1787e2f9ca",
+        "bks": 21,
+        "lower_bound": 21,
+        "upper_bound": 21,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-ii-clique-c-fat200-c-fat200-2-clq-b",
+        "sha256": "e84440b12a5406ee21b8841ac40ecb2165dc9c60e8b68c3acb20c079b0d4eeb8",
+        "bks": 24,
+        "lower_bound": 24,
+        "upper_bound": 24,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-ii-clique-hamming6-hamming6-4-clq-b",
+        "sha256": "5b79fca632de51be3c20a795ce5c7a63f4cb19c5f3e71ad603ae75a477153f07",
+        "bks": 4,
+        "lower_bound": 4,
+        "upper_bound": 4,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-ii-clique-johnson8-johnson8-4-4-clq-b",
+        "sha256": "13c80fd9667c962fc5612668815308907da860ff03ff58bcc2f38a1d41bcbb51",
+        "bks": 14,
+        "lower_bound": 14,
+        "upper_bound": 14,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "color-additional-cliques-keller4-keller4-clq",
+        "sha256": "9b8e4e71b3057b625ab00e748128f916ce8301bb05acc4163a9152a863feecda",
+        "bks": 11,
+        "lower_bound": 11,
+        "upper_bound": 11,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-ii-clique-mann-a9-mann-a9-clq-b",
+        "sha256": "41f02394dcaf34151951e1e0e9791733758a642094413b03717b74b8c0cdead7",
+        "bks": 16,
+        "lower_bound": 16,
+        "upper_bound": 16,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "color-additional-cliques-p-hat300-p-hat300-1-clq",
+        "sha256": "0bc25665fac1dd825fa0c0f3288c76770396b11eb761a62f4d07dd51db7af93a",
+        "bks": 8,
+        "lower_bound": 8,
+        "upper_bound": 8,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-ii-clique-san200-san200-0-9-1-clq-b",
+        "sha256": "250d86413373ef61b5d81cf15d2b732526ea4af5c99911739e706de58f5b19b8",
+        "bks": 70,
+        "lower_bound": 70,
+        "upper_bound": 70,
+        "status": "proven-optimum"
+      }
+    ]
+  },
+  "coloring-classic": {
+    "version": 1,
+    "problem": "graph-coloring",
+    "description": "Sample historical DIMACS coloring families.",
+    "instances": [
+      {
+        "id": "dimacs-color-coloring-dsjc125-dsjc125-1-col",
+        "sha256": "391a413b3eda8dc7efeedbcca75d4670c6d68e9846737941012abcb5f0782ba7",
+        "bks": 5,
+        "lower_bound": 5,
+        "upper_bound": 5,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-dsjr500-dsjr500-5-col",
+        "sha256": "6e8a78dd3df544b79c661e5298cfc0f2498541d49f12dce31138189a46793900",
+        "bks": 122,
+        "lower_bound": 122,
+        "upper_bound": 122,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-le450-le450-5a-col",
+        "sha256": "a39058fbffffa5220e7c70e64403196b0be19ec859d7d29a105738bf80785490",
+        "bks": 5,
+        "lower_bound": 5,
+        "upper_bound": 5,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-miles250-miles250-col",
+        "sha256": "7fea68199802d69dd76930b74bf13cdc4da48d1a0c781c8da06688ad6d639206",
+        "bks": 8,
+        "lower_bound": 8,
+        "upper_bound": 8,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-mulsol-mulsol-i-1-col",
+        "sha256": "dd4d55ff7926e4e207c61bebf9cdb6011cd31eead8761aed9ef64343038ca8dd",
+        "bks": 49,
+        "lower_bound": 49,
+        "upper_bound": 49,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-myciel5-myciel5-col",
+        "sha256": "ed37347e72cac98bef064bf5a39ff2881f47cb2121e3fb8bad3ac68bc175a530",
+        "bks": 6,
+        "lower_bound": 6,
+        "upper_bound": 6,
+        "status": "proven-optimum"
+      },
+      {
+        "id": "dimacs-color-coloring-queen8-queen8-8-col",
+        "sha256": "1579f7e1cf2d5ab7a0bdd1682a4dad3131084dca54c4690547383dbf44731948",
+        "bks": 9,
+        "lower_bound": 9,
+        "upper_bound": 9,
+        "status": "proven-optimum"
+      }
+    ]
+  }
+}

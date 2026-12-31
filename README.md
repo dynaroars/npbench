@@ -8,6 +8,19 @@ NP-hard graph/combinatorial optimization problems.
 
 [Search the public catalog](https://npbench.roars.dev/) or [browse the original collections](legacy.html).
 
+## Run an experiment
+
+Choose one of [15 versioned suites](docs/suites.md) or export a selection from the search page.
+The following commands run a greedy baseline on two graphs and produce a LaTeX table.
+
+```sh
+./bin/npbench suites
+./bin/npbench run --suite clique-tiny --seeds 5 --out trials.csv
+./bin/npbench report trials.csv --format latex
+```
+
+See [external solvers](docs/experiments.md), [checked assignments and family-disjoint splits](docs/graph-resources.md), [baseline coverage](docs/coverage.md) and the [disputed crd300 result](docs/suites.md#crd300).
+
 ## What this is
 
 NPBench preserves and indexes benchmark instances for problems including:
@@ -92,6 +105,7 @@ python3 scripts/scrape_legacy_org.py
 python3 scripts/graph_identity.py
 python3 scripts/build_catalog.py
 python3 scripts/compare_results.py
+python3 scripts/graph_resources.py
 python3 scripts/build_search_index.py
 python3 scripts/build_pages.py
 python3 scripts/build_api.py
@@ -144,7 +158,11 @@ cp ../../vietprofs/src/roars-ui.css search/assets/vietprofs/
 
 ## Search and permalink pages
 
-Edit `scripts/search.html` and run `python3 scripts/build_pages.py` to rebuild both homepages, the static directories, the sitemap and crawler instructions.
+Use [Suites](search/suites/index.html) to choose inputs, [Results](search/coverage/index.html) to find checked solutions and [Open bounds](search/gaps/index.html) to find gaps.
+[Experiments](search/experiments/index.html) walks through a first run, and [Graphs](search/graphs/index.html) links to graph filters and machine learning splits.
+
+Edit `scripts/search.html` for the search form and `scripts/mast.html` for the shared navigation.
+Run `python3 scripts/build_pages.py` to rebuild the homepages, topic pages, directories, sitemap and crawler instructions.
 
 The site has one page per problem and collection, with at most 100 published HTML pages.
 Each collection groups its instances and uses URL fragments to link to individual results.
