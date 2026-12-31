@@ -123,14 +123,6 @@
         ]
       },
       {
-        "doi": "10.5281/zenodo.24740237",
-        "title": "Independently Checkable SAT and UNSAT Certificates for 24 Graph Coloring Benchmarks",
-        "registered": "2026-12-02",
-        "topics": [
-          "Graph coloring"
-        ]
-      },
-      {
         "doi": "10.5281/zenodo.24672800",
         "title": "Data Repository for \"GraphSpec: Whole-Chip Hamiltonian Spectroscopy by Graph Coloring\"",
         "registered": "2026-11-30",
@@ -326,14 +318,6 @@
         "doi": "10.5281/zenodo.21865116",
         "title": "Benchmark instances and experimental results for the Colored Knapsack Problem (ColKP)",
         "registered": "2026-08-10",
-        "topics": [
-          "0–1 knapsack"
-        ]
-      },
-      {
-        "doi": "10.5281/zenodo.21681014",
-        "title": "Data supporting: A Cluster-Guided Screening Framework for Prioritizing Natural Product Candidates Against HIV-1 from the KNApSAcK Database",
-        "registered": "2026-07-31",
         "topics": [
           "0–1 knapsack"
         ]
@@ -613,14 +597,6 @@
         "registered": "2026-12-14",
         "topics": [
           "Max-Cut"
-        ]
-      },
-      {
-        "doi": "10.1590/0101-7438.2026.046.00305281",
-        "title": "SAT ENCODINGS FOR BANDWIDTH COLORING: A SYSTEMATIC DESIGN STUDY",
-        "registered": "2026-12-14",
-        "topics": [
-          "Bandwidth coloring"
         ]
       },
       {
@@ -1445,14 +1421,6 @@
         "registered": "2026-10-23",
         "topics": [
           "Minimum dominating set"
-        ]
-      },
-      {
-        "doi": "10.17223/20710410/73/7",
-        "title": "Generic analysis of the knapsack problem in the Chor - Rivest cryptosystem",
-        "registered": "2026-10-23",
-        "topics": [
-          "0–1 knapsack"
         ]
       },
       {
