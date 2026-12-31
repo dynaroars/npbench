@@ -1,0 +1,1717 @@
+{
+  "DataCite": {
+    "checked": "2026-12-31",
+    "items": [
+      {
+        "doi": "10.6084/m9.figshare.35519035.v1",
+        "title": "Exact Statevector QAOA vs. Classical MaxCut Benchmark Dataset (v1.0.0): True 2^n Complex-Amplitude Simulation across 4–8 Qubits",
+        "registered": "2026-12-30",
+        "topics": [
+          "Max-Cut"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.25568902",
+        "title": "MEC-Inspired Conflict Graphs for Minimum-Conflict Graph Coloring",
+        "registered": "2026-12-24",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.25534487",
+        "title": "Proven Global Optimum (24,381) for the Multi-Dimensional Knapsack Problem (MKP) Chu and Beasley Instance mknapcb1-1 via The Annet Standard (TM)",
+        "registered": "2026-12-22",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.25511170",
+        "title": "Proving optimality on the open Jooken knapsack instances: paper, packings, Lean 4 certificates and solver",
+        "registered": "2026-12-22",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.6084/m9.figshare.35443660.v1",
+        "title": "FaDA-JOGO-D-26-00673_Code and numerical records for “Certified factor-space algorithms for factor-structured binary quadratic knapsack”",
+        "registered": "2026-12-20",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.25403987",
+        "title": "Liucolor_4: 116 Graph Coloring Instances Solved to Proven Optimality (DIMACS-137 / ZM030)",
+        "registered": "2026-12-19",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.6084/m9.figshare.35355664.v1",
+        "title": "Dataset and code for \"Neutral-atom graph programming for combinatorial optimization problems: from hardware-native maximum independent set to Sudoku\"",
+        "registered": "2026-12-18",
+        "topics": [
+          "Maximum independent set"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.25371245",
+        "title": "Reproducibility Archive for \"The value of long prefixes in connected local search for signed Max-Cut\"",
+        "registered": "2026-12-18",
+        "topics": [
+          "Max-Cut"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.25254366",
+        "title": "Zero-Dependency Lean 4 Formalization of Constructive (Δ + 1)-Graph Coloring and Pigeonhole Color Selection (M269)",
+        "registered": "2026-12-15",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.25204360",
+        "title": "S1N: certified improvements on public benchmarks (Max-Cut MQLib, Heilbronn disk, no-five-on-a-sphere) — December 2026, version 3",
+        "registered": "2026-12-14",
+        "topics": [
+          "Max-Cut"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.25192779",
+        "title": "S1N: certified improvements on public benchmarks (Max-Cut MQLib, Heilbronn disk, no-five-on-a-sphere) — December 2026, version 2",
+        "registered": "2026-12-14",
+        "topics": [
+          "Max-Cut"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.25175883",
+        "title": "S1N: certified improvements on public benchmarks (Max-Cut MQLib, Heilbronn disk, no-five-on-a-sphere) — December 2026",
+        "registered": "2026-12-14",
+        "topics": [
+          "Max-Cut"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24996938",
+        "title": "Tree-Reweighted Neural Cavity Belief Propagation with Caro–Wei Adaptive Decimation for Maximum Independent Set",
+        "registered": "2026-12-09",
+        "topics": [
+          "Maximum independent set"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24890694",
+        "title": "Solved or Remembered? A Twin-Instance Benchmark of 52 Reasoning Language Models on the Traveling Salesman Problem with Certified Optima — code, data and results",
+        "registered": "2026-12-06",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24740237",
+        "title": "Independently Checkable SAT and UNSAT Certificates for 24 Graph Coloring Benchmarks",
+        "registered": "2026-12-02",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24672800",
+        "title": "Data Repository for \"GraphSpec: Whole-Chip Hamiltonian Spectroscopy by Graph Coloring\"",
+        "registered": "2026-11-30",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24664711",
+        "title": "Dataset for the manuscript titled \"Benchmarking Two Analog Quantum Computer Modalities with Quantum Annealing of Maximum Independent Set Problems\"",
+        "registered": "2026-11-30",
+        "topics": [
+          "Maximum independent set"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24572869",
+        "title": "Reads and classical repair outcomes for the edge-encoded QUBO of the travelling salesman problem: classical and quantum-inspired samplers with matched random controls",
+        "registered": "2026-11-27",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.48623/aperta.228302",
+        "title": "Correlated Instances for Multiobjective Assignment and Knapsack Problems",
+        "registered": "2026-11-27",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24362119",
+        "title": "Typical-case Hamming travelling salesman: code and data",
+        "registered": "2026-11-19",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24237628",
+        "title": "Measurement data and analysis code: maximum independent set under a penalty objective on quantum annealers and gate-model processors",
+        "registered": "2026-11-15",
+        "topics": [
+          "Maximum independent set"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24235997",
+        "title": "New instances of the knapsack problem with forfeit sets: KPFS-L, bridge programs and cluster maintenance windows",
+        "registered": "2026-11-15",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24079948",
+        "title": "G63 Max-Cut: a publicly verifiable solution of 27,050",
+        "registered": "2026-11-09",
+        "topics": [
+          "Max-Cut"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23875664",
+        "title": "Learned edge rankings as advice for local search on the Traveling Salesman Problem in minor-free graphs, with a worst-case fallback",
+        "registered": "2026-11-02",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.6084/m9.figshare.34874586.v1",
+        "title": "Unweighted Graph Instances for Maximum Independent Set Experiments (16–22 Vertices)",
+        "registered": "2026-10-31",
+        "topics": [
+          "Maximum independent set"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23794130",
+        "title": "The parallel drone scheduling traveling salesman problem with lockers",
+        "registered": "2026-10-31",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23806648",
+        "title": "Benchmark instances and results for the 0–1 Compartmentalized Knapsack Problem",
+        "registered": "2026-10-30",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23728293",
+        "title": "kweighted dominating set",
+        "registered": "2026-10-28",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23630629",
+        "title": "Scaling-Guided Parameter Setting for Digitized Counterdiabatic QAOA: A Formula-Based Approach to Weighted MaxCut",
+        "registered": "2026-10-25",
+        "topics": [
+          "Max-Cut"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23325516",
+        "title": "QKPCG-L: large instances of the quadratic knapsack problem with conflict graphs",
+        "registered": "2026-10-12",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23242052",
+        "title": "Experimental results for SW-HGA: A Hybrid Genetic Algorithm for Traveling Salesman Problems with Profits",
+        "registered": "2026-10-08",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23051334",
+        "title": "Dataset for k weighted dominating set problem",
+        "registered": "2026-09-30",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23022700",
+        "title": "Benchmark instances for the Multidimensional Multiple-Choice Knapsack Problem with Forfeit Sets",
+        "registered": "2026-09-28",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.17632/bh8chp3d95.1",
+        "title": "The two-stage stochastic quadratic knapsack problem instances",
+        "registered": "2026-09-22",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.22877539",
+        "title": "Travelling Salesman Problem",
+        "registered": "2026-09-21",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.22277500",
+        "title": "Graphs for the Vertex- and Edge-Weighted Dominating Set Problem",
+        "registered": "2026-09-03",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21976185",
+        "title": "0/1 Knapsack Benchmark Dataset",
+        "registered": "2026-08-17",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21926942",
+        "title": "Raw benchmark data for Scalable Quantum Walk-Based Heuristics for the Minimum Vertex Cover Problem",
+        "registered": "2026-08-14",
+        "topics": [
+          "Minimum vertex cover"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21865116",
+        "title": "Benchmark instances and experimental results for the Colored Knapsack Problem (ColKP)",
+        "registered": "2026-08-10",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21681014",
+        "title": "Data supporting: A Cluster-Guided Screening Framework for Prioritizing Natural Product Candidates Against HIV-1 from the KNApSAcK Database",
+        "registered": "2026-07-31",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.17632/8vthb8kpgz.1",
+        "title": "Traveling Salesman Problem with Job-times (TSPJ) Benchmark Instances based on TSPLIB",
+        "registered": "2026-07-27",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21129691",
+        "title": "Graphs for the Total Distance Dominating Set Problem",
+        "registered": "2026-07-02",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21107049",
+        "title": "Benchmark Instances and Per-Instance Results for the Hybrid Lagrangian-Decomposition Algorithm on Large-Scale Selective Multiple-Choice Knapsack Problems",
+        "registered": "2026-07-01",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.20776307",
+        "title": "Graphs for the Twin Dominating Set Problem",
+        "registered": "2026-06-20",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      }
+    ]
+  },
+  "Crossref": {
+    "checked": "2026-12-31",
+    "items": [
+      {
+        "doi": "10.68813/ctc.2026.158385",
+        "title": "Quantum Knapsack: Optimizing Resource Allocation with QAOA",
+        "registered": "2026-12-30",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1109/sccc71927.2026.11845474",
+        "title": "Geometric Instance Spaces and Algorithmic Signatures for the Multidimensional Knapsack Problem",
+        "registered": "2026-12-30",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1109/sccc71927.2026.11845323",
+        "title": "A Geometric Analysis of Globally Optimal Solutions to the Multidimensional Knapsack Problem",
+        "registered": "2026-12-30",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1109/sccc71927.2026.11845280",
+        "title": "Backbone-Based Predict and Search in Combinatorial Optimization: An Application to 0-1 Knapsack",
+        "registered": "2026-12-30",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.4310/joc.261230060546",
+        "title": "Clustered graph coloring and layered treewidth",
+        "registered": "2026-12-29",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.3390/computation0004703014",
+        "title": "Final Tabu Refinement Improves Mean Cut Quality in Simulated Quantum Annealing for the Weighted Max-Cut Problem",
+        "registered": "2026-12-29",
+        "topics": [
+          "Max-Cut"
+        ]
+      },
+      {
+        "doi": "10.20944/preprints202612.2513.v2",
+        "title": "Geometric Decomposition and Exact Labeling for the Carrier–Vehicle Traveling Salesman Problem",
+        "registered": "2026-12-29",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.1145/3828162.3873928",
+        "title": "Awake Complexity in Minimum Dominating Set Problem",
+        "registered": "2026-12-29",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.1109/ai2a72259.2026.11858689",
+        "title": "Depth Local Search with Crossover Restart for the Weighted Vertex Coloring Problem",
+        "registered": "2026-12-29",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.1002/qute.70593",
+        "title": "Cost of Penalty‐Encoded Maximum Independent set on Quantum Hardware",
+        "registered": "2026-12-29",
+        "topics": [
+          "Maximum independent set"
+        ]
+      },
+      {
+        "doi": "10.20944/preprints202612.2790.v1",
+        "title": "Dynamic Normalized Constraint Aggregation and Cardinality-Based Completion for the 0–1 Multidimensional Knapsack Problem",
+        "registered": "2026-12-28",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.2139/ssrn.7823958",
+        "title": "A Parallel Graph Coloring Algorithm with Applications in Machine Learning",
+        "registered": "2026-12-25",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.2139/ssrn.7820858",
+        "title": "When Supply Chain Partners Differ in Quantum Capability: A Stackelberg Knapsack Game",
+        "registered": "2026-12-25",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.55730/1300-0098.2631",
+        "title": "The Construction of Maximum Independent Set of Matrices via Clifford Algebras",
+        "registered": "2026-12-22",
+        "topics": [
+          "Maximum independent set"
+        ]
+      },
+      {
+        "doi": "10.33979/2072-8964-2026-25-5-5-14",
+        "title": "STUDYING THE PERFORMANCE OF DIFFERENT NEURAL NETWORK ARCHITECTURES IN SOLVING A QUADRATIC KNAPSACK PROBLEM WITH MULTIPLE KNAPSACK CONSTRAINTS",
+        "registered": "2026-12-22",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.3390/computation0004719980",
+        "title": "LLM-Aided Heuristics for the Graph Coloring Problem",
+        "registered": "2026-12-22",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.1038/s42256-026-01360-3",
+        "title": "Physics-inspired neural networks enable efficient graph colouring",
+        "registered": "2026-12-22",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.1109/tcsii.2026.3766589",
+        "title": "A Graph-Native CMOS Solver for the Maximum Independent Set Problem",
+        "registered": "2026-12-21",
+        "topics": [
+          "Maximum independent set"
+        ]
+      },
+      {
+        "doi": "10.1109/meet71461.2026.11824635",
+        "title": "Multi-Agent Proximal Policy Optimization Method for the Multi-Traveling Salesman Problem",
+        "registered": "2026-12-17",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.1109/netcrypt70801.2026.11822299",
+        "title": "Risk-Constrained Traveling Salesman Problem using Ant Colony Optimization",
+        "registered": "2026-12-16",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.1016/j.cor.2026.107773",
+        "title": "Two variants of the Covering Salesman Problem with Nodes and Segments for solving the Close-Enough Traveling Salesman Problem",
+        "registered": "2026-12-16",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.1007/s11128-026-05428-2",
+        "title": "Optimizing qubit mapping via spectral embeddings of problem graphs for QAOA Max-Cut circuit",
+        "registered": "2026-12-16",
+        "topics": [
+          "Max-Cut"
+        ]
+      },
+      {
+        "doi": "10.1007/978-981-96-8165-5_22-1",
+        "title": "Traveling Salesman Problem (TSP)",
+        "registered": "2026-12-16",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.1002/qute.70576",
+        "title": "Scalable Quantum Walk‐Based Heuristics for the Minimum Vertex Cover Problem",
+        "registered": "2026-12-16",
+        "topics": [
+          "Minimum vertex cover"
+        ]
+      },
+      {
+        "doi": "10.21872/annual2026_17358",
+        "title": "Reinforcement Learning–Guided Simulated Annealing for the Traveling Salesman Problem",
+        "registered": "2026-12-15",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.2139/ssrn.7790438",
+        "title": "Stochastic Submodular Knapsack with Arbitrary Cost-Performance Dependence",
+        "registered": "2026-12-15",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1109/icai71882.2026.11821607",
+        "title": "A Hybrid Knapsack and Timed-Automata Approach to Energy-Constrained Operation Scheduling",
+        "registered": "2026-12-15",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1007/s10898-026-01663-0",
+        "title": "Improved approximation guarantees for lower-bounded k-median and knapsack median",
+        "registered": "2026-12-15",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.83842/treenutcas.a001529",
+        "title": "The Held-Karp Bound and Lagrangian Duality for the Traveling Salesman",
+        "registered": "2026-12-14",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.83842/floricultucutflo.a001533",
+        "title": "Semidefinite Relaxations of Max-Cut and the Lasserre Hierarchy",
+        "registered": "2026-12-14",
+        "topics": [
+          "Max-Cut"
+        ]
+      },
+      {
+        "doi": "10.1590/0101-7438.2026.046.00305281",
+        "title": "SAT ENCODINGS FOR BANDWIDTH COLORING: A SYSTEMATIC DESIGN STUDY",
+        "registered": "2026-12-14",
+        "topics": [
+          "Bandwidth coloring"
+        ]
+      },
+      {
+        "doi": "10.5269/bspm.82780",
+        "title": "An Improved Algebraic Particle Swarm Optimization for Traveling Salesman problem",
+        "registered": "2026-12-13",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.1016/j.tcs.2026.116359",
+        "title": "Hardness of pre-assignment problem for unique minimum vertex cover on cubic planar graphs",
+        "registered": "2026-12-13",
+        "topics": [
+          "Minimum vertex cover"
+        ]
+      },
+      {
+        "doi": "10.20858/sjsutst.2026.133.8",
+        "title": "A COMPARATIVE ANALYSIS OF HEURISTIC STRATEGIES FOR THE TRAVELLING SALESMAN PROBLEM",
+        "registered": "2026-12-12",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.56557/ajpam/2026/v8i1321",
+        "title": "A Novel Comparative Analysis of Graph Labelling and Graph Coloring with Structural and Algorithmic Perspectives",
+        "registered": "2026-12-11",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.29303/griya.v6i4.1516",
+        "title": "Optimasi Muatan Distribusi Barang Menggunakan Integer Programming: Konsep dan Formulasi Knapsack Problem",
+        "registered": "2026-12-11",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1016/j.ejor.2026.12.004",
+        "title": "On valid inequalities for cardinality constrained knapsack problems",
+        "registered": "2026-12-11",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1007/s43926-026-00538-w",
+        "title": "Application of IoT with minimum vertex cover in web based smart eco toilet system and set up its location",
+        "registered": "2026-12-11",
+        "topics": [
+          "Minimum vertex cover"
+        ]
+      },
+      {
+        "doi": "10.53070/bbd.2081965",
+        "title": "An Innovative Approach for Perfect Dominating Set Problem",
+        "registered": "2026-12-10",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.64898/2026.12.07.772061",
+        "title": "Higher-Order Graph Representation and Graph-Colouring-Based Sparse Stiffness Reconstruction for a Dragonfly-Inspired Architected Wing Lattice",
+        "registered": "2026-12-09",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.1007/978-3-032-30140-6_4",
+        "title": "Random-Based Insertion Heuristics for Solving Travelling Salesman Problems",
+        "registered": "2026-12-09",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.29327/9786527230427-1.1644912",
+        "title": "Frequency Assignment in Mobile Networks via the Bandwidth Coloring Problem: A Hybrid Quantum–Classical Approach",
+        "registered": "2026-12-07",
+        "topics": [
+          "Bandwidth coloring"
+        ]
+      },
+      {
+        "doi": "10.29327/9786527230427-1.1644734",
+        "title": "Quantum-inspired evolutionary algorithms for QAOA parameter optimization: a Max-Cut benchmark",
+        "registered": "2026-12-07",
+        "topics": [
+          "Max-Cut"
+        ]
+      },
+      {
+        "doi": "10.29327/9786527230427-1.1584975",
+        "title": "Scalable Quantum Walk-Based Heuristics for the Minimum Vertex Cover Problem",
+        "registered": "2026-12-07",
+        "topics": [
+          "Minimum vertex cover"
+        ]
+      },
+      {
+        "doi": "10.29327/9786527230427-1.1552008",
+        "title": "Exploring Hamming-Weight Preserving Ansätze in VQE for the Traveling Salesman Problem",
+        "registered": "2026-12-07",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.21203/rs.3.rs-11977788/v1",
+        "title": "A Hybrid Quantum Column Generation Solver for Large-Scale Maximum Independent Set Problems",
+        "registered": "2026-12-07",
+        "topics": [
+          "Maximum independent set"
+        ]
+      },
+      {
+        "doi": "10.1109/icacte71042.2026.11809501",
+        "title": "Improved Zebra Optimization Algorithm for Solving the Traveling Salesman Problem",
+        "registered": "2026-12-07",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.70594/brain/7.3/9",
+        "title": "An Efficient Combined Meta-Heuristic Algorithm for Solving the Traveling Salesman Problem",
+        "registered": "2026-12-05",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.5269/bspm.81878",
+        "title": "Solving the Minimum Dominating set Problem using an Apiary Organizational–based Optimization Algorithm",
+        "registered": "2026-12-04",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.1109/dcis71832.2026.11813402",
+        "title": "FPGA Implementation of an Oscillator-Based Ising Machine for Solving Large MAX-CUT Problems",
+        "registered": "2026-12-03",
+        "topics": [
+          "Max-Cut"
+        ]
+      },
+      {
+        "doi": "10.1016/j.cor.2026.107755",
+        "title": "A connectivity-aware local search with frequency-adaptive memory-guided escape for the minimum 2-fold connected dominating set problem",
+        "registered": "2026-12-03",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.5815/ijisa.2026.06.01",
+        "title": "Q-learning-driven Binary Coati Optimization for the Multidimensional Knapsack Problem",
+        "registered": "2026-12-02",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.21597/jist.1977757",
+        "title": "Robustness of Distributed Greedy Dominating Set Algorithms Under Structural Perturbations",
+        "registered": "2026-12-02",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.1145/3859255.3859268",
+        "title": "An Ising-Inspired Approach to Scalable Knapsack Optimization with Global Search and Local Refinement",
+        "registered": "2026-12-01",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1109/cymaen69506.2026.11798527",
+        "title": "An Improved Greedy Heuristic for the Weighted Positive Influence Dominating Set Problem in Social Networks",
+        "registered": "2026-12-01",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.1007/s10878-026-01501-9",
+        "title": "Exact approaches for the minimum partial dominating set problem",
+        "registered": "2026-11-28",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.1007/s10878-026-01473-w",
+        "title": "Parity-constrained knapsack center problem",
+        "registered": "2026-11-28",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1007/978-3-032-45505-5_11",
+        "title": "Solving the Max-Cut Problem Using a Single Qubit",
+        "registered": "2026-11-28",
+        "topics": [
+          "Max-Cut"
+        ]
+      },
+      {
+        "doi": "10.54097/h9gdem11",
+        "title": "Phase-Stratified Maximum Independent Set for Periodic Spectrum Capacity Extension",
+        "registered": "2026-11-27",
+        "topics": [
+          "Maximum independent set"
+        ]
+      },
+      {
+        "doi": "10.17654/73741141",
+        "title": "ROBUST OPTIMIZATION MODELS FOR THE TRAVELING SALESMAN PROBLEM UNDER TRAVEL TIME UNCERTAINTY",
+        "registered": "2026-11-27",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.1016/j.isci.2026.118185",
+        "title": "Two phase hybrid quantum kernel clustering and knapsack repair for capacitated vehicle routing",
+        "registered": "2026-11-27",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.59254/sbpo-2026-232717",
+        "title": "Noise-Directed Adaptive Remapping Applied to the Maximum Independent Set",
+        "registered": "2026-11-26",
+        "topics": [
+          "Maximum independent set"
+        ]
+      },
+      {
+        "doi": "10.59254/sbpo-2026-232479",
+        "title": "A probabilistic discrete differential evolution for the flying sidekick traveling salesman problem",
+        "registered": "2026-11-26",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.59254/sbpo-2026-232424",
+        "title": "Genetic Algorithms for Harmonious Graph Coloring",
+        "registered": "2026-11-26",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.59254/sbpo-2026-232176",
+        "title": "Parallel Random-Key Optimization for the Parallel Drone Scheduling Traveling Salesman Problem",
+        "registered": "2026-11-26",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.1007/978-981-92-8113-8_14",
+        "title": "Timestep-Conditioned Denoising Model for the Traveling Salesman Problem",
+        "registered": "2026-11-26",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.1922/comdem.v4i1.19270",
+        "title": "An Algorithmic Study of Graph Colouring for Resource Allocation in Distributed Systems",
+        "registered": "2026-11-25",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.12677/aam.2026.1511449",
+        "title": "Using Induction to Give a Minimum Secure Dominating Set of a Class of Cograph",
+        "registered": "2026-11-25",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.1016/j.dam.2026.11.040",
+        "title": "Distributed total-dominating set approximations in the vertex-weighted graphs",
+        "registered": "2026-11-25",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.1007/s12065-026-01281-5",
+        "title": "An effective hyper-heuristic for the single-depot multiple traveling salesman problems",
+        "registered": "2026-11-24",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.58532/nbennurfpmv6s2b1p1c6",
+        "title": "ANT COLONY OPTIMIZATION FOR TRAVELING SALESMAN PROBLEM BASED ON PARAMETERS OPTIMIZATION",
+        "registered": "2026-11-23",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.3390/biomimetics11110848",
+        "title": "Are Binarization Hierarchies Transferable Across Binary Problems? Evidence from the 0–1 Knapsack Problem",
+        "registered": "2026-11-23",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.24002/prosidingkonstelasi.v3i2.16015",
+        "title": "Pengembangan Chatbot Akademik Hybrid Menggunakan Algoritma Greedy Knapsack Dan Gemini API",
+        "registered": "2026-11-23",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1109/iros61738.2026.11776858",
+        "title": "Pareto Front Approximation for the Biobjective Steiner Traveling Salesman Problem",
+        "registered": "2026-11-23",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.1109/icmt70948.2026.11792894",
+        "title": "Uncertainty-Aware 3D Travelling Salesman Formulation for UAV Coverage Path Planning",
+        "registered": "2026-11-23",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.1109/iceca70594.2026.11790268",
+        "title": "Quantum Approximate Optimisation Algorithm for Max-Cut on Real-World Benchmark Graphs",
+        "registered": "2026-11-23",
+        "topics": [
+          "Max-Cut"
+        ]
+      },
+      {
+        "doi": "10.20944/preprints202606.0620.v5",
+        "title": "The Siriaisa Algorithm for Minimum Independent Dominating Set",
+        "registered": "2026-11-20",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.20944/preprints202605.2000.v9",
+        "title": "An Approximate Solution to the Minimum Vertex Cover Problem: The Salvador Algorithm",
+        "registered": "2026-11-20",
+        "topics": [
+          "Minimum vertex cover"
+        ]
+      },
+      {
+        "doi": "10.1287/opre.2026.2633",
+        "title": "A Continuous-Knapsack-Based Framework for Constrained Static Assortment Optimization",
+        "registered": "2026-11-20",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1111/itor.70302",
+        "title": "The colored knapsack problem: structural properties and exact algorithms",
+        "registered": "2026-11-18",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.30880/ekst.2026.06.01.055",
+        "title": "Comparative Study of Graph Colouring and Simulated Annealing for Examination Timetabling at UTHM Pagoh",
+        "registered": "2026-11-17",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.30880/ekst.2026.06.01.039",
+        "title": "Graph Colouring Technique for Timetable Scheduling in UTHM",
+        "registered": "2026-11-17",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.1016/j.tcs.2026.116321",
+        "title": "Knapsack with vertex cover, set cover, and hitting set",
+        "registered": "2026-11-17",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1007/s12555-026-00210-7",
+        "title": "A Construction of Connected Dominating Set with Predetermined Nodes",
+        "registered": "2026-11-17",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.1007/978-3-032-28532-4_33",
+        "title": "Variable Neighbourhood Search for Edge Dynamic Graph Coloring Problem",
+        "registered": "2026-11-16",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.2139/ssrn.7684721",
+        "title": "Fine-Tuning a Knapsack Allocation With Proximal Policy Optimisation for ERCOT Virtual Bidding",
+        "registered": "2026-11-13",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1109/icsit70359.2026.11765539",
+        "title": "Graph-Coloring-Based Edge Orchestration for Real-Time Smart City Applications",
+        "registered": "2026-11-13",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.47974/jdmsc-3025",
+        "title": "Dominating sets in hierarchical sensor networks",
+        "registered": "2026-11-12",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.21203/rs.3.rs-11381361/v1",
+        "title": "A Combinatorial Decomposition of Knapsack Cones",
+        "registered": "2026-11-12",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1145/3830454.3846813",
+        "title": "FHEMIST: A Maximum Independent Set Technique for Efficient Bootstrapping Reductions in FHE Evaluations",
+        "registered": "2026-11-12",
+        "topics": [
+          "Maximum independent set"
+        ]
+      },
+      {
+        "doi": "10.1142/s0129054126490109",
+        "title": "Fractional Knapsack Problem with a Concave Penalized Objective Function and Position-Dependent Item Weights (Profits)",
+        "registered": "2026-11-12",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1109/tiv.2026.3752836",
+        "title": "Quantum-Accelerated Electric Vehicle Charging Scheduling with Graph Coloring",
+        "registered": "2026-11-12",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.1007/978-3-032-43964-2_21",
+        "title": "Complexity of Stability Related Decision Problems of Traveling Salesman Games",
+        "registered": "2026-11-12",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.1142/s0217595926500478",
+        "title": "Two-Machine Flow Shop and Open Shop Scheduling Problems under a Knapsack Constraint",
+        "registered": "2026-11-11",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1007/s44227-026-00131-1",
+        "title": "Minimum Vertex Cover on Near-Term Quantum Hardware: A Benchmarking Study",
+        "registered": "2026-11-11",
+        "topics": [
+          "Minimum vertex cover"
+        ]
+      },
+      {
+        "doi": "10.1007/s10878-026-01499-0",
+        "title": "Approximate maximin share fair allocation under dominating set constraints",
+        "registered": "2026-11-11",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.3390/bdcc10110383",
+        "title": "CLIO: A Search-Guided Graph Neural Framework for Maximum Independent Set",
+        "registered": "2026-11-10",
+        "topics": [
+          "Maximum independent set"
+        ]
+      },
+      {
+        "doi": "10.17762/jidmis.v3.3233",
+        "title": "A Hybrid Welsh-Powell-Tabu Search Approach for Efficient Graph Coloring",
+        "registered": "2026-11-10",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.5614/ejgta.2026.14.2.7",
+        "title": "On locating-dominating set of subgraph-amalgamation graphs",
+        "registered": "2026-11-08",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.37394/23207.2026.23.154",
+        "title": "Applying Self-Organizing Kohonen Maps to the Traveling Salesman Problem",
+        "registered": "2026-11-06",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.21839/lsdjmr.2025.v4.247",
+        "title": "Dominating Set for some Particular Graphs",
+        "registered": "2026-11-06",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.21839/lsdjmr.2025.v4.243",
+        "title": "Applications of Graph Coloring",
+        "registered": "2026-11-06",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.1109/worldsuas70880.2026.11766836",
+        "title": "Application of Artificial Intelligence Techniques in Fuzzy Graph Coloring Optimization",
+        "registered": "2026-11-06",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.1007/978-3-032-26298-1_57",
+        "title": "Ising Model-Based P-Bit Solver for the Max-Cut Problem with FPGA Implementation",
+        "registered": "2026-11-06",
+        "topics": [
+          "Max-Cut"
+        ]
+      },
+      {
+        "doi": "10.1007/978-3-032-23010-2_42",
+        "title": "Hybrid Consensus ADMM for Multi-robot Task Allocation via a Minimum Dominating Set",
+        "registered": "2026-11-06",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.64191/zr2510310105",
+        "title": "Variable Neighborhood Search for Different Variants of Traveling Salesman Problem",
+        "registered": "2026-11-05",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.1016/j.dam.2026.10.027",
+        "title": "Vertex-colouring of some 3-chromatic circulant graphs Cn(a,b,c) where 3|gcd(n,a)",
+        "registered": "2026-11-05",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.1007/s00186-026-00947-1",
+        "title": "Greedy algorithms with imprecise oracles for submodular knapsack problems",
+        "registered": "2026-11-05",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.23960/komputasi.v3i2.1138",
+        "title": "Performance evaluation of Genetic Algorithm (GA) with Repairing Strategy on Knapsack Problem",
+        "registered": "2026-11-04",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1093/logcom/exag063",
+        "title": "An advanced computational model for symmetric traveling salesman problem",
+        "registered": "2026-11-04",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.1007/978-3-032-43200-1_16",
+        "title": "Neutrosophic Octagonal Fuzzy Travelling Salesman Problem: Integrating TRIZ for Contradiction-Driven Uncertainty Modelling",
+        "registered": "2026-11-04",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.58873/sict.v5i1.45",
+        "title": "Attention Mechanisms in Physics-Inspired Graph Neural Networks for the Max-Cut Problem",
+        "registered": "2026-11-03",
+        "topics": [
+          "Max-Cut"
+        ]
+      },
+      {
+        "doi": "10.1145/3799682.3840937",
+        "title": "Anytime-Budget Embedding Allocation for DLRMs via Continuous-Capacity Multiple-Choice Knapsack",
+        "registered": "2026-11-03",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.25209/2079-3316-2026-17-4-137-158",
+        "title": "Approximate and exact algorithms for the multiple traveling salesman problem",
+        "registered": "2026-11-02",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.20944/preprints202607.0636.v4",
+        "title": "The Esperanza Algorithm for Maximum Independent Set",
+        "registered": "2026-11-02",
+        "topics": [
+          "Maximum independent set"
+        ]
+      },
+      {
+        "doi": "10.1016/j.trc.2026.106103",
+        "title": "The parallel drone scheduling traveling salesman problem with lockers",
+        "registered": "2026-11-02",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.1016/j.procs.2026.09.100",
+        "title": "Drink-Making Heuristics Framework for Knapsack-Like Problems of Resource Allocation",
+        "registered": "2026-11-02",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1016/j.asoc.2026.116776",
+        "title": "Improving the genetic algorithm for solving the multi-knapsack time-bomb problem",
+        "registered": "2026-10-31",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1007/s10589-026-00853-6",
+        "title": "Solving 0–1 integer programs with unknown knapsack constraints using membership oracles",
+        "registered": "2026-10-31",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1109/ubmk71847.2026.11745322",
+        "title": "Projection-Based Subnode Planning for the Truck–Drone Traveling Salesman Problem",
+        "registered": "2026-10-30",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.1080/0305215x.2026.2703597",
+        "title": "A local search algorithm based on non-dominated sorting for the minimum weight minimum connected dominating set problem",
+        "registered": "2026-10-30",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.7494/opmath.2005.25.2.345",
+        "title": "Independent set dominating sets in bipartite graphs",
+        "registered": "2026-10-28",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.7494/opmath.2004.24.2.189",
+        "title": "NP-completeness of weakly convex and convex dominating set decision problems",
+        "registered": "2026-10-28",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.26573/2010.4.1.1",
+        "title": "Time Constrained Workforce Scheduling as a Multiple Knapsack Problem",
+        "registered": "2026-10-27",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.17654/70721131",
+        "title": "CERTIFIED 2-DOMINATING SETS IN GRAPHS",
+        "registered": "2026-10-27",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.1109/cec69861.2026.11727105",
+        "title": "Minor Embedding for Max-Cut: Empirical Analysis of Quantum Annealing’s Combinatorial Bottleneck",
+        "registered": "2026-10-27",
+        "topics": [
+          "Max-Cut"
+        ]
+      },
+      {
+        "doi": "10.1109/idap71869.2026.11728210",
+        "title": "Analysis of Degree-Distance and Gravity-Based Centrality Approaches for the Minimum Dominating Set Problem",
+        "registered": "2026-10-26",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.1109/idap71869.2026.11728142",
+        "title": "Investigation of the Effect of a Karcı Entropy-Based Greedy Approach on the Maximum Independent Set Problem",
+        "registered": "2026-10-26",
+        "topics": [
+          "Maximum independent set"
+        ]
+      },
+      {
+        "doi": "10.62520/fujece.2020431",
+        "title": "A Systematic Experimental Comparison of Exact, Greedy, Local Search, Metaheuristic, and Distributed Algorithms for the Minimum Dominating Set Problem",
+        "registered": "2026-10-25",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.1007/s11590-026-02340-7",
+        "title": "The advertisement knapsack problem",
+        "registered": "2026-10-25",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.66669/cineforum.v66is6.1984",
+        "title": "New Adaptive Parallel Evolutionary Approach for Graph Coloring and Channel Allocation",
+        "registered": "2026-10-24",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.24147/2222-8772.2026.2.54-62",
+        "title": "Comparison of heuristics for a problem of maximization of dicut, generated by minimal dominating set in a non-directededge-weighted graph",
+        "registered": "2026-10-24",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.4324/9781042018437-9",
+        "title": "Travelling Salesman Problem",
+        "registered": "2026-10-23",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.33778/kcsa.2026.26.4.111",
+        "title": "Minimum Dominating Set-Based Feature Selection and Multi-Classifier Performance Comparison for Intrusion Detection Systems",
+        "registered": "2026-10-23",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.17223/20710410/73/7",
+        "title": "Generic analysis of the knapsack problem in the Chor - Rivest cryptosystem",
+        "registered": "2026-10-23",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1504/ijmor.2026.10081877",
+        "title": "Exact Coalition Formation in Multi-Agent PursuitEvasion via Maximum Clique Optimization",
+        "registered": "2026-10-23",
+        "topics": [
+          "Maximum clique"
+        ]
+      },
+      {
+        "doi": "10.1287/ijoc.2025.1423",
+        "title": "Exact Algorithms for Two-Dimensional Knapsack Problems: A Unified Framework with New Benchmark Results",
+        "registered": "2026-10-23",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.2139/ssrn.7655860",
+        "title": "Deficit Reducing Heuristic and Population-Based Algorithmsfor the k-Weighted Dominating Set Problem",
+        "registered": "2026-10-22",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.3390/math14203815",
+        "title": "Collaborative Attention Ant Colony Optimization for Large-Scale Traveling Salesman Problems",
+        "registered": "2026-10-20",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.24867/tahc.2023.028",
+        "title": "The Analysis of Electric Vehicle Applications In Travelling Salesman Problem",
+        "registered": "2026-10-19",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.21638/spbu10.2014.109",
+        "title": "Algorithm for finding maximum independent set",
+        "registered": "2026-10-19",
+        "topics": [
+          "Maximum independent set"
+        ]
+      },
+      {
+        "doi": "10.1109/ijcnn69854.2026.11729619",
+        "title": "Unsupervised Learning of Local Updates for Maximum Independent Set in Dynamic Graphs",
+        "registered": "2026-10-19",
+        "topics": [
+          "Maximum independent set"
+        ]
+      },
+      {
+        "doi": "10.1109/cluster68337.2026.00037",
+        "title": "HP-MC: Quickly Computing Maximum Clique Sizes of Large Sparse Graphs",
+        "registered": "2026-10-19",
+        "topics": [
+          "Maximum clique"
+        ]
+      },
+      {
+        "doi": "10.1103/ds1n-wsdm",
+        "title": "Scalable quantum-enhanced greedy algorithm for maximum independent set problems",
+        "registered": "2026-10-19",
+        "topics": [
+          "Maximum independent set"
+        ]
+      },
+      {
+        "doi": "10.2139/ssrn.7624624",
+        "title": "The Complexity of Recognizing SDP Exactness for the Maximum Cut Problem",
+        "registered": "2026-10-17",
+        "topics": [
+          "Max-Cut"
+        ]
+      },
+      {
+        "doi": "10.1016/j.tcs.2026.116281",
+        "title": "An approximation algorithm for minimum cost connected Roman dominating set problems",
+        "registered": "2026-10-17",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.1007/s12351-026-01126-0",
+        "title": "A Malatya Centrality-based algorithm for optimal solutions to maximum independent set and minimum vertex cover problems in lattice graphs",
+        "registered": "2026-10-16",
+        "topics": [
+          "Maximum independent set",
+          "Minimum vertex cover"
+        ]
+      },
+      {
+        "doi": "10.2139/ssrn.7615264",
+        "title": "The Line Traveling Salesman and Repairman Problem with Collaboration",
+        "registered": "2026-10-15",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.1287/mnsc.2023.04259",
+        "title": "Retail on Wheels: A Time-Sensitive Traveling Salesman Problem",
+        "registered": "2026-10-15",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.1093/comjnl/bxag113",
+        "title": "Correction to: An Asynchronous Maximum Independent Set Algorithm By Myopic Luminous Robots On Grids",
+        "registered": "2026-10-15",
+        "topics": [
+          "Maximum independent set"
+        ]
+      },
+      {
+        "doi": "10.7717/peerj-cs.3764/table-4",
+        "title": "Algorithm 2: Task execution algorithm using 0/1 knapsack.",
+        "registered": "2026-10-14",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.2139/ssrn.7606724",
+        "title": "Graph Coloring Problem in Wavelength Assignment on Filterless-Optical-Network Tree",
+        "registered": "2026-10-13",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.20944/preprints202605.2000.v6",
+        "title": "Salvador: An Approximate Solution to the Minimum Vertex Cover Problem",
+        "registered": "2026-10-13",
+        "topics": [
+          "Minimum vertex cover"
+        ]
+      },
+      {
+        "doi": "10.1007/978-3-032-40367-4_12",
+        "title": "Multi-stage Knapsack Games for Dynamic Resource Allocation Under Sunk Commitments",
+        "registered": "2026-10-13",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1002/eng2.71110",
+        "title": "A Binary Stellar Oscillation Optimizer for 0–1 Knapsack Problems",
+        "registered": "2026-10-13",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.59018/052674",
+        "title": "Optimized design of mining production processes under resource constraints using the knapsack problem",
+        "registered": "2026-10-12",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.47974/jdmsc-2808",
+        "title": "Chromatic graph coloring-based minimum-key distribution for secure wireless sensor networks",
+        "registered": "2026-10-09",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
+        "doi": "10.2139/ssrn.7589356",
+        "title": "Fractional Open-Locating-Dominating Sets",
+        "registered": "2026-10-09",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.1007/978-3-032-34519-6_9",
+        "title": "Differentiable Quadratic Optimization with Semidefinite Programming Initializations: A Case Study on Maximum Independent Set",
+        "registered": "2026-10-09",
+        "topics": [
+          "Maximum independent set"
+        ]
+      },
+      {
+        "doi": "10.1007/978-3-032-34519-6_11",
+        "title": "A Machine Learning Framework for Dominating Set Variants in Combinatorial Optimization",
+        "registered": "2026-10-09",
+        "topics": [
+          "Minimum dominating set"
+        ]
+      },
+      {
+        "doi": "10.1109/cvprf71909.2026.00601",
+        "title": "Efficient Discrete Diffusion Model for Scalable Multi-Objective Traveling Salesman Problem",
+        "registered": "2026-10-08",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.1016/j.dam.2026.10.005",
+        "title": "Maximum clique spectral radii of F2,3-free graphs and {F2,4,K1∨R(K3),K5}-free graphs",
+        "registered": "2026-10-08",
+        "topics": [
+          "Maximum clique"
+        ]
+      },
+      {
+        "doi": "10.1109/icetci71772.2026.11710650",
+        "title": "An Integration of Multiple Heuristics for Multi-Depot Multiple Traveling Salesman Problems",
+        "registered": "2026-10-06",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.2139/ssrn.7564929",
+        "title": "Cost-Minimizing Battery Scheduling for Prosumers: Exact Algorithms and a Temporal Knapsack Model",
+        "registered": "2026-10-05",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.1088/1402-4896/aeb04d",
+        "title": "Quantum iterative approach to the traveling salesman problem",
+        "registered": "2026-10-05",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.2139/ssrn.7556593",
+        "title": "Battery Swap Stochastic Traveling Salesman Problem,Under Mileage Uncertainty",
+        "registered": "2026-10-03",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.2139/ssrn.7550380",
+        "title": "A Fixed Set Search Matheuristic for the Multidimensional Multiple-choice Knapsack Problem with Forfeit Sets",
+        "registered": "2026-10-03",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.24271/psr.2026.572081.2547",
+        "title": "Peregrine Falcon Stoop Optimization for Solving The Multi-Objective Travelling Salesman Problem",
+        "registered": "2026-10-02",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.1088/2058-9565/aeaf7b",
+        "title": "Compositional quantum heuristics for Max-Clique detection",
+        "registered": "2026-10-02",
+        "topics": [
+          "Maximum clique"
+        ]
+      }
+    ]
+  }
+}
