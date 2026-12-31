@@ -33,6 +33,51 @@ class SolverTests(unittest.TestCase):
                 self.assertIn("usage:", result.stderr)
                 self.assertNotIn("cannot open graph", result.stderr)
 
+    def test_cliquefox_diagnostics(self):
+        threads = min(2, os.cpu_count() or 1)
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "triangle.col"
+            path.write_text("p col 3 3\ne 1 2\ne 2 3\ne 1 3\n")
+            cmd = [BUILD / "cliquefox", path, "0.05", "--threads", str(threads),
+                   "--mode", "independent", "--trace", "--diagnostics"]
+            result = subprocess.run(cmd, capture_output=True, text=True, check=True, timeout=5)
+            self.assertEqual(json.loads(result.stdout)["vertices"], [1, 2, 3])
+            rows = [json.loads(line) for line in result.stderr.splitlines() if line.startswith("{")]
+            workers = [r for r in rows if "worker" in r]
+            self.assertEqual([r["worker"] for r in workers], list(range(threads)))
+            self.assertTrue(any("witness" in r for r in rows))
+            for row in workers:
+                self.assertEqual(sorted(row["vertices"]), [1, 2, 3])
+                values = [e["value"] for e in row["events"]]
+                self.assertEqual(values, sorted(set(values)))
+                self.assertEqual(values[-1], 3)
+                self.assertTrue(all(e["kind"] == "local" for e in row["events"]))
+            self.assertEqual(subprocess.run(cmd + ["--diagnostics"], capture_output=True).returncode, 2)
+
+    def test_cliquefox_samples(self):
+        rng = random.Random(211)
+        n = 120
+        edges = {e for e in combinations(range(1, n + 1), 2) if rng.random() < 0.7}
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'sample.dimacs'
+            path.write_text(f'p edge {n} {len(edges)}\n' +
+                            ''.join(f'e {u} {v}\n' for u, v in sorted(edges)))
+            cmd = [BUILD / 'cliquefox', path, '0.15', '--diagnostics']
+            result = subprocess.run(cmd, capture_output=True, text=True, check=True, timeout=5)
+            worker = json.loads(result.stderr)
+            samples = worker['samples']
+            self.assertTrue(samples)
+            self.assertEqual([s['decile'] for s in samples], sorted({s['decile'] for s in samples}))
+            for s in samples:
+                self.assertIn(s['decile'], range(1, 10))
+                self.assertIn(s['phase'], ('swap', 'repair'))
+                self.assertEqual(s['current'], sorted(set(s['current'])))
+                self.assertTrue(1 <= min(s['current']) <= max(s['current']) <= n)
+                if s['phase'] == 'swap':
+                    verify('clique', n, edges, s['current'])
+            self.assertEqual(verify('clique', n, edges, worker['vertices']),
+                             json.loads(result.stdout)['value'])
+
     def test_improvements(self):
         rng = random.Random(111)
         n = 100
