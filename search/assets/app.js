@@ -274,9 +274,9 @@
   async function init() {
     parseUrl();
     const [data, facets, stats] = await Promise.all([
-      fetch("assets/search-index.json").then((r) => r.json()),
-      fetch("assets/facets.json").then((r) => r.json()),
-      fetch("assets/stats.json").then((r) => r.json()),
+      fetch("assets/search-index.json?v=6a99dd33").then((r) => r.json()),
+      fetch("assets/facets.json?v=6a99dd33").then((r) => r.json()),
+      fetch("assets/stats.json?v=6a99dd33").then((r) => r.json()),
     ]);
     DATA = data;
     FACETS = facets;
