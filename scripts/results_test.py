@@ -46,8 +46,8 @@ class ResultsTest(unittest.TestCase):
         from urllib.parse import quote
         facets = json.loads((ROOT / "search/assets/facets.json").read_text())
         for family in read("families.json"):
-            link = "../../?family=" + quote(family["name"], safe="")
-            page = ROOT / "search/family" / family["id"] / "index.html"
+            link = "../?family=" + quote(family["name"], safe="")
+            page = ROOT / "search/family/index.html"
             self.assertIn(link, page.read_text())
             self.assertEqual(facets["familyNames"][family["id"]], family["name"])
 

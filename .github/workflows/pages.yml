@@ -34,6 +34,12 @@ jobs:
           mkdir -p _site/paper
           cp -R *.html search instances reports catalog robots.txt sitemap.xml _site/
           cp paper/paper.pdf _site/paper/
+          count=$(find _site -type f -iname '*.html' | wc -l)
+          echo "Publishing $count HTML pages"
+          if (( count > 100 )); then
+            echo "::error::NPBench exceeds the 100-page limit"
+            exit 1
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

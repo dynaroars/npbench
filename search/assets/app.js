@@ -132,7 +132,7 @@ async function showSources(link, r) {
     const response = await fetch(href);
     if (!response.ok) throw Error(response.status);
     const doc = new DOMParser().parseFromString(await response.text(), "text/html");
-    const section = doc.getElementById("sources-" + r.problem)?.nextElementSibling;
+    const section = doc.getElementById(link.hash.slice(1))?.nextElementSibling;
     if (!section?.classList.contains("evidence")) throw Error("Missing sources");
     if (el("citation-page").href === href) content.replaceChildren(section);
   } catch {
@@ -142,7 +142,7 @@ async function showSources(link, r) {
 
 function sourceLink(r, key, path, value) {
   const link = document.createElement("a");
-  link.href = path + "#sources-" + r.problem;
+  link.href = path + "--sources-" + r.problem;
   link.className = "source-link";
   link.setAttribute("aria-haspopup", "dialog");
   link.textContent = value;
@@ -159,7 +159,7 @@ function sourceLink(r, key, path, value) {
 
 function tableRow(r, keys) {
   const tr = document.createElement("tr");
-  const path = "instance/" + encodeURIComponent(r.id) + "/";
+  const path = "collection/" + r.collection + "/#" + r.id;
   for (const key of keys) {
     const cell = tr.insertCell();
     cell.className = cellClass(key);

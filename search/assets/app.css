@@ -78,7 +78,7 @@ tbody tr:hover { background: var(--hover-bg); }
 .mobile { display: none; }
 body:not(.catalog) main a { text-decoration: underline; text-underline-offset: .13em; }
 main > a[href^="#"] { display: inline-block; padding: .38rem .5rem .38rem 0; }
-main > table, #content table { display: block; overflow-x: auto; }
+#overview table, .record table, #content table { display: block; overflow-x: auto; }
 pre { overflow: auto; max-height: 14rem; }
 .mobile-sort { display: none; }
 @media (max-width: 900px) {
@@ -147,3 +147,11 @@ pre { overflow: auto; max-height: 14rem; }
 #content .org-right { text-align: right; }
 #directory ul { padding-left: 1.3rem; columns: 16rem; }
 #directory li { break-inside: avoid; padding: .25rem 0; }
+
+.record { padding: 1rem 0; border-top: 1px solid var(--border-color); }
+.record h2 small { color: var(--text-muted); font-weight: 400; }
+.record :target { scroll-margin-top: 1rem; }
+@supports selector(:has(*)) {
+  .record:not(:target):not(:has(:target)),
+  main:has(.record:target, .record :target) #overview { display: none; }
+}

@@ -11,8 +11,22 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class PageTests(unittest.TestCase):
+    def test_page_limit_and_instance_links(self):
+        pages = list(ROOT.glob("*.html")) + list((ROOT / "search").rglob("*.html"))
+        self.assertLessEqual(len(pages), 100)
+        instances = json.loads((ROOT / "catalog/instances.json").read_text())
+        records = set()
+        for path in (ROOT / "search/collection").glob("*/index.html"):
+            content = path.read_text()
+            ids = re.findall(r' id="([^"]+)"', content)
+            self.assertEqual(len(ids), len(set(ids)), path)
+            for identifier in re.findall(r'<section class="record" id="([^"]+)"', content):
+                records.add((path.parent.name, identifier))
+        self.assertEqual(records, {(i["collection"], i["id"]) for i in instances})
+
     def test_sitemap(self):
         urls = [loc.text for loc in ElementTree.parse(ROOT / "sitemap.xml").iterfind(".//{*}loc")]
+        self.assertLessEqual(len(urls), 100)
         self.assertEqual(len(set(urls)), len(urls))
         self.assertIn(SITE_ROOT + "/", urls)
         self.assertNotIn(SITE_BASE + "/", urls)

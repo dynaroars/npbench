@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Find a benchmark | NPBench</title>
+<link rel="stylesheet" href="/search/assets/app.css?v=groups1">
+<main>
+<h1>Find a benchmark</h1>
+<p>Instance details now appear on collection pages.
+<a href="/">Search NPBench</a> or browse the <a href="/search/family/">family directory</a>.</p>
+</main>
+<script>
+async function restoreBookmark() {
+  const match = location.pathname.match(/^\/search\/(instance|family)\/([a-z0-9_-]+)(?:\/(?:index\.html)?)?$/i);
+  if (!match) return;
+  const [, kind, id] = match;
+  if (kind === "family") {
+    location.replace("/search/family/#" + id);
+    return;
+  }
+  const response = await fetch("/search/api/instance/" + id + ".json");
+  if (!response.ok) return;
+  const item = await response.json();
+  const problem = location.hash.slice("#sources-".length);
+  const suffix = location.hash.startsWith("#sources-") && item.solution.results?.[problem]
+    ? "--sources-" + problem : "";
+  location.replace("/search/collection/" + item.collection + "/#" + item.id + suffix);
+}
+restoreBookmark().catch(() => {});
+</script>
+</html>

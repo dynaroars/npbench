@@ -146,8 +146,10 @@ cp ../../vietprofs/src/roars-ui.css search/assets/vietprofs/
 
 Edit `scripts/search.html` and run `python3 scripts/build_pages.py` to rebuild both homepages, the static directories, the sitemap and crawler instructions.
 
+The site has one page per problem and collection, with at most 100 published HTML pages.
+Each collection groups its instances and uses URL fragments to link to individual results.
 The [public search site](https://npbench.roars.dev/search/) and this working tree can describe different snapshots.
-Run the following command from the repository root to browse the generated instance pages and results in your checkout.
+Run the following command from the repository root to browse the generated collection pages and results in your checkout.
 
 ```bash
 python3 -m http.server 8000
