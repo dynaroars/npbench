@@ -32,6 +32,10 @@ TOPICS = {
 
 def matches(title):
     text = re.sub(r"[^a-z0-9]+", " ", title.lower())
+    if re.search(
+        r"\b(?:sat|unsat|satisfiability|cryptosystems?|knapsack database)\b", text
+    ):
+        return []
     return [
         topic
         for topic, words in TOPICS.items()
@@ -116,7 +120,8 @@ def merge(old, new):
         key=lambda r: (r["registered"], r["doi"]),
         reverse=True,
     ):
-        titles.setdefault(item["title"].casefold(), item)
+        if topics := matches(item["title"]):
+            titles.setdefault(item["title"].casefold(), {**item, "topics": topics})
     return list(titles.values())[:500]
 
 

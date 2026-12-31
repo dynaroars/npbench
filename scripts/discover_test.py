@@ -16,6 +16,9 @@ class DiscoveryTest(unittest.TestCase):
         )
         self.assertFalse(discover.matches("SAT benchmarks for maximal cliques"))
 
+        self.assertFalse(discover.matches("SAT encodings for graph coloring"))
+        self.assertFalse(discover.matches("The KNApSAcK database"))
+
     def test_versions(self):
         rows = discover.collect(
             lambda: [
