@@ -11,7 +11,8 @@
     "vertices_declared": 1024,
     "edges_declared": 518656,
     "unique_undirected_edges": 518656,
-    "self_loops": 0
+    "self_loops": 0,
+    "normalized_sha256": "8fa504c50d3f113942ac05dbff80d525e0c19953aae1897ba80f310ac9a25d99"
   },
   "format": {
     "name": "DIMACS",
@@ -44,13 +45,31 @@
       "is_lower_bound": false,
       "status": "historical-unverified"
     },
-    "optimum": null,
-    "lower_bound": null,
-    "upper_bound": null,
-    "status": "historical-unverified",
-    "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null,
-    "verified": null
+    "optimum": 512,
+    "lower_bound": 512,
+    "upper_bound": 512,
+    "status": "verified-proven-optimum",
+    "solution_source": "https://arxiv.org/pdf/1207.4616#page=25",
+    "last_verified": "2026-12-31",
+    "verified": {
+      "value": 512,
+      "value_type": "proven-optimum",
+      "citation": "P. Prosser, Exact Algorithms for Maximum Clique, Table 1",
+      "citation_url": "https://arxiv.org/pdf/1207.4616#page=25",
+      "year": 2012,
+      "notes": null
+    },
+    "results": {
+      "maximum-clique": {
+        "lower_bound": 512,
+        "upper_bound": 512,
+        "optimum": 512,
+        "bks": 512,
+        "status": "proven-optimum"
+      }
+    },
+    "certificate": "instances/clique/DIMACS_FTP/SOLUTIONS/hamming10-2.sol",
+    "certificate_vertex_shift": 1
   },
   "tags": [],
   "relationships": [

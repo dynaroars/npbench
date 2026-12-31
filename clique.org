@@ -4,6 +4,8 @@
 #+HTML_HEAD: <link rel="stylesheet" href="https://nguyenthanhvuh.github.io/files/org.css">
 #+HTML_HEAD: <link rel="alternative stylesheet" href="https://nguyenthanhvuh.github.io/files/org-orig.css">
 
+[[./search/results/#maximum-clique][Known results, bounds, and solver citations]]
+
 
 * Utils
   - [[https://github.com/unsat/npbench/blob/master/instances/converter][Converter]]: convert from benchmarks from ~ascii~ to ~binary~ format and vice versa.

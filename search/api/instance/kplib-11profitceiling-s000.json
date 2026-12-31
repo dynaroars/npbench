@@ -1,0 +1,57 @@
+{
+  "id": "kplib-11profitceiling-s000",
+  "name": "11ProfitCeiling-s000",
+  "filename": "s000.kp",
+  "problem": [
+    "0-1-knapsack"
+  ],
+  "collection": "kplib",
+  "family": "11ProfitCeiling",
+  "graph": {
+    "items": 50,
+    "capacity": 14239
+  },
+  "format": {
+    "name": "KPLIB",
+    "variant": "KPLIB",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "build/benchmarks/kplib/11ProfitCeiling/n00050/R01000/s000.kp",
+    "url": "https://raw.githubusercontent.com/likr/kplib/c5bea0df8169749caaba5ce7dfcf21437aa1ca5c/11ProfitCeiling/n00050/R01000/s000.kp",
+    "size_bytes": 404,
+    "sha256": "8ef528886f533ed207316e512906f247bc4cb2c5964e1b6bf50e7b8ac9019403"
+  },
+  "issues": [],
+  "tags": [
+    "on-demand"
+  ],
+  "relationships": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "lower_bound": 14229,
+    "upper_bound": 14229,
+    "optimum": 14229,
+    "status": "verified-proven-optimum",
+    "solution_source": "https://github.com/dynaroars/npbench/blob/master/scripts/on_demand.py",
+    "last_verified": null,
+    "verified": {
+      "value": 14229,
+      "value_type": "proven-optimum",
+      "citation": "NPBench dynamic programming on KPLIB (one-based item indices)",
+      "citation_url": "https://github.com/dynaroars/npbench/blob/master/scripts/on_demand.py",
+      "year": null,
+      "notes": null
+    },
+    "results": {
+      "0-1-knapsack": {
+        "lower_bound": 14229,
+        "upper_bound": 14229,
+        "optimum": 14229,
+        "bks": 14229,
+        "status": "proven-optimum"
+      }
+    }
+  }
+}

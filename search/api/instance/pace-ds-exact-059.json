@@ -1,0 +1,41 @@
+{
+  "id": "pace-ds-exact-059",
+  "name": "exact_059",
+  "filename": "exact_059.gr",
+  "problem": [
+    "dominating-set"
+  ],
+  "collection": "pace-ds",
+  "family": "PACE 2025 exact",
+  "graph": {
+    "vertices_declared": 4090,
+    "edges_declared": 5724
+  },
+  "format": {
+    "name": "PACE",
+    "variant": "PACE",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "build/benchmarks/pace-ds/ds/exact/exact_059.gr",
+    "url": "https://raw.githubusercontent.com/MarioGrobler/PACE2025-instances/e0bff608037db1f2b9eec7a7963e31b86663e1ed/ds/exact/exact_059.gr",
+    "size_bytes": 54177,
+    "sha256": "d918130b695169cf8033d6708692f05fccbaaca0e7f570538db124f8033c9b4d"
+  },
+  "issues": [],
+  "tags": [
+    "on-demand"
+  ],
+  "relationships": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "optimum": null,
+    "status": "not_researched",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null
+  }
+}

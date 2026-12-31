@@ -15,7 +15,7 @@ API_DIR = os.path.join(ROOT, "search", "api")
 
 def main():
     os.makedirs(API_DIR, exist_ok=True)
-    for name in ("instances.json", "collections.json", "problems.json", "families.json"):
+    for name in ("instances.json", "collections.json", "problems.json", "families.json", "results.json", "results.csv"):
         shutil.copy2(os.path.join(CATALOG_DIR, name), os.path.join(API_DIR, name))
 
     with open(os.path.join(CATALOG_DIR, "instances.json")) as f:

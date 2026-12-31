@@ -13,7 +13,8 @@
     "edge_records": 17343,
     "unique_undirected_edges": 17343,
     "self_loops": 0,
-    "max_vertex_id": 450
+    "max_vertex_id": 450,
+    "normalized_sha256": "8b0401d02bb425f69bc6ea4a1f460de6b257f13e63bdeebaaab62e8f85060ace"
   },
   "format": {
     "name": "DIMACS",
@@ -50,20 +51,28 @@
       "is_lower_bound": false,
       "status": "historical-unverified"
     },
-    "optimum": null,
-    "lower_bound": null,
-    "upper_bound": null,
+    "optimum": 25,
+    "lower_bound": 25,
+    "upper_bound": 25,
     "status": "verified-proven-optimum",
-    "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null,
+    "solution_source": "https://arxiv.org/pdf/2606.08356#page=43",
+    "last_verified": "2026-12-31",
     "verified": {
       "value": 25,
       "value_type": "proven-optimum",
-      "citation": "M. Zheng, R. Baldacci, F. Furini, and Q. Wu, \"Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results\", arXiv:2606.08356 (2026), Table EC.2 (LB=UB=25).",
-      "citation_url": "https://arxiv.org/abs/2606.08356",
+      "citation": "M. Zheng, R. Baldacci, F. Furini and Q. Wu, Advancing Branch-and-Price for Graph Coloring, Table EC.2",
+      "citation_url": "https://arxiv.org/pdf/2606.08356#page=43",
       "year": 2026,
-      "agrees_with_legacy_value": true,
-      "notes": "le450_25c chromatic number 25 (constructed by design, per the 'le450' Leighton-graph generator family) is confirmed proven (LB=UB=25) in the 2026 compiled table, matching NPBench's legacy value of 25."
+      "notes": null
+    },
+    "results": {
+      "graph-coloring": {
+        "lower_bound": 25,
+        "upper_bound": 25,
+        "optimum": 25,
+        "bks": 25,
+        "status": "proven-optimum"
+      }
     }
   },
   "tags": [],

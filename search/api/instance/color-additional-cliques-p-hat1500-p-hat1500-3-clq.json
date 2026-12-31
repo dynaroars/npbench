@@ -13,7 +13,8 @@
     "edge_records": 847244,
     "unique_undirected_edges": 847244,
     "self_loops": 0,
-    "max_vertex_id": 1500
+    "max_vertex_id": 1500,
+    "normalized_sha256": "3da507af77691a8685475e949deb75353a70e45ce48a8ab61abe5b5daa61d855"
   },
   "format": {
     "name": "DIMACS",
@@ -46,11 +47,11 @@
       "is_lower_bound": true,
       "status": "lower-bound-only-historical"
     },
-    "optimum": null,
-    "lower_bound": null,
-    "upper_bound": null,
+    "optimum": 94,
+    "lower_bound": 94,
+    "upper_bound": 94,
     "status": "verified-proven-optimum",
-    "solution_source": "legacy npbench table (uncited)",
+    "solution_source": "https://doi.org/10.1145/2742359",
     "last_verified": null,
     "verified": {
       "value": 94,
@@ -58,8 +59,16 @@
       "citation": "C. McCreesh and P. Prosser, \"The Shape of the Search Tree for the Maximum Clique Problem, and the Implications for Parallel Branch and Bound\", ACM Transactions on Parallel Computing 2(1) (2015), article 8.",
       "citation_url": "https://doi.org/10.1145/2742359",
       "year": 2015,
-      "agrees_with_legacy_value": true,
       "notes": "p_hat1500-3 (1,500-vertex random p_hat graph) was solved to proven optimality (omega=94) for the first time by McCreesh & Prosser (2015), matching the legacy lower bound of >=94. Upgrade from lower-bound-only to proven-optimum."
+    },
+    "results": {
+      "maximum-clique": {
+        "lower_bound": 94,
+        "upper_bound": 94,
+        "optimum": 94,
+        "bks": 94,
+        "status": "proven-optimum"
+      }
     }
   },
   "tags": [],

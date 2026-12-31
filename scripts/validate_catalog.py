@@ -52,6 +52,7 @@ def main():
     family_names = {f["name"] for f in families}
     problem_ids = {p["id"] for p in problems}
 
+    linked = {c["id"] for c in collections if not c["hosted"]}
     seen_ids = set()
     seen_paths = set()
 
@@ -73,12 +74,17 @@ def main():
         seen_paths.add(path)
 
         abspath = os.path.join(ROOT, path)
-        if not os.path.isfile(abspath):
+        if inst.get("collection") in linked:
+            if (not path.startswith("build/benchmarks/") or ".." in path.split("/")
+                    or not inst["files"].get("url", "").startswith("https://")
+                    or len(inst["files"].get("sha256", "")) != 64):
+                errors.append(f"{label}: invalid on-demand metadata")
+        elif not os.path.isfile(abspath):
             errors.append(f"{label}: files.path does not exist on disk: {path}")
             continue
 
         expected_sha = inst.get("files", {}).get("sha256")
-        if expected_sha:
+        if expected_sha and os.path.isfile(abspath):
             actual_sha = sha256_of(abspath)
             if actual_sha != expected_sha:
                 errors.append(

@@ -13,7 +13,8 @@
     "edge_records": 208166,
     "unique_undirected_edges": 208166,
     "self_loops": 0,
-    "max_vertex_id": 800
+    "max_vertex_id": 800,
+    "normalized_sha256": "e6fa94adac0ba321fae093cde899798fd0aee661bdaee9c66e574a08ef1abf61"
   },
   "format": {
     "name": "DIMACS",
@@ -46,11 +47,11 @@
       "is_lower_bound": false,
       "status": "historical-unverified"
     },
-    "optimum": null,
-    "lower_bound": null,
-    "upper_bound": null,
+    "optimum": 24,
+    "lower_bound": 24,
+    "upper_bound": 24,
     "status": "verified-proven-optimum",
-    "solution_source": "legacy npbench table (uncited)",
+    "solution_source": "https://optimization-online.org/wp-content/uploads/2018/07/6710.pdf",
     "last_verified": null,
     "verified": {
       "value": 24,
@@ -58,8 +59,16 @@
       "citation": "J. L. Walteros and A. Buchanan, \"Why is maximum clique often easy in practice?\", Operations Research 68(6) (2020) 1866-1895, Table 1, citing P. Prosser, \"Exact Algorithms for Maximum Clique: A Computational Study\", Algorithms 5(4) (2012) 545-587.",
       "citation_url": "https://optimization-online.org/wp-content/uploads/2018/07/6710.pdf",
       "year": 2018,
-      "agrees_with_legacy_value": true,
       "notes": "Table 1 of Walteros & Buchanan lists brock800_1/2/3 with exact omega values (23/24/25) that were already known (not open lower bounds) as of Prosser's 2012 4-hour-timeout computational study, in contrast to keller6, MANN_a81, p_hat700-3, p_hat1000-3, p_hat1500-2/3, which appear in the SAME table still marked with '>' (open)."
+    },
+    "results": {
+      "maximum-clique": {
+        "lower_bound": 24,
+        "upper_bound": 24,
+        "optimum": 24,
+        "bks": 24,
+        "status": "proven-optimum"
+      }
     }
   },
   "tags": [],

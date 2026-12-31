@@ -11,7 +11,8 @@
     "vertices_declared": 3361,
     "edges_declared": 4619898,
     "unique_undirected_edges": 4619898,
-    "self_loops": 0
+    "self_loops": 0,
+    "normalized_sha256": "b2a1b9838e3786332fc60394517e4bc15426cfef7465529707271e10edbc0ac1"
   },
   "format": {
     "name": "DIMACS",
@@ -45,12 +46,28 @@
       "status": "lower-bound-only-historical"
     },
     "optimum": null,
-    "lower_bound": null,
+    "lower_bound": 59,
     "upper_bound": null,
-    "status": "lower-bound-only-historical",
-    "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null,
-    "verified": null
+    "status": "verified-lower-bound",
+    "solution_source": "https://arxiv.org/pdf/1109.5717#page=8",
+    "last_verified": "2026-12-31",
+    "verified": {
+      "value": 59,
+      "value_type": "lower-bound",
+      "citation": "W. Pullan and H. Hoos, Dynamic Local Search for the Maximum Clique Problem, Table 1",
+      "citation_url": "https://arxiv.org/pdf/1109.5717#page=8",
+      "year": 2006,
+      "notes": null
+    },
+    "results": {
+      "maximum-clique": {
+        "lower_bound": 59,
+        "upper_bound": null,
+        "optimum": null,
+        "bks": 59,
+        "status": "lower-bound"
+      }
+    }
   },
   "tags": [],
   "relationships": [

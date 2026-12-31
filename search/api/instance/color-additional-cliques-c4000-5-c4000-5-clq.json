@@ -13,7 +13,8 @@
     "edge_records": 4000268,
     "unique_undirected_edges": 4000268,
     "self_loops": 0,
-    "max_vertex_id": 4000
+    "max_vertex_id": 4000,
+    "normalized_sha256": "41c0fd26931ad37322e186cf37b698bc4af559d20324027caa9e5204a9a73cf0"
   },
   "format": {
     "name": "DIMACS",
@@ -46,11 +47,11 @@
       "is_lower_bound": true,
       "status": "lower-bound-only-historical"
     },
-    "optimum": null,
-    "lower_bound": null,
-    "upper_bound": null,
+    "optimum": 18,
+    "lower_bound": 18,
+    "upper_bound": 18,
     "status": "verified-proven-optimum",
-    "solution_source": "legacy npbench table (uncited)",
+    "solution_source": "https://doi.org/10.1145/2742359",
     "last_verified": null,
     "verified": {
       "value": 18,
@@ -58,8 +59,16 @@
       "citation": "C. McCreesh and P. Prosser, \"The Shape of the Search Tree for the Maximum Clique Problem, and the Implications for Parallel Branch and Bound\", ACM Transactions on Parallel Computing 2(1) (2015), article 8.",
       "citation_url": "https://doi.org/10.1145/2742359",
       "year": 2015,
-      "agrees_with_legacy_value": true,
       "notes": "C4000.5 (4,000-vertex random graph, edge density 0.5) was solved to proven optimality (omega=18) for the first time by McCreesh & Prosser (2015), matching the long-standing legacy lower bound of >=18. Upgrade from lower-bound-only to proven-optimum."
+    },
+    "results": {
+      "maximum-clique": {
+        "lower_bound": 18,
+        "upper_bound": 18,
+        "optimum": 18,
+        "bks": 18,
+        "status": "proven-optimum"
+      }
     }
   },
   "tags": [],

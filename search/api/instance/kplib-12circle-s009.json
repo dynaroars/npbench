@@ -1,0 +1,57 @@
+{
+  "id": "kplib-12circle-s009",
+  "name": "12Circle-s009",
+  "filename": "s009.kp",
+  "problem": [
+    "0-1-knapsack"
+  ],
+  "collection": "kplib",
+  "family": "12Circle",
+  "graph": {
+    "items": 50,
+    "capacity": 10836
+  },
+  "format": {
+    "name": "KPLIB",
+    "variant": "KPLIB",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "build/benchmarks/kplib/12Circle/n00050/R01000/s009.kp",
+    "url": "https://raw.githubusercontent.com/likr/kplib/c5bea0df8169749caaba5ce7dfcf21437aa1ca5c/12Circle/n00050/R01000/s009.kp",
+    "size_bytes": 470,
+    "sha256": "137784e9a273ebec7bff4da9d7c9fa2848bb8285b4c34d5b03df722da9f2222d"
+  },
+  "issues": [],
+  "tags": [
+    "on-demand"
+  ],
+  "relationships": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "lower_bound": 228325,
+    "upper_bound": 228325,
+    "optimum": 228325,
+    "status": "verified-proven-optimum",
+    "solution_source": "https://github.com/dynaroars/npbench/blob/master/scripts/on_demand.py",
+    "last_verified": null,
+    "verified": {
+      "value": 228325,
+      "value_type": "proven-optimum",
+      "citation": "NPBench dynamic programming on KPLIB (one-based item indices)",
+      "citation_url": "https://github.com/dynaroars/npbench/blob/master/scripts/on_demand.py",
+      "year": null,
+      "notes": null
+    },
+    "results": {
+      "0-1-knapsack": {
+        "lower_bound": 228325,
+        "upper_bound": 228325,
+        "optimum": 228325,
+        "bks": 228325,
+        "status": "proven-optimum"
+      }
+    }
+  }
+}

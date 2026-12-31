@@ -164,20 +164,8 @@ def main():
             "edge-line prefix (`p u v`) instead of the standard `e u v`, "
             "in addition to the normal `p col N M` header line. Handled by "
             "the parser as a documented format variant, not an error.\n"
-            "- `binary_body_length_mismatch` (11 files, all under "
-            "`coloring/graph_color_bin_format/`): these `.col.b` files are "
-            "exactly 1 byte shorter than the byte count implied by the "
-            "standard DIMACS-II binary layout (`README.binformat`) applied "
-            "literally with rows `i = 1..N`. The discrepancy is consistent "
-            "with these encoders omitting the always-trivial row for "
-            "vertex 1 (which under the `j <= i` convention only ever "
-            "encodes a meaningless self-loop bit), i.e. body rows run "
-            "`i = 2..N`. This does not appear to lose any edge information "
-            "(edges `(i,1)` for `i>1` are still captured in row `i`), but "
-            "it means this subset of files uses a slightly different binary "
-            "sub-variant than `clique/DIMACS_cliques/*.clq.b`. Flagged here "
-            "rather than silently reinterpreted; a normalized re-decoding "
-            "should confirm this before being relied upon.\n\n"
+            "- The 11 Insertions binaries count the zero byte of row 1 in the header length. "
+            "The parser includes this byte in the matrix, and the tests compare every edge with the ASCII copies.\n\n"
         )
         f.write("## File classification\n\n")
         f.write("| Kind | Count |\n|---|---|\n")

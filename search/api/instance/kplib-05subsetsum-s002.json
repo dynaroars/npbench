@@ -1,0 +1,57 @@
+{
+  "id": "kplib-05subsetsum-s002",
+  "name": "05SubsetSum-s002",
+  "filename": "s002.kp",
+  "problem": [
+    "0-1-knapsack"
+  ],
+  "collection": "kplib",
+  "family": "05SubsetSum",
+  "graph": {
+    "items": 50,
+    "capacity": 13570
+  },
+  "format": {
+    "name": "KPLIB",
+    "variant": "KPLIB",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "build/benchmarks/kplib/05SubsetSum/n00050/R01000/s002.kp",
+    "url": "https://raw.githubusercontent.com/likr/kplib/c5bea0df8169749caaba5ce7dfcf21437aa1ca5c/05SubsetSum/n00050/R01000/s002.kp",
+    "size_bytes": 401,
+    "sha256": "adcf5e27e708cd8ac5a1f1fe0b06f804d4af2eb4aef108d261b7fe627885699b"
+  },
+  "issues": [],
+  "tags": [
+    "on-demand"
+  ],
+  "relationships": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "lower_bound": 13570,
+    "upper_bound": 13570,
+    "optimum": 13570,
+    "status": "verified-proven-optimum",
+    "solution_source": "https://github.com/dynaroars/npbench/blob/master/scripts/on_demand.py",
+    "last_verified": null,
+    "verified": {
+      "value": 13570,
+      "value_type": "proven-optimum",
+      "citation": "NPBench dynamic programming on KPLIB (one-based item indices)",
+      "citation_url": "https://github.com/dynaroars/npbench/blob/master/scripts/on_demand.py",
+      "year": null,
+      "notes": null
+    },
+    "results": {
+      "0-1-knapsack": {
+        "lower_bound": 13570,
+        "upper_bound": 13570,
+        "optimum": 13570,
+        "bks": 13570,
+        "status": "proven-optimum"
+      }
+    }
+  }
+}

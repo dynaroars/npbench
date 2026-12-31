@@ -17,6 +17,13 @@
 <h1>C2000.9</h1>
 <p>maximum-clique &middot; color-additional-cliques</p>
 
+<h2>Downloads</h2>
+<p><a href="../../../instances/clique/Additional_cliques/C2000.9.clq">Original file</a> (19602828 bytes)
+&middot; <a href="../../api/instance/color-additional-cliques-c2000-9-c2000-9-clq.json">Metadata JSON</a></p>
+
+<h2 id="results">Known results</h2>
+<h3><a href="../../results/index.html#maximum-clique">maximum-clique</a></h3><p>Lower bound <strong>80</strong> · Upper bound <strong>—</strong> · Best known <strong>80</strong> · lower-bound</p><p>lower-bound 80 · <a href="https://doi.org/10.1007/s10732-007-9055-x">A. Grosso, M. Locatelli, and W. J. Pullan, &quot;Randomness, plateau search, penalties, restart rules: simple ingredients leading to very efficient heuristics for the Maximum Clique Problem&quot;, Journal of Heuristics 14 (2008) 587-612 (short-communication predecessor: Optimization Online 2005-01-1054, &quot;A larger clique for a DIMACS test&quot;).</a></p><details><summary>Source notes</summary>NOTABLE FINDING: NPBench&#x27;s legacy table records C2000.9 clique lower bound as &gt;=77 (from the original 1990s DIMACS table). That bound is stale. Grosso, Locatelli &amp; Pullan&#x27;s heuristic search found a 79-node clique and then an 80-node clique in 2008 (improving on a previously reported 78-node clique from a 2005 short communication by the same authors). As of current literature, the best known lower bound for C2000.9 is 80, still NOT proven optimal (no matching upper bound close to 80 is known). NPBench should update the recorded lower bound from 77 to 80 while keeping status as lower-bound-only.</details><p>lower-bound 80 · <a href="https://github.com/TJU-NSL/Datasets-Course/blob/main/4.5%20DIMACS%20benchmark%20set/4.5%20DIMACS%20benchmark%20set.htm">F. Mascia, DIMACS benchmark set, archived copy</a></p><p>lower-bound 78 · <a href="https://arxiv.org/pdf/1109.5717#page=8">W. Pullan and H. Hoos, Dynamic Local Search for the Maximum Clique Problem, Table 1</a> (2006) · solution by DLS-MC</p><h4>Archived trials</h4><p>Gap counts vertices short or extra colors. A negative gap needs review. Hit times require a trace.</p><div class="table-wrap"><table><thead><tr><th>Solver</th><th>Mode</th><th>Threads</th><th>Budget (s)</th><th>Best</th><th>Median</th><th>Gap</th><th>Hits</th><th>First hit (s)</th><th>Best seed</th><th>Elapsed (s)</th><th>Review</th><th>Witness</th></tr></thead><tbody><tr><td>cliquefox</td><td>auto</td><td>4</td><td>300</td><td>79</td><td>79</td><td>1</td><td>0/1</td><td>—</td><td>1</td><td>300.0034</td><td>—</td><td><a href="../../../reports/endurance/five-auto.jsonl">five-auto.jsonl, line 1</a></td></tr><tr><td>NuMVC</td><td>independent</td><td>1</td><td>300</td><td>78</td><td>78.0</td><td>2</td><td>0/4</td><td>—</td><td>1</td><td>300.0037</td><td>—</td><td><a href="../../../reports/endurance/five-external.jsonl">five-external.jsonl, line 1</a></td></tr><tr><td>pre-budget/cliquefox</td><td>auto</td><td>4</td><td>300</td><td>79</td><td>79</td><td>1</td><td>0/1</td><td>—</td><td>1</td><td>300.0031</td><td>—</td><td><a href="../../../reports/endurance/five-previous.jsonl">five-previous.jsonl, line 1</a></td></tr></tbody></table></div><p>Historical table entry (unverified) <code>$\ge$ 77</code></p>
+
 <h2>Key facts</h2>
 <table><tr><th>Vertices</th><td>2000</td></tr>
 <tr><th>Edges (declared)</th><td>1799532</td></tr>
@@ -26,15 +33,8 @@
 <tr><th>Family</th><td><a href="../../family/c2000-9/index.html">C2000.9</a></td></tr>
 <tr><th>Problem</th><td><a href="../../problem/maximum-clique/index.html">maximum-clique</a></td></tr></table>
 
-<h2>Downloads</h2>
-<p><a href="../../../instances/clique/Additional_cliques/C2000.9.clq">Original file</a> (19602828 bytes)
-&middot; <a href="../../api/instance/color-additional-cliques-c2000-9-c2000-9-clq.json">Metadata JSON</a></p>
-
 <h2>Integrity</h2>
 <p>SHA-256: <code style="word-break:break-all;">aa4b1d7df7f9c1afbf8c9f35fcf5bdfc6370fd27db5c9f3fd5409dfd0d164f16</code></p>
-
-<h2>Known results</h2>
-<p>Status: <strong>verified-lower-bound</strong></p><div style="border-left:3px solid #5b8def;padding-left:0.75rem;margin:0.5rem 0;"><p><strong>Literature-verified (2008): 80 (lower-bound)</strong> &mdash; <strong>differs from the legacy table value above</strong> — the legacy value is outdated</p><p>A. Grosso, M. Locatelli, and W. J. Pullan, &quot;Randomness, plateau search, penalties, restart rules: simple ingredients leading to very efficient heuristics for the Maximum Clique Problem&quot;, Journal of Heuristics 14 (2008) 587-612 (short-communication predecessor: Optimization Online 2005-01-1054, &quot;A larger clique for a DIMACS test&quot;). <a href="https://doi.org/10.1007/s10732-007-9055-x">https://doi.org/10.1007/s10732-007-9055-x</a></p><p><small>NOTABLE FINDING: NPBench&#x27;s legacy table records C2000.9 clique lower bound as &gt;=77 (from the original 1990s DIMACS table). That bound is stale. Grosso, Locatelli &amp; Pullan&#x27;s heuristic search found a 79-node clique and then an 80-node clique in 2008 (improving on a previously reported 78-node clique from a 2005 short communication by the same authors). As of current literature, the best known lower bound for C2000.9 is 80, still NOT proven optimal (no matching upper bound close to 80 is known). NPBench should update the recorded lower bound from 77 to 80 while keeping status as lower-bound-only.</small></p></div><p>Legacy value (Max Clique[fn:1]): <code>$\ge$ 77</code> &mdash; carried over from a prior NPBench table.</p>
 
 <h2>Known issues</h2>
 <p>None recorded.</p>

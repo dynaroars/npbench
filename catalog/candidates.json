@@ -351,8 +351,8 @@
     "approx_size": "modest",
     "currently_available": true,
     "currently_maintained": true,
-    "already_in_npbench": false,
-    "overlap_count": 0,
+    "already_in_npbench": true,
+    "overlap_count": 100,
     "license": null,
     "redistribution_known": false,
     "known_solutions_available": true,
@@ -361,7 +361,7 @@
     "historical_importance": "high; Dominating Set is a Tier-A candidate problem explicitly named in TODO §13",
     "current_usage": "current/active challenge, recently concluded",
     "recommended_action": "INDEX",
-    "notes": "100 public instances + 100 private evaluation instances (total 200 per the challenge page). Exact track (30 min, 16GB) and heuristic track (5 min, 16GB). Verifier available on GitHub."
+    "notes": "NPBench indexes the 100 public exact-track graphs in pace-ds."
   },
   {
     "name": "PACE 2025 — Hitting Set",
@@ -551,16 +551,16 @@
     "collection": "tsplib",
     "year": 1991,
     "authors": "Gerhard Reinelt",
-    "original_url": "http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/",
+    "original_url": "https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/",
     "archive_url": "https://github.com/mastqe/tsplib",
     "paper": "Reinelt, \"TSPLIB—A Traveling Salesman Problem Library\", ORSA Journal on Computing, 1991",
     "format": "TSPLIB format",
-    "instance_count": null,
+    "instance_count": 111,
     "approx_size": "small-modest",
     "currently_available": true,
     "currently_maintained": null,
-    "already_in_npbench": false,
-    "overlap_count": 0,
+    "already_in_npbench": true,
+    "overlap_count": 111,
     "license": null,
     "redistribution_known": true,
     "known_solutions_available": true,
@@ -568,8 +568,8 @@
     "generator_available": false,
     "historical_importance": "very high historically for TSP, but TSP is Tier-C for NPBench",
     "current_usage": "still the standard TSP benchmark reference",
-    "recommended_action": "SKIP",
-    "notes": "Per TODO §15: link under a future 'Related Benchmark Libraries' section rather than incorporate in v1; would expand scope beyond graph/combinatorial optimization identity."
+    "recommended_action": "INDEX",
+    "notes": "NPBench indexes the 111 symmetric TSP instances and links to the TSPLIB95 optimal values."
   },
   {
     "name": "SATLIB",

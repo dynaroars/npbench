@@ -1,0 +1,57 @@
+{
+  "id": "biqmac-ising2-5-200-7777",
+  "name": "ising2.5-200_7777",
+  "filename": "ising2.5-200_7777",
+  "problem": [
+    "maximum-cut"
+  ],
+  "collection": "biqmac",
+  "family": "ising2.5-200",
+  "graph": {
+    "vertices_declared": 200,
+    "edges_declared": 19900
+  },
+  "format": {
+    "name": "Rudy",
+    "variant": "Rudy",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "build/benchmarks/biqmac/ising/ising2.5-200_7777",
+    "url": "https://biqmac.aau.at/library/mac/ising/ising2.5-200_7777",
+    "size_bytes": 196109,
+    "sha256": "73848937700f22bb2416f70b09c85c23723049bffcd8a140f7af20d85563d329"
+  },
+  "issues": [],
+  "tags": [
+    "on-demand"
+  ],
+  "relationships": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "lower_bound": 5568272,
+    "upper_bound": 5568272,
+    "optimum": 5568272,
+    "status": "verified-proven-optimum",
+    "solution_source": "https://biqmac.aau.at/biqmaclib.pdf",
+    "last_verified": null,
+    "verified": {
+      "value": 5568272,
+      "value_type": "proven-optimum",
+      "citation": "A. Wiegele, Biq Mac Library (2007), Max-Cut tables",
+      "citation_url": "https://biqmac.aau.at/biqmaclib.pdf",
+      "year": 2007,
+      "notes": null
+    },
+    "results": {
+      "maximum-cut": {
+        "lower_bound": 5568272,
+        "upper_bound": 5568272,
+        "optimum": 5568272,
+        "bks": 5568272,
+        "status": "proven-optimum"
+      }
+    }
+  }
+}

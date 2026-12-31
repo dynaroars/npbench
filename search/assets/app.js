@@ -2,6 +2,15 @@
   "use strict";
 
   const ALIASES = {
+    "max-cut": "maximum-cut",
+    "maxcut": "maximum-cut",
+    "biq mac": "maximum-cut",
+    "minimum dominating set": "dominating-set",
+    "dominating set": "dominating-set",
+    "tsp": "traveling-salesman-problem",
+    "traveling salesman": "traveling-salesman-problem",
+    "0-1 knapsack": "0-1-knapsack",
+    "0–1 knapsack": "0-1-knapsack",
     "mis": "maximum-independent-set",
     "independent set": "maximum-independent-set",
     "mvc": "minimum-vertex-cover",
@@ -93,7 +102,7 @@
       if (av == null) av = "";
       if (bv == null) bv = "";
       if (typeof av === "number" && typeof bv === "number") return (av - bv) * dir;
-      return String(av).localeCompare(String(bv)) * dir;
+      return String(av).localeCompare(String(bv), undefined, {numeric: true}) * dir;
     });
   }
 
@@ -110,12 +119,12 @@
       const statusClass = (item.status || "not_researched").replace(/[^a-z0-9_-]/gi, "");
       tr.innerHTML = `
         <td><a href="instance/${encodeURIComponent(item.id)}/index.html">${escapeHtml(item.name)}</a></td>
+        <td>${item.bks ? `<a href="instance/${encodeURIComponent(item.id)}/index.html#results">${escapeHtml(item.bks)}</a>` : "—"}</td>
         <td>${item.problem.map(escapeHtml).join(", ")}</td>
         <td>${escapeHtml(item.collection)}</td>
         <td>${escapeHtml(item.family)}</td>
         <td class="num">${item.vertices ?? ""}</td>
         <td class="num">${item.edges ?? ""}</td>
-        <td>${item.legacy_value ? escapeHtml(item.legacy_value) : ""}</td>
         <td><span class="badge ${statusClass}">${escapeHtml(item.status || "not researched")}</span></td>
         <td>${escapeHtml(item.format)}</td>
       `;

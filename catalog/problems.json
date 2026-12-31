@@ -1,5 +1,13 @@
 [
   {
+    "id": "0-1-knapsack",
+    "name": "0\u20131 Knapsack",
+    "instance_count": 130,
+    "collections": [
+      "kplib"
+    ]
+  },
+  {
     "id": "bandwidth-coloring",
     "name": "Bandwidth Coloring",
     "instance_count": 365,
@@ -17,6 +25,14 @@
     ]
   },
   {
+    "id": "dominating-set",
+    "name": "Minimum Dominating Set",
+    "instance_count": 100,
+    "collections": [
+      "pace-ds"
+    ]
+  },
+  {
     "id": "fixed-set-coloring",
     "name": "Fixed Set Coloring",
     "instance_count": 30,
@@ -27,8 +43,9 @@
   {
     "id": "graph-coloring",
     "name": "Graph Coloring",
-    "instance_count": 273,
+    "instance_count": 313,
     "collections": [
+      "bhoslib-clique",
       "dimacs-ii-volume-color",
       "dimacs-color-coloring",
       "coloring-unknown-provenance"
@@ -37,12 +54,20 @@
   {
     "id": "maximum-clique",
     "name": "Maximum Clique",
-    "instance_count": 170,
+    "instance_count": 210,
     "collections": [
       "color-additional-cliques",
       "dimacs-ii-clique-ftp-mirror",
       "dimacs-ii-clique",
       "bhoslib-clique"
+    ]
+  },
+  {
+    "id": "maximum-cut",
+    "name": "Max-Cut",
+    "instance_count": 178,
+    "collections": [
+      "biqmac"
     ]
   },
   {
@@ -69,6 +94,14 @@
     "instance_count": 365,
     "collections": [
       "color-bandwidth-multicoloring"
+    ]
+  },
+  {
+    "id": "traveling-salesman-problem",
+    "name": "Traveling Salesman Problem",
+    "instance_count": 111,
+    "collections": [
+      "tsplib"
     ]
   }
 ]

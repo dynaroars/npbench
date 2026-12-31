@@ -45,7 +45,7 @@ def cmd_search(args):
 def cmd_info(args):
     try:
         inst = npbench.get(args.name)
-    except KeyError as e:
+    except (KeyError, ValueError, OSError) as e:
         print(f"ERROR: {e}", file=sys.stderr)
         return 1
     print(json.dumps(inst, indent=2))
@@ -55,7 +55,7 @@ def cmd_info(args):
 def cmd_download(args):
     try:
         src = npbench.path(args.name)
-    except KeyError as e:
+    except (KeyError, ValueError, OSError) as e:
         print(f"ERROR: {e}", file=sys.stderr)
         return 1
     dest = args.to or os.path.basename(src)
@@ -66,8 +66,10 @@ def cmd_download(args):
 
 def cmd_verify(args):
     try:
+        if "url" in npbench.get(args.name)["files"]:
+            raise ValueError("The DIMACS verifier does not support this input format.")
         graph_path = npbench.path(args.name)
-    except KeyError as e:
+    except (KeyError, ValueError, OSError) as e:
         print(f"ERROR: {e}", file=sys.stderr)
         return 1
     verify_script = os.path.join(ROOT, "scripts", "verify_solution.py")
@@ -78,7 +80,7 @@ def cmd_verify(args):
 def cmd_convert(args):
     try:
         num_vertices, edges, self_loops = npbench.load(args.name)
-    except KeyError as e:
+    except (KeyError, ValueError, OSError) as e:
         print(f"ERROR: {e}", file=sys.stderr)
         return 1
 
@@ -121,7 +123,7 @@ def main():
     sp.add_argument("name")
     sp.set_defaults(func=cmd_info)
 
-    sp = sub.add_parser("download", help="copy a hosted instance file to a local path")
+    sp = sub.add_parser("download", help="copy a hosted or linked instance to a local path")
     sp.add_argument("name")
     sp.add_argument("--to")
     sp.set_defaults(func=cmd_download)

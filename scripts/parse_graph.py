@@ -98,6 +98,15 @@ def parse_ascii_dimacs(path):
     }
 
 
+def _binary_body(preamble, body, n):
+    # Some Insertions headers count the zero byte for row 1 as a terminator.
+    # Require both the trailing NUL and the exact one-byte deficit.
+    if n and preamble.endswith("\n\x00") and len(body) + 1 == sum(
+            (i + 7) // 8 for i in range(1, n + 1)):
+        return b"\x00" + body
+    return body
+
+
 def parse_binary_dimacs(path):
     """Parse the DIMACS II binary graph format (preamble length, preamble, bit matrix)."""
     with open(path, "rb") as f:
@@ -130,6 +139,7 @@ def parse_binary_dimacs(path):
                 except ValueError:
                     pass
 
+    body = _binary_body(preamble, body, declared_v)
     edge_count = 0
     self_loops = 0
     if declared_v:
@@ -252,6 +262,7 @@ def load_binary_edges(path):
     edges = set()
     self_loops = set()
     if num_vertices:
+        body = _binary_body(preamble, body, num_vertices)
         pos = 0
         for i in range(1, num_vertices + 1):
             row_bytes = (i + 7) // 8

@@ -13,7 +13,8 @@
     "edge_records": 70551,
     "unique_undirected_edges": 70551,
     "self_loops": 0,
-    "max_vertex_id": 378
+    "max_vertex_id": 378,
+    "normalized_sha256": "928c9aaf9832d34c94c3b063cf30c98d58158ea174ddb939aaf84421848008c4"
   },
   "format": {
     "name": "DIMACS",
@@ -46,20 +47,28 @@
       "is_lower_bound": false,
       "status": "historical-unverified"
     },
-    "optimum": null,
-    "lower_bound": null,
-    "upper_bound": null,
+    "optimum": 126,
+    "lower_bound": 126,
+    "upper_bound": 126,
     "status": "verified-proven-optimum",
-    "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null,
+    "solution_source": "https://arxiv.org/pdf/1207.4616#page=25",
+    "last_verified": "2026-12-31",
     "verified": {
       "value": 126,
       "value_type": "proven-optimum",
-      "citation": "P. R. J. \u00d6sterg\u00e5rd, \"A fast algorithm for the maximum clique problem\", Discrete Applied Mathematics 120 (2002) 197-207.",
-      "citation_url": "https://doi.org/10.1016/S0166-218X(01)00290-6",
-      "year": 2002,
-      "agrees_with_legacy_value": true,
-      "notes": "MANN_a27 (378 vertices, Steiner-triple derived) is a comparatively easy DIMACS clique instance and was solved to proven optimality well before 2002; Ostergard (2002) reconfirms omega=126."
+      "citation": "P. Prosser, Exact Algorithms for Maximum Clique, Table 1",
+      "citation_url": "https://arxiv.org/pdf/1207.4616#page=25",
+      "year": 2012,
+      "notes": null
+    },
+    "results": {
+      "maximum-clique": {
+        "lower_bound": 126,
+        "upper_bound": 126,
+        "optimum": 126,
+        "bks": 126,
+        "status": "proven-optimum"
+      }
     }
   },
   "tags": [],

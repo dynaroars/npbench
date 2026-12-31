@@ -11,7 +11,8 @@
     "vertices_declared": 1000,
     "edges_declared": 49629,
     "unique_undirected_edges": 49629,
-    "self_loops": 0
+    "self_loops": 0,
+    "normalized_sha256": "56c9be185826c289cc8951fdc98dc5bc9531a970224e6825fe58de3011f34325"
   },
   "format": {
     "name": "DIMACS",
@@ -49,12 +50,28 @@
       "status": "unknown"
     },
     "optimum": null,
-    "lower_bound": null,
-    "upper_bound": null,
-    "status": "unknown",
-    "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null,
-    "verified": null
+    "lower_bound": 10,
+    "upper_bound": 20,
+    "status": "verified-bounded",
+    "solution_source": "https://arxiv.org/pdf/1401.2184v2#page=8",
+    "last_verified": "2026-12-31",
+    "verified": {
+      "value": 20,
+      "value_type": "upper-bound",
+      "citation": "L. Moalic and A. Gondran, Variations on Memetic Algorithms for Graph Coloring Problems, Table 3",
+      "citation_url": "https://arxiv.org/pdf/1401.2184v2#page=8",
+      "year": 2016,
+      "notes": null
+    },
+    "results": {
+      "graph-coloring": {
+        "lower_bound": 10,
+        "upper_bound": 20,
+        "optimum": null,
+        "bks": 20,
+        "status": "bounded"
+      }
+    }
   },
   "tags": [],
   "relationships": []

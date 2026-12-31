@@ -11,7 +11,8 @@
     "vertices_declared": 5231,
     "edges_declared": 294902,
     "unique_undirected_edges": 294863,
-    "self_loops": 0
+    "self_loops": 0,
+    "normalized_sha256": "80ccf0e69681b3f4924065313c86a4956f2d74352ffeef3461d18d75d570e256"
   },
   "format": {
     "name": "DIMACS",

@@ -15,6 +15,12 @@ jobs:
           python-version: "3.x"
       - name: Validate catalog schema, ids, and archived-original checksums
         run: python3 scripts/validate_catalog.py
+      - name: Rebuild graph identities, bounds and solver comparisons
+        run: |
+          python3 scripts/graph_identity.py
+          python3 scripts/build_catalog.py
+          python3 scripts/compare_results.py
+          git diff --exit-code -- catalog/ reports/comparisons.csv
       - name: Validate search index is in sync with the catalog
         run: |
           python3 scripts/build_search_index.py
@@ -25,7 +31,7 @@ jobs:
       - name: Validate generated pages are in sync with the catalog
         run: |
           python3 scripts/build_pages.py
-          git diff --exit-code -- search/instance/ search/collection/ search/problem/ search/family/ search/open/ search/sitemap.xml search/robots.txt || {
+          git diff --exit-code -- search/instance/ search/collection/ search/problem/ search/family/ search/open/ search/results/ search/sitemap.xml search/robots.txt || {
             echo "::error::generated pages are out of date; run scripts/build_pages.py and commit the result.";
             exit 1;
           }
@@ -36,6 +42,33 @@ jobs:
             echo "::error::search/api/*.json is out of date; run scripts/build_api.py and commit the result.";
             exit 1;
           }
+      - uses: actions/checkout@v4
+        with:
+          repository: dynaroars/coloring
+          ref: 2150b6c25a7d4afa0e79e921d0401b1e04678a19
+          path: build/solver-src/coloring
+      - uses: actions/checkout@v4
+        with:
+          repository: dynaroars/maxclique
+          ref: 1e741802a5731ea365b933e9717dc304635bfc9a
+          path: build/solver-src/maxclique
+      - name: Check graph conversions, certificates and heuristic witnesses
+        run: |
+          python3 scripts/bhoslib.py --check
+          python3 scripts/clique_witnesses.py --check
+          python3 -m unittest discover -s scripts -p '*_test.py'
+          make -C solvers SOLVER_ROOT=../build/solver-src
+          python3 solvers/test_solvers.py
+          python3 solvers/check_trials.py
+          python3 solvers/scaling.py --check reports/scaling.csv
+          python3 solvers/adaptive.py --previous --check reports/adaptive.csv
+          python3 solvers/adaptive.py --suite diagnostic --check reports/diagnostic.csv
+          python3 solvers/adaptive.py --suite quality --seconds 1 --seeds 1 --check reports/quality-1.csv
+          python3 solvers/adaptive.py --suite quality --seconds 60 --seeds 1 --check reports/quality-60.csv
+          python3 solvers/endurance.py minute --check reports/endurance --previous
+          python3 solvers/endurance.py five --check reports/endurance --previous
+          python3 solvers/endurance.py thirty --check reports/endurance
+          python3 solvers/adaptive.py --suite quality --seconds 60 --seeds 1 --check reports/endurance/revisit.csv
       - name: Smoke-test the CLI and solution verifier
         run: |
           ./bin/npbench search DSJC500 --limit 1

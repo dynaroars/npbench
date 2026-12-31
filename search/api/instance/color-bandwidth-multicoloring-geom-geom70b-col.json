@@ -51,10 +51,19 @@
     "optimum": null,
     "lower_bound": null,
     "upper_bound": null,
-    "status": "not_researched",
+    "status": "multiple-objectives",
     "solution_source": null,
     "last_verified": null,
-    "verified": null
+    "verified": null,
+    "results": {
+      "bandwidth-coloring": {
+        "lower_bound": 47,
+        "upper_bound": 47,
+        "optimum": 47,
+        "bks": 47,
+        "status": "proven-optimum"
+      }
+    }
   },
   "tags": [],
   "relationships": []

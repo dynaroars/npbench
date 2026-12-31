@@ -5394,6 +5394,726 @@
     "issues": []
   },
   {
+    "path": "instances/clique/benchmarks/frb30-15-1.clq.b",
+    "filename": "frb30-15-1.clq.b",
+    "size_bytes": 12902,
+    "sha256": "ca8fd016d11b09454a6a88f97fbc12c193a2e9cd88d33b85d6fb977140e11b3a",
+    "git_blob_sha1": "445ac1244f5b2e8c68c575d4baed9879a486752e",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 450,
+      "declared_edges": 83198,
+      "decoded_undirected_edges": 83198,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 12882,
+      "actual_body_bytes": 12882
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb30-15-2.clq.b",
+    "filename": "frb30-15-2.clq.b",
+    "size_bytes": 12902,
+    "sha256": "cbdea46c1b0e2d6ac0eafcdba739b6e4a13d3a74119505c7558707f42d651193",
+    "git_blob_sha1": "8b608c285559047364271e4bc295e052b400981b",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 450,
+      "declared_edges": 83151,
+      "decoded_undirected_edges": 83151,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 12882,
+      "actual_body_bytes": 12882
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb30-15-3.clq.b",
+    "filename": "frb30-15-3.clq.b",
+    "size_bytes": 12902,
+    "sha256": "26f4e84575839c45f793701dd9dd3e93fbfe700fb2b86070fa215fcddf46a972",
+    "git_blob_sha1": "4ef1da1a74c2db07a292e2384e8346c8a71fb257",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 450,
+      "declared_edges": 83216,
+      "decoded_undirected_edges": 83216,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 12882,
+      "actual_body_bytes": 12882
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb30-15-4.clq.b",
+    "filename": "frb30-15-4.clq.b",
+    "size_bytes": 12902,
+    "sha256": "c184a93f38c4b0ab44acfda2e5a3f8155154395b124bc64be9814184888d9837",
+    "git_blob_sha1": "0fa5cb21be3874a3f5a62648d8c40cfb49db7aed",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 450,
+      "declared_edges": 83194,
+      "decoded_undirected_edges": 83194,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 12882,
+      "actual_body_bytes": 12882
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb30-15-5.clq.b",
+    "filename": "frb30-15-5.clq.b",
+    "size_bytes": 12902,
+    "sha256": "5f898d52d3d0f08edd7e75a28e143b3b6a61e5b49f4d305f534f29745d48adeb",
+    "git_blob_sha1": "2e2eb6200a287afebcbc76cddff5d9f906483837",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 450,
+      "declared_edges": 83231,
+      "decoded_undirected_edges": 83231,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 12882,
+      "actual_body_bytes": 12882
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb35-17-1.clq.b",
+    "filename": "frb35-17-1.clq.b",
+    "size_bytes": 22446,
+    "sha256": "783685eff70c2b2419f1c1896562d7222d04bc814b789fd1a41b5127f10f655f",
+    "git_blob_sha1": "8de59cad33e0530f67d59b75cd97422748aaa611",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 595,
+      "declared_edges": 148859,
+      "decoded_undirected_edges": 148859,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 22425,
+      "actual_body_bytes": 22425
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb35-17-2.clq.b",
+    "filename": "frb35-17-2.clq.b",
+    "size_bytes": 22446,
+    "sha256": "61e7941d8c09a760af979c8753dc38535d982d34791737b566b0e2f2faf4aa5e",
+    "git_blob_sha1": "9eeb5e832e4abe6f73f67f40f9271e8ed277b646",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 595,
+      "declared_edges": 148868,
+      "decoded_undirected_edges": 148868,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 22425,
+      "actual_body_bytes": 22425
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb35-17-3.clq.b",
+    "filename": "frb35-17-3.clq.b",
+    "size_bytes": 22446,
+    "sha256": "cfaf5c7bca25aab92b50fa62b5b9f7ba437db2293acc142c326bb68118b1bf71",
+    "git_blob_sha1": "7410f526cf46d1c6247c945d25e8ea44310d0cff",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 595,
+      "declared_edges": 148784,
+      "decoded_undirected_edges": 148784,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 22425,
+      "actual_body_bytes": 22425
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb35-17-4.clq.b",
+    "filename": "frb35-17-4.clq.b",
+    "size_bytes": 22446,
+    "sha256": "e41c6c3b782684d66ac827e78669939a777204dc3d62c48bcbf92c91ebdd055a",
+    "git_blob_sha1": "54b0064019384d790bf569734418b2c539e80ae5",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 595,
+      "declared_edges": 148873,
+      "decoded_undirected_edges": 148873,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 22425,
+      "actual_body_bytes": 22425
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb35-17-5.clq.b",
+    "filename": "frb35-17-5.clq.b",
+    "size_bytes": 22446,
+    "sha256": "8667374cd4b87623038c77848387181db3300cc092b6d633ecff9c7c2c4e3354",
+    "git_blob_sha1": "e9a1801622d17fb850710b000ea46e3a2e7d34b9",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 595,
+      "declared_edges": 148572,
+      "decoded_undirected_edges": 148572,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 22425,
+      "actual_body_bytes": 22425
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb40-19-1.clq.b",
+    "filename": "frb40-19-1.clq.b",
+    "size_bytes": 36501,
+    "sha256": "7702dfbec7ec8c692397dcfcabb021fa1f47b62c6f39ae2f6f15fff02d23d162",
+    "git_blob_sha1": "ff8841bc5e45ba6f8372d751def375ab2248a3e5",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 760,
+      "declared_edges": 247106,
+      "decoded_undirected_edges": 247106,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 36480,
+      "actual_body_bytes": 36480
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb40-19-2.clq.b",
+    "filename": "frb40-19-2.clq.b",
+    "size_bytes": 36501,
+    "sha256": "1fec65d7d84d73310333f2748f08bcf0df719ac53f395af8fa43422c7ca5ed48",
+    "git_blob_sha1": "8e5cc6c06581c63b1786a70c3e6e5b3963375a3b",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 760,
+      "declared_edges": 247157,
+      "decoded_undirected_edges": 247157,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 36480,
+      "actual_body_bytes": 36480
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb40-19-3.clq.b",
+    "filename": "frb40-19-3.clq.b",
+    "size_bytes": 36501,
+    "sha256": "b3bdf1d873e7d57ff77a354dafcacb3990d84a0f96f8d2337e526c016adebbbe",
+    "git_blob_sha1": "c92e72f66746562a68b44e7cdbc7518080b65367",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 760,
+      "declared_edges": 247325,
+      "decoded_undirected_edges": 247325,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 36480,
+      "actual_body_bytes": 36480
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb40-19-4.clq.b",
+    "filename": "frb40-19-4.clq.b",
+    "size_bytes": 36501,
+    "sha256": "b05bbbaaab2051f9485c21a7a3f05620f454bda0c660dbf375517c6468123536",
+    "git_blob_sha1": "5df7fc27de0f263c8ca4f82d742e8aac349dbb97",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 760,
+      "declared_edges": 246815,
+      "decoded_undirected_edges": 246815,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 36480,
+      "actual_body_bytes": 36480
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb40-19-5.clq.b",
+    "filename": "frb40-19-5.clq.b",
+    "size_bytes": 36501,
+    "sha256": "bf75fad92deb3714f887282cac9820397696ef9fe7c2270f4d2ca74a63b1e3f0",
+    "git_blob_sha1": "cb28b36434563bc9679c5f892d58c1d0faa4266e",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 760,
+      "declared_edges": 246801,
+      "decoded_undirected_edges": 246801,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 36480,
+      "actual_body_bytes": 36480
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb45-21-1.clq.b",
+    "filename": "frb45-21-1.clq.b",
+    "size_bytes": 56308,
+    "sha256": "5fc9aba661f5eccb28239f6bee7bb51bd1aa29192516664a02459efe3a567439",
+    "git_blob_sha1": "1d6aaa111840a6e547cb5114d71c318d24015e47",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 945,
+      "declared_edges": 386854,
+      "decoded_undirected_edges": 386854,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 56287,
+      "actual_body_bytes": 56287
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb45-21-2.clq.b",
+    "filename": "frb45-21-2.clq.b",
+    "size_bytes": 56308,
+    "sha256": "4b9b8c44fd3b15862c31d210ecf4d8730b7f619a4a29fe2b467200ecf31f0eee",
+    "git_blob_sha1": "1c62a394b2a873e7a9bffaab914382e597fb54b7",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 945,
+      "declared_edges": 387416,
+      "decoded_undirected_edges": 387416,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 56287,
+      "actual_body_bytes": 56287
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb45-21-3.clq.b",
+    "filename": "frb45-21-3.clq.b",
+    "size_bytes": 56308,
+    "sha256": "741d9d88084c71f8809493fd8ef2dc0b9f8a63cfbde8e5aec1b8a459824de1b9",
+    "git_blob_sha1": "35043d24cde0e55532456f6dd4babcf54f1cc8cd",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 945,
+      "declared_edges": 387795,
+      "decoded_undirected_edges": 387795,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 56287,
+      "actual_body_bytes": 56287
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb45-21-4.clq.b",
+    "filename": "frb45-21-4.clq.b",
+    "size_bytes": 56308,
+    "sha256": "5f409123299359a7292a3a2d0f5506893b3d0e396f6d32a5942fd793a85f2269",
+    "git_blob_sha1": "01b1a010c3a2d548cbc98ac3578d41d2d5d38095",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 945,
+      "declared_edges": 387491,
+      "decoded_undirected_edges": 387491,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 56287,
+      "actual_body_bytes": 56287
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb45-21-5.clq.b",
+    "filename": "frb45-21-5.clq.b",
+    "size_bytes": 56308,
+    "sha256": "1cbaec8451359ce0d2ee95d620cc80b6d071cdef377b1ac81724f080915a4fb9",
+    "git_blob_sha1": "7bc3afb859ae525c36b98299ab7d9225d12e28a8",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 945,
+      "declared_edges": 387461,
+      "decoded_undirected_edges": 387461,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 56287,
+      "actual_body_bytes": 56287
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb50-23-1.clq.b",
+    "filename": "frb50-23-1.clq.b",
+    "size_bytes": 83254,
+    "sha256": "2121af6f159e82977f2c5a7227780a1a85ca19297ec0a4f5b785795727f9c37c",
+    "git_blob_sha1": "b80a1cc64fe5e57462c879a021c99d65b0b57f88",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 1150,
+      "declared_edges": 580603,
+      "decoded_undirected_edges": 580603,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 83232,
+      "actual_body_bytes": 83232
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb50-23-2.clq.b",
+    "filename": "frb50-23-2.clq.b",
+    "size_bytes": 83254,
+    "sha256": "d633ca140f54668e18772a1b9b3dca3fe9bb4aac9b2cc5d4140dd68da4275f32",
+    "git_blob_sha1": "de599246610f1eabf255a5a026fb5625bff9ce52",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 1150,
+      "declared_edges": 579824,
+      "decoded_undirected_edges": 579824,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 83232,
+      "actual_body_bytes": 83232
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb50-23-3.clq.b",
+    "filename": "frb50-23-3.clq.b",
+    "size_bytes": 83254,
+    "sha256": "a3e442f1f0be8004832f9d105c278395a9cd6093ad7d05490aa97f18c74fdcbd",
+    "git_blob_sha1": "42e0353c44a9c3ba7a154db1233509d710b8e591",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 1150,
+      "declared_edges": 579607,
+      "decoded_undirected_edges": 579607,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 83232,
+      "actual_body_bytes": 83232
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb50-23-4.clq.b",
+    "filename": "frb50-23-4.clq.b",
+    "size_bytes": 83254,
+    "sha256": "a589dfceb449b7e5710e94c02810ac47585f5261a8b43d1f6314e96a9b9d17da",
+    "git_blob_sha1": "4197720cf5a52f5b382a2fd856f3bbb0349d29e0",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 1150,
+      "declared_edges": 580417,
+      "decoded_undirected_edges": 580417,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 83232,
+      "actual_body_bytes": 83232
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb50-23-5.clq.b",
+    "filename": "frb50-23-5.clq.b",
+    "size_bytes": 83254,
+    "sha256": "1eff14470056e78b17c1958a46447f2850729167fafee5f363f5a4edd99a30b6",
+    "git_blob_sha1": "c30bcf8bb8d580eec51fdb5ec8d60a41634ae4b7",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 1150,
+      "declared_edges": 580640,
+      "decoded_undirected_edges": 580640,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 83232,
+      "actual_body_bytes": 83232
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb53-24-1.clq.b",
+    "filename": "frb53-24-1.clq.b",
+    "size_bytes": 101782,
+    "sha256": "90dfee78168a77895cebea47e5e87b71a174b51edbf04cba0db04d9c9566bc3a",
+    "git_blob_sha1": "1d2b676a2faae9c4addc42300b1c88ced2e74b38",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 1272,
+      "declared_edges": 714129,
+      "decoded_undirected_edges": 714129,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 101760,
+      "actual_body_bytes": 101760
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb53-24-2.clq.b",
+    "filename": "frb53-24-2.clq.b",
+    "size_bytes": 101782,
+    "sha256": "8e55304d15ebdaa342f81abedbf4ca9b6e8c53bae93a14cfa21fbba5e4e4f889",
+    "git_blob_sha1": "6cccd16ccb6356b608996489000f548862fe602b",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 1272,
+      "declared_edges": 714067,
+      "decoded_undirected_edges": 714067,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 101760,
+      "actual_body_bytes": 101760
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb53-24-3.clq.b",
+    "filename": "frb53-24-3.clq.b",
+    "size_bytes": 101782,
+    "sha256": "27c6a5e964c12fe1af7d13ceeebd2b439e7a5b7de8414db552fe022653686ce2",
+    "git_blob_sha1": "7153605bc3b26deae343807d489d63677164b622",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 1272,
+      "declared_edges": 714229,
+      "decoded_undirected_edges": 714229,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 101760,
+      "actual_body_bytes": 101760
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb53-24-4.clq.b",
+    "filename": "frb53-24-4.clq.b",
+    "size_bytes": 101782,
+    "sha256": "eb7b839ea741be716119ff321c6368b8deb43b5ecf2092fa3acd653a7111174f",
+    "git_blob_sha1": "3bdbc3b45a52fe8e9bb6e8b80b0845ba36a51e25",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 1272,
+      "declared_edges": 714048,
+      "decoded_undirected_edges": 714048,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 101760,
+      "actual_body_bytes": 101760
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb53-24-5.clq.b",
+    "filename": "frb53-24-5.clq.b",
+    "size_bytes": 101782,
+    "sha256": "367fd531d5a4fba63493ff365a1c409756a1eda16f08bac01ad1ce5cd59fc48a",
+    "git_blob_sha1": "b130a4877c162fafbf3385aa0ff0716c39980b21",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 1272,
+      "declared_edges": 714130,
+      "decoded_undirected_edges": 714130,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 101760,
+      "actual_body_bytes": 101760
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb56-25-1.clq.b",
+    "filename": "frb56-25-1.clq.b",
+    "size_bytes": 123222,
+    "sha256": "15ed3d141158f8a03b14b676039b71cebfe283fe35e1125117227e89c50c86c6",
+    "git_blob_sha1": "edb44bc7243059e1c72555d63dee0575fee9ba99",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 1400,
+      "declared_edges": 869624,
+      "decoded_undirected_edges": 869624,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 123200,
+      "actual_body_bytes": 123200
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb56-25-2.clq.b",
+    "filename": "frb56-25-2.clq.b",
+    "size_bytes": 123222,
+    "sha256": "c00b8eb6b2ca75377cc581cdb7385125e7dc8a1432e2d0c4d6ea9e6a890c40c6",
+    "git_blob_sha1": "41e57a41bc09388160e2694aba32141d52697e23",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 1400,
+      "declared_edges": 869899,
+      "decoded_undirected_edges": 869899,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 123200,
+      "actual_body_bytes": 123200
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb56-25-3.clq.b",
+    "filename": "frb56-25-3.clq.b",
+    "size_bytes": 123222,
+    "sha256": "5b94f01f90a3fd8109cfd452302080fad715e9521332426b447ffa2da22df56f",
+    "git_blob_sha1": "a82df5247db95e87bc65f769d49b9bc614c665f4",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 1400,
+      "declared_edges": 869921,
+      "decoded_undirected_edges": 869921,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 123200,
+      "actual_body_bytes": 123200
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb56-25-4.clq.b",
+    "filename": "frb56-25-4.clq.b",
+    "size_bytes": 123222,
+    "sha256": "f1f52dd418e9f488843d6c34bb830d8fe54a90f943dca7e479f681e06b171f37",
+    "git_blob_sha1": "00c6ab25fb078c3e4b575f6d8337bfa590292fd7",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 1400,
+      "declared_edges": 869262,
+      "decoded_undirected_edges": 869262,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 123200,
+      "actual_body_bytes": 123200
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb56-25-5.clq.b",
+    "filename": "frb56-25-5.clq.b",
+    "size_bytes": 123222,
+    "sha256": "4309234ced6a7d1c489a11e5bca33c960e4c9d48995787d19092a034c84e8bc6",
+    "git_blob_sha1": "d189d3f1d438d0dc4f3231ace3e2fad57731fe91",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 1400,
+      "declared_edges": 869699,
+      "decoded_undirected_edges": 869699,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 123200,
+      "actual_body_bytes": 123200
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb59-26-1.clq.b",
+    "filename": "frb59-26-1.clq.b",
+    "size_bytes": 147863,
+    "sha256": "33d81d6ef16e40a43edcd427bfbfe907e4a0bc5c7ea480cd318a965e80cf0daa",
+    "git_blob_sha1": "1d392e3e13a583e48a521753cb4962a90154b51b",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 1534,
+      "declared_edges": 1049256,
+      "decoded_undirected_edges": 1049256,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 147840,
+      "actual_body_bytes": 147840
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb59-26-2.clq.b",
+    "filename": "frb59-26-2.clq.b",
+    "size_bytes": 147863,
+    "sha256": "9a414d61a0b1d30541e09a61da0295425f11b511775fe200f5d957c4cff7fa8a",
+    "git_blob_sha1": "f5024ce4e757ccf98ca312e7bfab33bac278d22f",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 1534,
+      "declared_edges": 1049648,
+      "decoded_undirected_edges": 1049648,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 147840,
+      "actual_body_bytes": 147840
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb59-26-3.clq.b",
+    "filename": "frb59-26-3.clq.b",
+    "size_bytes": 147863,
+    "sha256": "3aef17f5197390da63d61f3e5d0bff7359783b0f2ebc7cfb9ec85d8dcb1a624e",
+    "git_blob_sha1": "01934d30ca80e6dc906d4b2afe7e42cfa2614ecc",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 1534,
+      "declared_edges": 1049729,
+      "decoded_undirected_edges": 1049729,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 147840,
+      "actual_body_bytes": 147840
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb59-26-4.clq.b",
+    "filename": "frb59-26-4.clq.b",
+    "size_bytes": 147863,
+    "sha256": "69ca084d3d13c5fd33b5657827a6a5c59851ac339cf4c03558b17912291d702a",
+    "git_blob_sha1": "279a7949aa83686212fac2b3b4a467275aefa800",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 1534,
+      "declared_edges": 1048800,
+      "decoded_undirected_edges": 1048800,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 147840,
+      "actual_body_bytes": 147840
+    },
+    "issues": []
+  },
+  {
+    "path": "instances/clique/benchmarks/frb59-26-5.clq.b",
+    "filename": "frb59-26-5.clq.b",
+    "size_bytes": 147863,
+    "sha256": "7a17fe5b7f1f150eca223ed750a9e9009f1132cd0dfa1d480e8f4cd90e36dc0d",
+    "git_blob_sha1": "4ef2731fae144cc8c5ed10aaa20db270dbe0caf0",
+    "kind": "binary_dimacs",
+    "parsed": {
+      "problem_type": "edge",
+      "declared_vertices": 1534,
+      "declared_edges": 1049829,
+      "decoded_undirected_edges": 1049829,
+      "decoded_self_loops": 0,
+      "expected_body_bytes": 147840,
+      "actual_body_bytes": 147840
+    },
+    "issues": []
+  },
+  {
     "path": "instances/coloring/bandwidth_multicolor/GEOM/GEOM100.col",
     "filename": "GEOM100.col",
     "size_bytes": 14550,
@@ -6321,7 +7041,7 @@
     "filename": "1-FullIns_3g.col",
     "size_bytes": 1116,
     "sha256": "d1245bc4b54c61a340062f4a73424a6aea3083e184f3c59f21b6fdf3f106c2ee",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "04816c009dc8576706b8543615a0ff8b6225b8e9",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6346,7 +7066,7 @@
     "filename": "1-FullIns_3gb.col",
     "size_bytes": 1128,
     "sha256": "30dfb74761a29ea744c251cdb1e09cdea8657e00105323a310ac70fb317fc239",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "bf70c0da29a0d02966adae796f4501662424be8e",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6371,7 +7091,7 @@
     "filename": "1-FullIns_4g.col",
     "size_bytes": 5445,
     "sha256": "bc27969a94cc724adbf0db0f1b1ea14af1f1207939d9dfbd3e5170e52d2ab0b9",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "1b6e4290bc64b977bf7b887b3cf98e41c5281282",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6396,7 +7116,7 @@
     "filename": "1-FullIns_4gb.col",
     "size_bytes": 5497,
     "sha256": "e4c1149a076b02919d853321cb87c60ab06358901038feeff2338738ab50a555",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "61ec292d21c5530ebab0d1074d3f4a32c87f4566",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6421,7 +7141,7 @@
     "filename": "1-FullIns_5g.col",
     "size_bytes": 32061,
     "sha256": "c6b5ddfe5ca52f52700c3fcb4a3259553077c76d84b688fe52d6b16af6fba2df",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "f2aa0ebc274051c8b6af5c8c33055bcaaf7a80b5",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6446,7 +7166,7 @@
     "filename": "1-FullIns_5gb.col",
     "size_bytes": 32235,
     "sha256": "8062ae613c2e3056fb2134768a5045546a80cf7a75bf3f0a93c769e11d9286c1",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "5626b54aa64889abc7f1f23393c288c78cf8ccf2",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6471,7 +7191,7 @@
     "filename": "1-Insertions_4g.col",
     "size_bytes": 2422,
     "sha256": "4f6dcf807bd90f5263747c3ebbfad1a426094d5d90c02f2294bd17befeedf37f",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "9142f34ce6e0c021c1589a1bd8d078cd03b12aa3",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6496,7 +7216,7 @@
     "filename": "1-Insertions_4gb.col",
     "size_bytes": 2459,
     "sha256": "2ae0fad564cf9e5817adf9e463c0f306ab31f39c84e368c763f5b72e3d9b6405",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "7ef9ecad26a866737a21f226059f062499b32706",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6521,7 +7241,7 @@
     "filename": "1-Insertions_5g.col",
     "size_bytes": 12390,
     "sha256": "ca642c92d91c80319666eb893d82ce834da876188cbdb1dd765812a36659ee54",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "0d78c89b4fc8c3ad8e8e5ced461ea56fa23c09f2",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6546,7 +7266,7 @@
     "filename": "1-Insertions_5gb.col",
     "size_bytes": 12507,
     "sha256": "5c38438a6c9e0e029ee6f5c9a672e6783c0911776973f4657185eb98b2ea57ff",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "dca15f2003cd558ea31ee63d4f60d856e32be4e1",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6571,7 +7291,7 @@
     "filename": "1-Insertions_6g.col",
     "size_bytes": 65162,
     "sha256": "d9e362b98db79934eab3ba649198f6599f09cf6f7c370f236c43d7922b7f6243",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "c39c9afad9eb089b2102fe0d9381bbbb990e0f4f",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6596,7 +7316,7 @@
     "filename": "1-Insertions_6gb.col",
     "size_bytes": 65484,
     "sha256": "c0c4fc15400b2ada0d6ccede0b9f9298a523a4649f68d9640f1eca31365059b0",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "9e7f8692b6133ab8ddbd255186fe7932b66d1547",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6621,7 +7341,7 @@
     "filename": "2-FullIns_3g.col",
     "size_bytes": 2080,
     "sha256": "c2eb127280a17f0e50d186bda928881b9c2e1a454f3df03b832d88aa506d0da0",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "9eea34c1b20e82a1b926bd4d21fdcbd021dc2be1",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6646,7 +7366,7 @@
     "filename": "2-FullIns_3gb.col",
     "size_bytes": 2108,
     "sha256": "ffcbff84e48897f892656288595bf35abeeb9ca1ba294357a3b27935ffec7e59",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "269b344387048460882e90f2c42e5f0fb0ef1d17",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6671,7 +7391,7 @@
     "filename": "2-FullIns_4g.col",
     "size_bytes": 16342,
     "sha256": "e2d236c5fbf208ea89ab4e2d5a5f819331e0d8ade3b6d0138cf08fac30a407ef",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "002a76a3eaf76b51fa32016a9b9621485f333bc2",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6696,7 +7416,7 @@
     "filename": "2-FullIns_4gb.col",
     "size_bytes": 16440,
     "sha256": "20c344a3fcf89ad57ff45d4193b48dad1472d1583e9bd02eb087a446dfd7b333",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "9efb6a009225bea13dda4ce401209ba888e8a821",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6721,7 +7441,7 @@
     "filename": "2-FullIns_5g.col",
     "size_bytes": 125634,
     "sha256": "06cd2f1ba43fcc234c90a8a3ac3295ebb5d44dcd7d19ff127e572e9091fbd8f6",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "3ea093a1e51cdff985796ef742fcdd1b64bddbec",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6746,7 +7466,7 @@
     "filename": "2-FullIns_5gb.col",
     "size_bytes": 126096,
     "sha256": "a06b8bb1156b7b8adf13072106c0fd2452f36838f02bc6521468fefc5982cb7d",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "fe94b82399bfafc3367d3396476700c8f58cddab",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6771,7 +7491,7 @@
     "filename": "2-Insertions_3g.col",
     "size_bytes": 967,
     "sha256": "45060280c4e1adfea1db43da822918a3e4c1ecae692b8033526b40d750c01a86",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "509d3afb75758b3a8b814c92a4ade5e3395bbadd",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6796,7 +7516,7 @@
     "filename": "2-Insertions_3gb.col",
     "size_bytes": 986,
     "sha256": "04ea68240d3dfd2ec9f0617de18f306bce76c420bccb72d3152912d57b905ab8",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "9133f92c2f6e25ffeea115ef8844f03221b3606a",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6821,7 +7541,7 @@
     "filename": "2-Insertions_4g.col",
     "size_bytes": 5825,
     "sha256": "248ad9c6d8ebd593aac9dd467961c226c95f11c074427ba12dee94b8f42d28f6",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "56be826351f1ace1e097989f4eaca2fd10e3d12d",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6846,7 +7566,7 @@
     "filename": "2-Insertions_4gb.col",
     "size_bytes": 5915,
     "sha256": "13d9d940b676f42ec0dc71d278be7ed124fdd1e07c3cd4c1b27628279236fbd0",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "41ba866fe7291bf0060b14701c6ee9356908a4d5",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6871,7 +7591,7 @@
     "filename": "2-Insertions_5g.col",
     "size_bytes": 42512,
     "sha256": "474f4d9623321a44c068d0c328b97f1222e5eda7f6522cf5ae91c0c8a0a3b43e",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "24cc5df9191ee601876c1d6dbc2e7eee37cf0103",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6896,7 +7616,7 @@
     "filename": "2-Insertions_5gb.col",
     "size_bytes": 42831,
     "sha256": "da57347452cebfd2c4eef3d16058efe20ab4eef46ae0e3c169e51be74c6872de",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "2c8851243d17f92978b82667e5e610327ca77fa0",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6921,7 +7641,7 @@
     "filename": "3-FullIns_3g.col",
     "size_bytes": 3440,
     "sha256": "71c2ade8bbb614a3ffdac5ba5645d0f51f5714fd4be33e4b51c1771412ce30a1",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "f0e83381eb1e8656d24257685926f028b43b9b11",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6946,7 +7666,7 @@
     "filename": "3-FullIns_3gb.col",
     "size_bytes": 3483,
     "sha256": "f8454734168678e8c9cb4c6067f5b40d573f2430a0a6a2cb44a5c57f404db02a",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "de02670e5cdfb63bf4b544b1ccaa58a083958473",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6971,7 +7691,7 @@
     "filename": "3-FullIns_4g.col",
     "size_bytes": 36762,
     "sha256": "2e01b09829a5a73f7b66dc39a23802615eda95bf9f6ce56d4db8e405f5270451",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "d1c496b92c252b94e944f514e63b682f51560bde",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -6996,7 +7716,7 @@
     "filename": "3-FullIns_4gb.col",
     "size_bytes": 36994,
     "sha256": "ccd4a0d86818e426f06e22535df81696a29cb0d4a5b5d186d98fc898fdbaa944",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "5228708eff22d9279110a579d16e7e3fe86a3dbd",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7021,7 +7741,7 @@
     "filename": "3-FullIns_5g.col",
     "size_bytes": 383308,
     "sha256": "4c756d24f1ffb80f47835ed3d01567415dec6297af51b84babff65bd4a6a436e",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "caefe9d33efe34e0fbf8155c1fa99fadb837094c",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7046,7 +7766,7 @@
     "filename": "3-FullIns_5gb.col",
     "size_bytes": 384415,
     "sha256": "b1cd9b6b373bb59a530c6471fcceecef7db52a68cef6b36bd1382138924dcd72",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "87dd44c4621f6443e6fa65ba7d914e6ae09c5506",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7071,7 +7791,7 @@
     "filename": "3-Insertions_3g.col",
     "size_bytes": 1405,
     "sha256": "7c634c043daa7a19ad4633dbe522b94511da161c4f07260d8bbca5e7cb4a787b",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "92d7c63bf02ffe8beab2d3e50c6069c2e762c5e6",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7096,7 +7816,7 @@
     "filename": "3-Insertions_3gb.col",
     "size_bytes": 1440,
     "sha256": "7e7bcf35b8b43213a0d3bfa5b1872c167d0d14390ed1d38bd0fc34cfa825c13e",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "1c9009f226cc2e262ce4cc9bd53323d969186d3e",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7121,7 +7841,7 @@
     "filename": "3-Insertions_4g.col",
     "size_bytes": 11924,
     "sha256": "eca0a4f6369a6b6aa44b3091e2117bc8b2be243dee316f421593c77bd505b66e",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "a185fba62c77af91fc8c3f2a2ef21205ef028e17",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7146,7 +7866,7 @@
     "filename": "3-Insertions_4gb.col",
     "size_bytes": 12094,
     "sha256": "5685487716a07baf0028453cef39999c005271b29f8a068d7dd95ee0b9a30107",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "0eb00fb3b5b04857f12361d4fab7c4fce6c961de",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7171,7 +7891,7 @@
     "filename": "3-Insertions_5g.col",
     "size_bytes": 111340,
     "sha256": "c504c4e7293c04698ff2155669cfded209136cd80dbca0c2e1508c06c595a86e",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "e8ca472e4aa3bb8ecb7d208592c5a947a45abe1f",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7196,7 +7916,7 @@
     "filename": "3-Insertions_5gb.col",
     "size_bytes": 112106,
     "sha256": "489d553f5d692b9b90db54f236a5f8731e3aa5b02d3ad52cf1d812fcedcd3a7d",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "dc5c3f19f092e0bc912a6940545ff2ed3f712e08",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7221,7 +7941,7 @@
     "filename": "4-FullIns_3g.col",
     "size_bytes": 5461,
     "sha256": "cbb3731114f55234de0ee3873350613c94073875d6c9880dde8d032b63c96759",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "9e2ab1f9a578c0a19dfd36a1ee6a4e777d78b237",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7246,7 +7966,7 @@
     "filename": "4-FullIns_3gb.col",
     "size_bytes": 5519,
     "sha256": "155c2d2c8dcc7366adb2c59330cab11e4c82dc8a5a97655bf1913808875096cd",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "c47a910219845206c6e43348caa79f1b6fc3bc2e",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7271,7 +7991,7 @@
     "filename": "4-FullIns_4g.col",
     "size_bytes": 70235,
     "sha256": "7e2f15c9dd8c87b86ac093fbaa1439aa060b74e4cc0ffa88cdbc7c99ad7e0b54",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "e9dd010c806d6e2f4a4c4e7402d7ff4d6b46dca0",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7296,7 +8016,7 @@
     "filename": "4-FullIns_4gb.col",
     "size_bytes": 70602,
     "sha256": "b2c8c3b3886bac40c38cf1f48395af80795737c2700d86b6de98671683752ab3",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "e97b3321c95ca3d961d10b72b334d4b5e4f296c8",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7321,7 +8041,7 @@
     "filename": "4-FullIns_5g.col",
     "size_bytes": 921503,
     "sha256": "675a3afbf5dacde4de3eb233eed0bc3eb406852bc4c4a0cda2378e51837ca844",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "f3296ab4a589edaf35642900d5c313b251fc52d5",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7346,7 +8066,7 @@
     "filename": "4-FullIns_5gb.col",
     "size_bytes": 923767,
     "sha256": "744f081fc03f22e2aa96830262e52282b36360fd663a8ece2ad2d5e782aeb4f8",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "f88799f7324ac51cc5775c92bc091d4ed032dad9",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7371,7 +8091,7 @@
     "filename": "4-Insertions_3g.col",
     "size_bytes": 1934,
     "sha256": "623478904b9cfe47158b165b90310042a2e5dfb04137cb662e78699a50ab1e86",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "38082e52b18330687172435234d2eb1888c10b16",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7396,7 +8116,7 @@
     "filename": "4-Insertions_3gb.col",
     "size_bytes": 1976,
     "sha256": "c516b4907b23ad5113ec53ac8f8d181c3eadf3ba7077fc342a48903fbb6d3227",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "e76f3eed389dac5acc8796fc992f380c4ba425a3",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7421,7 +8141,7 @@
     "filename": "4-Insertions_4g.col",
     "size_bytes": 20966,
     "sha256": "cb0adb0c0e821d389a6c52b1f4d4216db1a8d5625f437aea8abd3830eafab0a5",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "17375d0e4b670446eaf26bc6fc2b40df9c97ad50",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7446,7 +8166,7 @@
     "filename": "4-Insertions_4gb.col",
     "size_bytes": 21216,
     "sha256": "f594720afbb856513c56802240b954757c5c319bfb76acc544ed783ce2460294",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "c5c37a4e9f1e9f8a05bc55003bd44ead42eb76f1",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7471,7 +8191,7 @@
     "filename": "5-FullIns_3g.col",
     "size_bytes": 8224,
     "sha256": "754f35647a1485a813346cc06f450dd6d4b14bde2120774a1171a6b3c81230b8",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "330d70de2dd72b3bc2ea72f57262a8eba725775b",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7496,7 +8216,7 @@
     "filename": "5-FullIns_3gb.col",
     "size_bytes": 8311,
     "sha256": "314260603fe8c86fe920c776a6f2579d2bf9e05706f2447c012ac3061ef06ceb",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "c82f44e0b1c0ca5df31e53ac01d5122b984694ea",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7521,7 +8241,7 @@
     "filename": "5-FullIns_4g.col",
     "size_bytes": 122963,
     "sha256": "5ab18d53d5cdad211f20574035337d6f2f8b09a175a3cc3b0a495e8f4aebbb03",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "630a39fe78043622d9f6682424798f8b199eef16",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7546,7 +8266,7 @@
     "filename": "5-FullIns_4gb.col",
     "size_bytes": 123575,
     "sha256": "9fbb7f49fdcd7c51e67835912328fc3d73ea6970f3d098b9b13d476c6c6d656b",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "5784f731ae23e90223331209d40443151e47ee9a",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7571,7 +8291,7 @@
     "filename": "DSJC1000.1g.col",
     "size_bytes": 494007,
     "sha256": "66d9672df2bd1a022e74c000745ef46d231e5f628e9af9b4f0305b30db7244b9",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "4ac81105fe959bcad007b924b357604b093322f2",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7596,7 +8316,7 @@
     "filename": "DSJC1000.1gb.col",
     "size_bytes": 494548,
     "sha256": "719ed9541ac38489b055ec98d04a08464e4808a911472866d7a78abfc9626b99",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "4345a795f14c2ac4adf4fe0ecff7b1436a2fcf30",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7621,7 +8341,7 @@
     "filename": "DSJC1000.5g.col",
     "size_bytes": 2453286,
     "sha256": "1c36c16e983a52ac5f3c5f6728ea44b3ca9c6dcd9865dc7ea8f3e824a150cfad",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "1eab4db4f89660c33d50d830a10ede0332973ae1",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7646,7 +8366,7 @@
     "filename": "DSJC1000.5gb.col",
     "size_bytes": 2453839,
     "sha256": "6433966599e31c8dd4160b7ec76660d301b5d030ab53ac1eeee8beac1ba4d172",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "21000b880a27eb13b40c633e3059fbfa6632df81",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7671,7 +8391,7 @@
     "filename": "DSJC1000.9g.col",
     "size_bytes": 4406776,
     "sha256": "aaca7261da74860df0440932fc5fec1b9040433b4c819daaa0e9acae1b61e99e",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "b597b520b1203e4eb8b21268babeb23ad85f8d31",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7696,7 +8416,7 @@
     "filename": "DSJC1000.9gb.col",
     "size_bytes": 4407334,
     "sha256": "cf2f6178f82e1eb8e6f37247dc98a81b465a80e73a19ba7ef5c2fc01ba8341fd",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "2a136fcda1b687977f1bf648c6239a7b75c734e5",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7871,7 +8591,7 @@
     "filename": "DSJC250.1g.col",
     "size_bytes": 31744,
     "sha256": "929c1a5910b7a751948ad9cae158f32cab6b21d27e4804b89071b47a772de195",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "6dd93991a8265b6d7f8b3486403b98c2dc37568f",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7896,7 +8616,7 @@
     "filename": "DSJC250.1gb.col",
     "size_bytes": 31879,
     "sha256": "7935cac6dad1134bea888e6fbaaacab34eb81ef5011dfda39615d1bf9f6f4731",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "5237e15d8061ba37966689071144c0d7eb9de962",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7921,7 +8641,7 @@
     "filename": "DSJC250.5g.col",
     "size_bytes": 145477,
     "sha256": "8ee2734b1c1dca1b6f461cd5847b5f72c17f129e1646c176e6fb990fd3f64709",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "69d0e60b27130548c100336ce44666ba43ba5284",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7946,7 +8666,7 @@
     "filename": "DSJC250.5gb.col",
     "size_bytes": 145624,
     "sha256": "d8ae7a1064aff005ac5600047dc6cf691fbd7dc0d046c19cb7075fb9bf47876d",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "5ca82bd7da910836d60913f10c17ca3c378957d0",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7971,7 +8691,7 @@
     "filename": "DSJC250.9g.col",
     "size_bytes": 257295,
     "sha256": "2001a924bc2c43448a02985a385f729912b00696b4b8473bad819e774ec9ed9a",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "70a75aa781fe1af6020adafc0d868a23917d6daf",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -7996,7 +8716,7 @@
     "filename": "DSJC250.9gb.col",
     "size_bytes": 257442,
     "sha256": "3fe85c31f2307c048f144129c2ba3ef82e240e7f283e91726454b6a73b962b09",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "a8456349132d1c51ef9b1f94eb86bf25c3feca25",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -8021,7 +8741,7 @@
     "filename": "DSJC500.1g.col",
     "size_bytes": 123503,
     "sha256": "699b220bf922ec4169187050ba07214dabcb60ed2148f6e9fa7c6ce28dca985a",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "22046ac215110d4606532a3e5068ae049aafe1b9",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -8046,7 +8766,7 @@
     "filename": "DSJC500.1gb.col",
     "size_bytes": 123787,
     "sha256": "f7c883197494846552e63a36807f0ae9c4831a88645bf66de1b2e099c376b782",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "b1c5ecf64a207e002b3e41d2759db2093a4c2ae3",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -8071,7 +8791,7 @@
     "filename": "DSJC500.5g.col",
     "size_bytes": 603404,
     "sha256": "22cbc8b5523ea20f1110b34044ffbe5abbe2a6bbafa67b9056ffeebe9ffb48fe",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "fdd8f56807122ba20a96e137c4be60d8ea3453d3",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -8096,7 +8816,7 @@
     "filename": "DSJC500.5gb.col",
     "size_bytes": 603682,
     "sha256": "6cbde28082ef81c4b4f54a3b3330245b588d6cea6635c991ad1bfc15becbc631",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "5c668f18bef4ee69fbcc89adadbf7fcb837711bd",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -8121,7 +8841,7 @@
     "filename": "DSJC500.9g.col",
     "size_bytes": 1080157,
     "sha256": "277b8792913ed187ac654976380a4ad19920117c628e66e59eb9b1597f8e4d3a",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "506e247854b28701fa7a5cd51cbfa3a92a3135f3",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -8148,7 +8868,7 @@
     "filename": "DSJC500.9gb.col",
     "size_bytes": 1080437,
     "sha256": "b3592b12a9fadf69ace3da39ec40895ace05090205f73b2205790da5813b8d68",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "fb7fb7278a866bd813cf6e6543e94f5c347f124a",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -8175,7 +8895,7 @@
     "filename": "DSJR500.1cg.col",
     "size_bytes": 1165088,
     "sha256": "f2e8e7c6dd85912bd0ab2cd83e001cba1b2913ed08d53c2049435900cff0556f",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "75ee36b18c00da1adca6b71db1dd829f20c2cf85",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -8200,7 +8920,7 @@
     "filename": "DSJR500.1cgb.col",
     "size_bytes": 1165363,
     "sha256": "0c018a845df2b1a424c5f2e4d5b5c55d0ab21b60c304d798331fa9b02712b53e",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "0168d780a814ecbd850e8d88122f45c7daacfb4c",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -8225,7 +8945,7 @@
     "filename": "DSJR500.1g.col",
     "size_bytes": 38659,
     "sha256": "65cf29dfe2e282ed098b44f4ba8c4197351911a2296419d8a43cc1153b4d676f",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "4a194bf72a1f8e01b3439b34c919db5fd0c30bfc",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -8250,7 +8970,7 @@
     "filename": "DSJR500.1gb.col",
     "size_bytes": 38932,
     "sha256": "1dfa486b97a12461e0e4985c756918cab59dd4b0febc750c558d5729f4def428",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "4b5fe4481812bd61b14c86f00d183ab051228228",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -8275,7 +8995,7 @@
     "filename": "DSJR500.5g.col",
     "size_bytes": 567702,
     "sha256": "4b6862ad69cdcf785e2983e82685a264994de142a976428712f2524d99d71a82",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "d083a66c228affa4b5bc70736c50987ef1c37dd4",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -8300,7 +9020,7 @@
     "filename": "DSJR500.5gb.col",
     "size_bytes": 567993,
     "sha256": "2d96b631c751e04ac57b9f25f2cef687a5ea90211210b652f5d5102b64d10f8b",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "c592d95aeb37b52a2fd16d156eb0648a4718698c",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -8775,7 +9495,7 @@
     "filename": "abb313GPIAg.col",
     "size_bytes": 555138,
     "sha256": "0f3b33665f0982a0d7cfe8a59382dd3a90495af34b91c0a74f577de21754e044",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "d64e4f5b344e85074bfe7f115b375000be4e1de9",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -8803,7 +9523,7 @@
     "filename": "abb313GPIAgb.col",
     "size_bytes": 555986,
     "sha256": "34c08e013681c5ec67efde877e16de896bd61caa37fb104699ebcfa34ae36bdc",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "b33ad259d7976a2d41b69de6094548c59008bbcc",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -8831,7 +9551,7 @@
     "filename": "annag.col",
     "size_bytes": 9493,
     "sha256": "4bcfb4fe0804e128e975b2242b70a3efccc96217268072d75d52fa998ba4eda8",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "db6d86d9b670a33a8cd1ed254d91f2a5603ab5bd",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -8858,7 +9578,7 @@
     "filename": "annagb.col",
     "size_bytes": 9570,
     "sha256": "6aa64ffdeda588cecd463c10ecad0f8b7c9a8969896ee592d1253b9b97c6101c",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "ca4893995247e81e49c7703a49e6cd054cc8d2f7",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -8885,7 +9605,7 @@
     "filename": "ash331GPIAg.col",
     "size_bytes": 58437,
     "sha256": "31f69480600a7cbc235fcd9dea005670f0c726193688045eb79b9366e959ee85",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "eca10c60a68d68a7afb972334ab51e251a507f5c",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -8913,7 +9633,7 @@
     "filename": "ash331GPIAgb.col",
     "size_bytes": 58776,
     "sha256": "df25c4143ba2fb41e8c2f419f952042a60ce6ba04cc331b81825c18ddb7923ca",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "8ad6c264db123cb235f7672cdc4f7c3508efb735",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -8941,7 +9661,7 @@
     "filename": "ash608GPIAg.col",
     "size_bytes": 97952,
     "sha256": "8771459230873f448117c89d5e9bf13a5d99463ead22eec296423cf9ec17dcb4",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "6557aca6336d2feee1013fc4642191029ae63105",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -8966,7 +9686,7 @@
     "filename": "ash608GPIAgb.col",
     "size_bytes": 98630,
     "sha256": "d541cf7946c7435924286dd313c2b09055218bec526717d045124b9ee365bfd5",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "6056575e67044454b5eb73607eaf9003d8a180d8",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -8991,7 +9711,7 @@
     "filename": "ash958GPIAg.col",
     "size_bytes": 164798,
     "sha256": "c7eeca080f76a4f653e28e96a9abaf67fb79c1e70bcd5f2beeafb2b058c8f64d",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "934bec1b6ae9e59a36d144cdf938cd303de9ac97",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9016,7 +9736,7 @@
     "filename": "ash958GPIAgb.col",
     "size_bytes": 165861,
     "sha256": "d74a22c41649a43a3025f95d1925c3f31c368b896fcc8b31d94f487838dbcb15",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "08bba9e643bc86eb4e6108b3620e15d1af754d16",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9041,7 +9761,7 @@
     "filename": "davidg.col",
     "size_bytes": 7063,
     "sha256": "cb5cf289d85954662d037321535cf04ab6066b1d2e472082986efd5c403d5c34",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "81f4275c86023128c396bfb0af81140b1cc4aa03",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9068,7 +9788,7 @@
     "filename": "davidgb.col",
     "size_bytes": 7112,
     "sha256": "42575b16c026817d70161c90fc1629289d801198c4f80f25f06591dfd078752e",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "2563013034162e64fe0f7b6f9e14bf181e881891",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9095,7 +9815,7 @@
     "filename": "fpsol2.i.1g.col",
     "size_bytes": 110024,
     "sha256": "79c6715bb2211daf5f5fee5dceaf97ecdb8e115213cdef4c2243fb462e61e0ab",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "505ffc52369dc8542de9a05d8d9764ba4a09eec8",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9120,7 +9840,7 @@
     "filename": "fpsol2.i.1gb.col",
     "size_bytes": 110304,
     "sha256": "6332ab04b94336612da952d453e05835e661a025432dcd14eee3c35a3e5613f8",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "30836cfce06d3f62edae36924c1b2432f9a11ced",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9145,7 +9865,7 @@
     "filename": "fpsol2.i.2g.col",
     "size_bytes": 80140,
     "sha256": "00cebb64c544ce966bc67adbc51530becad2cd3d3e11fb8d0efa5219bc7d84ed",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "cbd55d8f563460e9364f5a01f09596ddef7e4985",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9170,7 +9890,7 @@
     "filename": "fpsol2.i.2gb.col",
     "size_bytes": 80386,
     "sha256": "79c59b0c852157c5124082a7fc57626fcf3aa43219784bf5fb966642d7da7372",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "d7cc149a0c234ea3a7dd58331cc12f598d82af8d",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9195,7 +9915,7 @@
     "filename": "fpsol2.i.3g.col",
     "size_bytes": 79902,
     "sha256": "e0bddf6a2a750d43e0bf7ed1ffde167de1b466d7fed3bbeda9489f5c04b3c94a",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "22e6879ca28bd542e6d8167a649d504c9f657990",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9220,7 +9940,7 @@
     "filename": "fpsol2.i.3gb.col",
     "size_bytes": 80132,
     "sha256": "5dbf34aa21a022c0cdd84e3c0361772b108aaa05ce01f26fbdb61b84946f7e9c",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "bb739ce681624ae80e6ac8978bdcab146d3b4a84",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9245,7 +9965,7 @@
     "filename": "games120g.col",
     "size_bytes": 11468,
     "sha256": "c31781e31cc3f55a2f7c2d25f3b46b9a8edb373881395d835acad261710c4047",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "087339a7b85cf67d25358b1fe5995e90707736c2",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9272,7 +9992,7 @@
     "filename": "games120gb.col",
     "size_bytes": 11536,
     "sha256": "bb110875545398d7f40f6a7f4269985e9738de14b2076a088dd4b5bd65978468",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "c33b3d88e7eb446992e96390832dcf2d3087912f",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9299,7 +10019,7 @@
     "filename": "homerg.col",
     "size_bytes": 35964,
     "sha256": "a5fdea1c76623b8e06ba750ff8c08eb0ddcc16d9785fc0d125f26cee5c49e83a",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "fa2f57bfd52bd8f594e0e5bbd5ad0207c0599471",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9329,7 +10049,7 @@
     "filename": "homergb.col",
     "size_bytes": 36290,
     "sha256": "3705061b71ceeef21f86a22ba557dd31971b57b99204d613ba59daf5123d4d9b",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "b391fa1db19c1e606b9d666debb4a437ce591af9",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9359,7 +10079,7 @@
     "filename": "huckg.col",
     "size_bytes": 5261,
     "sha256": "8f556e05c4c14102b009fe745b2fc14df1c6a97f33790865f42538d3cddf93ea",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "577286fc8b5c2cc0d3ba07ab42ec955f7accb5db",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9386,7 +10106,7 @@
     "filename": "huckgb.col",
     "size_bytes": 5303,
     "sha256": "6899a93154cdfa6579e091434d382e6363468f76527248628dcc9f719abbc912",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "d26e2944c58c36dc3d80a0ff7b7d410d9f1f88cd",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9413,7 +10133,7 @@
     "filename": "inithx.i.1g.col",
     "size_bytes": 173315,
     "sha256": "8ee1df0636724baa22b02b75f5ee63b24145f00f0d442d49e3408b0ccb697134",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "e8f5ba9ffdd2e9e45a32b52ab4c4af4a85f1d264",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9438,7 +10158,7 @@
     "filename": "inithx.i.1gb.col",
     "size_bytes": 173795,
     "sha256": "aaa7a0f3f96e2bfac798c8735efa579a3abcd6445fce71adc109b6cb90325ca0",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "86664aa9d921938c4826f8931b6c7ebadbbe7f7b",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9463,7 +10183,7 @@
     "filename": "inithx.i.2g.col",
     "size_bytes": 127740,
     "sha256": "e44aa510d77861f9591e3acaae14e2ed372c756b58922b910e06a9838e82edd7",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "39f82171b607127ff5bcb51f17c8f1785a72ec1b",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9488,7 +10208,7 @@
     "filename": "inithx.i.2gb.col",
     "size_bytes": 128085,
     "sha256": "2739ac07dbc417a6e435cae69c0e46339b95d0f8d8b6970849cda5255ad07c27",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "c816cbfcbb8c02c2dca3cb00679398eba6badc72",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9513,7 +10233,7 @@
     "filename": "inithx.i.3g.col",
     "size_bytes": 127420,
     "sha256": "4225dff5c81a66666bfdb42b405b9d1411425dbd77e879279ed9cdd6b056b7a0",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "d4557f78fa8aa56d26b682c84bf2bad2df50486f",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9538,7 +10258,7 @@
     "filename": "inithx.i.3gb.col",
     "size_bytes": 127755,
     "sha256": "1ec21014114acdf4e8295e2c5d6bf73fcb26e8523c069d12b849316d34e6ef4c",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "5e644c33052b1bae90a3f28c5cebfbbcf88534af",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9563,7 +10283,7 @@
     "filename": "jeang.col",
     "size_bytes": 4602,
     "sha256": "a8e3c5a6f3101abfc3afaf11c2f9e66ebb14173a310fa9636fd7c3eb960d9ab3",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "65969f665b9d758f16de57e041688d2da97e4e3a",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9590,7 +10310,7 @@
     "filename": "jeangb.col",
     "size_bytes": 4653,
     "sha256": "44055c105cd60ac39c929ad44bc8e69a3c433b9a4c3784f4e872656272415c9f",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "d4f954b5e020d4c9e24cbeb1f5c8e3429d892dad",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9617,7 +10337,7 @@
     "filename": "latin_square_10g.col",
     "size_bytes": 3006962,
     "sha256": "5fe09b25101716ff0337555d63507a72caeb08a297f64ff142b2d5be5604a0b4",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "56233852fd586a540b4e721aee5de2c96f1432eb",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9642,7 +10362,7 @@
     "filename": "latin_square_10gb.col",
     "size_bytes": 3007463,
     "sha256": "b5f02f09e516129064127aae129fcf6ccf1ef907ffa592c955ab92c599903d72",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "a7b0a460f01cf4c1fff57c946e5049b7152b1260",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9667,7 +10387,7 @@
     "filename": "le450_15ag.col",
     "size_bytes": 82310,
     "sha256": "d011f1b3e259e92ad1f43ae33c2562d3330f07de699930dd09629966740337ac",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "56f5a79b1c164d3882e0cacf34510dccba2e12c2",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9692,7 +10412,7 @@
     "filename": "le450_15agb.col",
     "size_bytes": 82573,
     "sha256": "8038e20dfbf73ae985c5f4703d15fa2aecc8ca8f0f8a2bc6b7678067cfc7953a",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "699bf5c8119573bf87ad023cb4b46859b1f4fea4",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9717,7 +10437,7 @@
     "filename": "le450_15bg.col",
     "size_bytes": 82430,
     "sha256": "a318383a7f51f26ae11b44a1fa36b4c2ea0a8bb9aec6c219583da6be50fb9a1d",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "2420141f6398487344bbd5fa58bf42124e88e2c5",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9742,7 +10462,7 @@
     "filename": "le450_15bgb.col",
     "size_bytes": 82676,
     "sha256": "b6b8166484a7f8c0e12b79c1276e121eafce6eee86c53dcad149fcd927d06fa6",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "cb950eb4031f244d317cbfc4b332ea520b1e833e",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9767,7 +10487,7 @@
     "filename": "le450_15cg.col",
     "size_bytes": 163417,
     "sha256": "751d5e529aca93ea938952696e0048af19e2c44de91e32666f73b38c8a6c6f37",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "adeea2554947650a3ec595c86eb84cba17568974",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9792,7 +10512,7 @@
     "filename": "le450_15cgb.col",
     "size_bytes": 163673,
     "sha256": "55c1cbac07190445be1efeb0cd4856021b17efbb3583af49d62d3267c0065209",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "1461770b8620c0328c721f402624cb701ed0ce96",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9817,7 +10537,7 @@
     "filename": "le450_15dg.col",
     "size_bytes": 164105,
     "sha256": "38cbbeae842bd83a3bbfbc541e3904e6fa2dc8d441e4c62d0aa2da32c9fb304b",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "02740b70901de67b79417fe8b3697ec5b442910c",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9842,7 +10562,7 @@
     "filename": "le450_15dgb.col",
     "size_bytes": 164370,
     "sha256": "15cafda809286bf8365ca8a38fb0d09a18b22386774a23ea6c5622c5d35074b0",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "8f9f662afd88d023ea67345d9cfb17b4ec8785e0",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9867,7 +10587,7 @@
     "filename": "le450_25ag.col",
     "size_bytes": 83369,
     "sha256": "35f49ded10325c93780f71692d6c21490271b9e87f48bc3888a4407e226e8bed",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "6579cc094016c04ddbcc5ee777acb643e0dab1af",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9892,7 +10612,7 @@
     "filename": "le450_25agb.col",
     "size_bytes": 83641,
     "sha256": "c1e9760f6ce97b6238f731e0493e8e66462eb8eb62f27b89eef9668bb82cb7b1",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "95f5c1d422f43492d4d53e301b4fac7248431932",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9917,7 +10637,7 @@
     "filename": "le450_25bg.col",
     "size_bytes": 83235,
     "sha256": "1507cec50822271cc829d75f224fde2c91e8c68a43d3d5d093a7f1ce29679cfa",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "4b343c520d67b8ec09d25646ad3e1a4b9f99ef65",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9942,7 +10662,7 @@
     "filename": "le450_25bgb.col",
     "size_bytes": 83474,
     "sha256": "054bcefde61c65d4130ed3d4538d6d293b47b8a3f849809be6d5538315f74ea7",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "f421010072846a19de77f4b3dfb048a78a759256",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9967,7 +10687,7 @@
     "filename": "le450_25cg.col",
     "size_bytes": 169867,
     "sha256": "c91f65fa64b035da1fc7985ca0fd049bcf821d3360f9edacd2bc59a3932fe831",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "bb01d647f9664f68b00e29d0634836d2f1435c6e",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -9992,7 +10712,7 @@
     "filename": "le450_25cgb.col",
     "size_bytes": 170105,
     "sha256": "7cca6855c37a38c3797c635bda00bdb5d4e0d809f37dccdb24eb164d3d17ff5d",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "868af9e84c88e20be393e60705c970a1e561f9c4",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10017,7 +10737,7 @@
     "filename": "le450_25dg.col",
     "size_bytes": 170131,
     "sha256": "543cf84a80a9bd699fb141e04cd1a2aaf7727284d229e544115f8a36322f8c9d",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "d48a91ef35ee3d7f047a9bf8a8f6442755e83905",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10042,7 +10762,7 @@
     "filename": "le450_25dgb.col",
     "size_bytes": 170384,
     "sha256": "bbdfab7a2ec910f851bbac603eb8d322c71f49d17ead610ae763457e586f9b68",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "11e9865481e0d7688d82c23f0a83772aed77a4f6",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10067,7 +10787,7 @@
     "filename": "le450_5ag.col",
     "size_bytes": 58993,
     "sha256": "75f3be3c3c81874eeabb443aaa7767f7e9677eac5d8e53ea5907f234393a153f",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "5aace690fd4d5b33d155e548241b25eb593449b0",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10092,7 +10812,7 @@
     "filename": "le450_5agb.col",
     "size_bytes": 59242,
     "sha256": "b04c7799ec9c9dbe1caffc3e34e8fd232d8d7ca96de08c0b6815f3bc2f889890",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "220b400773c163ca7f1dc1078d6bf38c7a9a07c1",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10117,7 +10837,7 @@
     "filename": "le450_5bg.col",
     "size_bytes": 59081,
     "sha256": "4e74dddc3fc4ad33da3e435f64f3601448e9b36e8c708f3e7e02fad14b913526",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "50d01b9838fca4edb3cf08bc60895ed52a573931",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10142,7 +10862,7 @@
     "filename": "le450_5bgb.col",
     "size_bytes": 59307,
     "sha256": "99fee197a84b3f623af2ca1255ec4847c8f38693f49f2fcb0f4f00dfd7aee096",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "e9bf660c7010af9aeb59a25b349852551c1ce8a1",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10167,7 +10887,7 @@
     "filename": "le450_5cg.col",
     "size_bytes": 97860,
     "sha256": "979b4ef74a25b9fad048d240d12c946b815bda722b9db42161a2b4f7661be126",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "f2bf3054718c15176581ab02fa18813fe570bcf0",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10192,7 +10912,7 @@
     "filename": "le450_5cgb.col",
     "size_bytes": 98093,
     "sha256": "44ba5a68ad1d8da89300ebc6f479608727c7e616391635399f4a1d843fe7726b",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "663eae2ef8d4b857ec8e23a9c8b54401024bdd5b",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10217,7 +10937,7 @@
     "filename": "le450_5dg.col",
     "size_bytes": 97471,
     "sha256": "3bfbf5aaf4f148621f2ba4af358ec86d458b47d211fb6f868f54cdfc0fd0fd99",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "9e621b046c3971f3ad37db10505e7050b2952706",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10242,7 +10962,7 @@
     "filename": "le450_5dgb.col",
     "size_bytes": 97717,
     "sha256": "2756bd99155fff9217f3f29d2722c0812256215521399819efae17af2d3f646d",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "fb6e8f8388cf810fbcdaf5c5a900e9e43a2e75f5",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10267,7 +10987,7 @@
     "filename": "miles1000g.col",
     "size_bytes": 54829,
     "sha256": "2730784434550e612eaa0f118c51bac023abcce285b0b8673900e37c6e8f4255",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "e04a8949b058c4241eed47e7a814c76c4069f7e6",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10294,7 +11014,7 @@
     "filename": "miles1000gb.col",
     "size_bytes": 54911,
     "sha256": "738f4cfe6d4faabd7fa34a9298992de377521e63672e3abc68348c8ab98614d8",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "8eb2ed6be389c2263a653151ff907860c8064647",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10321,7 +11041,7 @@
     "filename": "miles1500g.col",
     "size_bytes": 87978,
     "sha256": "52ddf48a9c05c7af65c96198b72f0ec50b44320ad63e2666b5a6b233d3770919",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "5c7f580d5b6595488cc8893a1c3489a73bdfb9f6",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10348,7 +11068,7 @@
     "filename": "miles1500gb.col",
     "size_bytes": 88048,
     "sha256": "080dc2237636cae4251836ac06b49dc3ca4348ac1b588fe58dc58903d19c520d",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "753c1f5697b3a8ce3267a52f2beb8fab7106643f",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10375,7 +11095,7 @@
     "filename": "miles250g.col",
     "size_bytes": 7497,
     "sha256": "9ddf752720be901fadc5825b9ac8474a9c7de1434d851167bc73bfd6bb95e7e0",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "6516c97067183b2ed855097ab485047c5bc65b4a",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10402,7 +11122,7 @@
     "filename": "miles250gb.col",
     "size_bytes": 7575,
     "sha256": "724d2b4fdea282c38c8f642b372bc830583849b5d009ce4d12c42ace43e63415",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "8abd0b1d0dfd1f396690c37f39ebcd5adf84d913",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10429,7 +11149,7 @@
     "filename": "miles500g.col",
     "size_bytes": 20648,
     "sha256": "7ea42241a2f87ebf5f8af6e132d102b284593f0d32bbcea1216ca54d7e1ea895",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "aa790a977ac5dc34dcd0ac27006c5a43c985a89a",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10456,7 +11176,7 @@
     "filename": "miles500gb.col",
     "size_bytes": 20723,
     "sha256": "d5c3dc466a37e4ba141e747f240f21ef76b28fd0588812f6f4eb91477a268e1a",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "f954bb6e2533c555932de109ef9db7f9171f90bb",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10483,7 +11203,7 @@
     "filename": "miles750g.col",
     "size_bytes": 36430,
     "sha256": "7e78c605fef213ff3156a332fb0b3fa7dd1a3e3ac7063765f7494a01f6e489da",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "4a1f58cd706acb41d4e42f1c18c191d2f294f865",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10510,7 +11230,7 @@
     "filename": "miles750gb.col",
     "size_bytes": 36499,
     "sha256": "d903aebec40bdf703262261806b140c0cc17b6d944b6c31b5e995e472fda1496",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "7c5a20961508c2bfc4b0e9ddf9e766b48f5a7b71",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10537,7 +11257,7 @@
     "filename": "mug100_1g.col",
     "size_bytes": 2083,
     "sha256": "17e7c35ddca8cd9c22f66cb7b7590d6a8a8dbb106705d7566bfd36f6f8ca74a4",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "6adf15bb2d4f6cb14cd581a4d92ff055d1f6a550",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10562,7 +11282,7 @@
     "filename": "mug100_1gb.col",
     "size_bytes": 2137,
     "sha256": "5b0405106d075937bc75a562aeaf574bc8f0e8ee888e5fcbc977913dacd3d669",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "b4544de0790a5118629d9a5537ff7bb3713c7f36",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10587,7 +11307,7 @@
     "filename": "mug100_25g.col",
     "size_bytes": 2083,
     "sha256": "f930725050f1e41974ad7c31340da133e095242aa702fa6f998e4b7eddb5730b",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "d21940d645167170e3f9795b21a2b4bc4a85a8ed",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10612,7 +11332,7 @@
     "filename": "mug100_25gb.col",
     "size_bytes": 2137,
     "sha256": "82cd09985425723e580d312e5669c95dfd6be79fa8058820d5888de7b696ce80",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "0ffb904c750700fbec23f48586b8bbbbba6ee085",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10637,7 +11357,7 @@
     "filename": "mug88_1g.col",
     "size_bytes": 1832,
     "sha256": "db88ce23e21452ab9017af4d047f72aa8bb282d2ee5d1508ec8f1e219b7947c6",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "5b68a4fc4727a39608667a4011406e519ddca595",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10662,7 +11382,7 @@
     "filename": "mug88_1gb.col",
     "size_bytes": 1881,
     "sha256": "088fb3453dfffe0b60aca92c1b136f0c9bd988519fedbc98f91beeb6330d43f3",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "cac3dba76310aa1c1ee49396004e02bea2265d3a",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10687,7 +11407,7 @@
     "filename": "mug88_25g.col",
     "size_bytes": 1834,
     "sha256": "9e54fdb74f391c346f098879d2aef2ac8659863769e585a121c8d497203df47b",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "c6506f7dc0f9d20f1d8fda061183cada9644eaea",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10712,7 +11432,7 @@
     "filename": "mug88_25gb.col",
     "size_bytes": 1883,
     "sha256": "2ea85844559d51b11ba78f3c67e27bb844bf03aef131c2b78d5b0ce43026ffa9",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "e2fabe73bbf54d87f346bc8f15e3412a14a5ff51",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10737,7 +11457,7 @@
     "filename": "mulsol.i.1g.col",
     "size_bytes": 34693,
     "sha256": "7513a1abf7f767d58441cad01bd137a63382102f47c2cb6719fcf49be51bcc77",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "0fc3124ae8ca5253c0bb5a51e9ec575b95a7e962",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10762,7 +11482,7 @@
     "filename": "mulsol.i.1gb.col",
     "size_bytes": 34805,
     "sha256": "6a1076901fd43cb92de3649b8716fc7b9e42dbbab019a02dcc8930250e52a78c",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "181323b99b6c1d06afbb3340253980b592379619",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10787,7 +11507,7 @@
     "filename": "mulsol.i.2g.col",
     "size_bytes": 34008,
     "sha256": "b33576548e1f768c9a3190e23e7771a39f66c08c2bc52da223473a98325457e3",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "896c994e29028c6387aaa419b65573f15548203b",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10812,7 +11532,7 @@
     "filename": "mulsol.i.2gb.col",
     "size_bytes": 34110,
     "sha256": "b1ba68c327ef02d53e1d6abde4807c357c0f3bfeb3eb41cfe0436d356f3be2d1",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "ff0265e4186d0c12be7356f5225380958272f31a",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10837,7 +11557,7 @@
     "filename": "mulsol.i.3g.col",
     "size_bytes": 34225,
     "sha256": "2cf4cb96ff9679783d2a6497081df46b3b72a1b9edc05c87bd3c6351a644dd3b",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "a69e6be68ce6cb43e89294367606b65aa1346ad5",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10862,7 +11582,7 @@
     "filename": "mulsol.i.3gb.col",
     "size_bytes": 34333,
     "sha256": "cd40ae82f44363fbc779f6b32499328f3fbcc46c278b07d354ff566eb29975d9",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "53aa837d0561d27ead9d96a11ebb29830a2d3525",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10887,7 +11607,7 @@
     "filename": "mulsol.i.4g.col",
     "size_bytes": 34502,
     "sha256": "2ab78892970f3a22434c8fb45ad061767278aebf93552703ad996e72c1b1f103",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "419cd0798f4a2362010f6726453b63dc31b45c2c",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10912,7 +11632,7 @@
     "filename": "mulsol.i.4gb.col",
     "size_bytes": 34589,
     "sha256": "07005f66ea9930a18c112cf62af9fa12e802b5a86689587399e0c7769d954506",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "a1be08cbcfa21647dd838f6d0e9f881cfa889878",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10937,7 +11657,7 @@
     "filename": "mulsol.i.5g.col",
     "size_bytes": 34749,
     "sha256": "39975ef643597787cf94fa222e7c4d00a9e0049737bfb617ed70a39e7522a5f8",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "4d15caed679300b974de676ac6cd86e59555586a",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10962,7 +11682,7 @@
     "filename": "mulsol.i.5gb.col",
     "size_bytes": 34846,
     "sha256": "8fb2b44c41326a03cca35ce9fd973f9c3f41c1fa67596e4c1b65752368e85f87",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "7ba592f411948fc39dcff07cfa81b1945e81d15d",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -10987,7 +11707,7 @@
     "filename": "myciel3g.col",
     "size_bytes": 419,
     "sha256": "2a9136c01a437a1bc2c3d3f028d7007d107ddad46ba6ce080ad2ccb5f5fb8499",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "f23cecd6542d26c627ba7d5e4c93d45f1dbb6eb1",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11012,7 +11732,7 @@
     "filename": "myciel3gb.col",
     "size_bytes": 423,
     "sha256": "61d0c9d033f12d24c000131bc3edebc978530b57b0f1aa09b7f609a0c7f6fbff",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "41a6809a1cb8d76c585d0043e4fcb12a03ab3294",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11037,7 +11757,7 @@
     "filename": "myciel4g.col",
     "size_bytes": 879,
     "sha256": "eedcfb22a643b9ee59a743fdb6c02bd04e67d8d7b0c6f8d4f96bb28af18dab14",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "440304c8e78c0165d09d8c5566d701f5f0e4c510",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11062,7 +11782,7 @@
     "filename": "myciel4gb.col",
     "size_bytes": 892,
     "sha256": "6a1fce608278de35f747b740f720f01dfdc78cc7a2c4b6b312187c23d66cc145",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "cdd39705be7a1682482a21430365ddd6f475d2ed",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11237,7 +11957,7 @@
     "filename": "qg.order100g.col",
     "size_bytes": 11750409,
     "sha256": "07613c589256b62d00805f82c198f3e55ec23acea67b567d645d328a2626d820",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "a118f978a093800bd62e409fa8a6c7d23815bbec",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11262,7 +11982,7 @@
     "filename": "qg.order100gb.col",
     "size_bytes": 11755879,
     "sha256": "efb70b11de8200ff40ccf432aecaf5063a7cdc7cbbe1850fda9470af32f37693",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "737eddbb0cb9cb96a588f9dd3a4493d89260120c",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11287,7 +12007,7 @@
     "filename": "qg.order30g.col",
     "size_bytes": 262320,
     "sha256": "af964676aa2817995c4b28d192d3b7ea2ab0f605a91d36ac13c276751159ff17",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "72ad5ffa0d833f32cb623b0d92318e13c9083774",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11312,7 +12032,7 @@
     "filename": "qg.order30gb.col",
     "size_bytes": 262801,
     "sha256": "01cd348edeb586df71b132a402625048a95c2dd3c17479c08a4d66dd09b5fa63",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "4b8d0262d2b20bd8e47473eb4c89839e93eb064d",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11337,7 +12057,7 @@
     "filename": "qg.order40g.col",
     "size_bytes": 676241,
     "sha256": "9fd2ccce750c661a02296bfcd9b760f6dd48c9747d30a3a2ae41e1357ed73222",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "98ca85583193c6925cf9379d09a3b321510aefcc",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11362,7 +12082,7 @@
     "filename": "qg.order40gb.col",
     "size_bytes": 677155,
     "sha256": "43abac677daceafa12fdc50edf06993830732ad7e87d73b3113956433a3bd37a",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "5647ae92ac45d4f33a9b728cb8c899f660bb4dbb",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11387,7 +12107,7 @@
     "filename": "qg.order60g.col",
     "size_bytes": 2449963,
     "sha256": "ae7fa4a1e15ba0b35ca2b582548c788c9700ccc695f2ed2669438cf281237e4e",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "cce05fb609ccae82f55f00a0e3ab41ae00fe83e3",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11412,7 +12132,7 @@
     "filename": "qg.order60gb.col",
     "size_bytes": 2452011,
     "sha256": "93b82f9fe9019d0ca1f38d48c349b8de9c75559752e4d94a02dd5200c895e872",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "8c6eac753b146d2bdb79c7c5b3fece0afc4efdd2",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11599,7 +12319,7 @@
     "filename": "queen13_13g.col",
     "size_bytes": 59465,
     "sha256": "2a653c49877ccf14624ffc5aaeb0474f7b629ab6df0e8f5deb9488fe38b68d28",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "9d33bdd1122ee82b17c1afbf1bc4f3c5875a3c3b",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11626,7 +12346,7 @@
     "filename": "queen13_13gb.col",
     "size_bytes": 59562,
     "sha256": "1ec29a6f376c2013d2e3d02f3dd518855ef1b9bb71a1cceb7a721b202ba11c1a",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "1008868bf3e7e04531e1ac443d332d8bd0827e5a",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11653,7 +12373,7 @@
     "filename": "queen14_14g.col",
     "size_bytes": 76209,
     "sha256": "e83065778c321e29bc8a7cd0a1b4552d7e82fd38a41f3d13415fa29fd5689b77",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "31294fbd336fa8117844e27df6314597f956d55e",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11680,7 +12400,7 @@
     "filename": "queen14_14gb.col",
     "size_bytes": 76313,
     "sha256": "0efdf901d5cf4af4718748dacd7be9fb1e461b6865b6236e0ad5ca5286ed5098",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "1fd47e599e8955c7169029b7f931e1f8e16f7b4e",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11707,7 +12427,7 @@
     "filename": "queen15_15g.col",
     "size_bytes": 95650,
     "sha256": "ab9bdf67f52325db2c3b05d36c718515a012b0f6fd8356b01a2771c63bce7eaf",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "524025348279eb74005550598b712df78daacfb3",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11734,7 +12454,7 @@
     "filename": "queen15_15gb.col",
     "size_bytes": 95772,
     "sha256": "1f652b30f0a3313a2a0eacf123efe732b85463fd85173f4f92bb95b9333f0081",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "ae1936071cc2e1c2d425855840be73c61b3db48b",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11761,7 +12481,7 @@
     "filename": "queen16_16g.col",
     "size_bytes": 118110,
     "sha256": "1b3915d90f6f1a4dbf7417e0c53fab8443f8ee6b0656e5d6120d1dde51f6bcdf",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "cd9b9054efee11d09ed884ed42529bd80beaeeba",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11788,7 +12508,7 @@
     "filename": "queen16_16gb.col",
     "size_bytes": 118266,
     "sha256": "255f12d8022b59da7263b8023be8a2adf1bad1de822c34bd0d37c35577a34783",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "1a479f0ac058c1d631b34884e04a66b13f0e2c77",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11815,7 +12535,7 @@
     "filename": "queen5_5g.col",
     "size_bytes": 2670,
     "sha256": "95e5c31f1e2f566c342021763c26912f449e1f8d621f147c6278f057efc3db62",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "23df040ce9c70451d25167df48fdad090ea00d96",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11842,7 +12562,7 @@
     "filename": "queen5_5gb.col",
     "size_bytes": 2685,
     "sha256": "5bda32fc0174150c6e574e66eea88aab607af5beaf1833400da4f2b33f9f6f25",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "b9d94a01d0af77dd42f1734b0034a6872fe7fbac",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11869,7 +12589,7 @@
     "filename": "queen6_6g.col",
     "size_bytes": 4777,
     "sha256": "ddebf5ac54a1bb7ea7b8bf3b7ed2d990b8592b083c4b596660c59aaa4130ad83",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "30ffd28c3217e2817f93628ac90bf57ee02b7148",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11896,7 +12616,7 @@
     "filename": "queen6_6gb.col",
     "size_bytes": 4803,
     "sha256": "2df41a080db0560d9f1e0e427d4eed9db0984797519584fdefada9b4726978b1",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "a6603f7ded4ff3853aa1b72e2095db7377bcf897",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11923,7 +12643,7 @@
     "filename": "queen7_7g.col",
     "size_bytes": 7794,
     "sha256": "49cfde94d6b4c5c62db166b3147c62fc48beffb26ae6c39b4a0bf16d2004a744",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "4b29c579064804879393ba8611f00643dc33328a",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11950,7 +12670,7 @@
     "filename": "queen7_7gb.col",
     "size_bytes": 7815,
     "sha256": "21fb02480135e32cea6641d27bceaebe22516ed4547250be7f92b07aaec2542d",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "70e8e5281fc7dde5ca045c2ddea3cdf62fcf9509",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -11977,7 +12697,7 @@
     "filename": "queen8_12g.col",
     "size_bytes": 22227,
     "sha256": "8dc186af3bfefb2957d566a80df5ad3e4f37b5d9a05802c8ea208761ab1b22c3",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "9a0f9296802acfdd5288c0018a5bb6542b93f540",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12004,7 +12724,7 @@
     "filename": "queen8_12gb.col",
     "size_bytes": 22277,
     "sha256": "b776ea633cbbdb05dd6612c83d18e4413de9636c3db3145492dc9366cdb1e81c",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "4471326d1f29a52a89054777620b752188e39baa",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12139,7 +12859,7 @@
     "filename": "qwhdec.order18.holes120.1g.col",
     "size_bytes": 54783,
     "sha256": "be88d9f1f9c103d15414ee70b429c1659118af37a03eca2284c13589672da742",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "360ab344ae5e8ef3db6349ca6997319912163a81",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12164,7 +12884,7 @@
     "filename": "qwhdec.order18.holes120.1gb.col",
     "size_bytes": 54952,
     "sha256": "fe994449ce17fbd6b61bd18f11a340bc74856a294ddf8230e834893765f09ea1",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "5e00ad1b9bf860155aea5df587e08bf79e189738",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12189,7 +12909,7 @@
     "filename": "qwhdec.order30.holes316.1g.col",
     "size_bytes": 262721,
     "sha256": "43e56638ccf1d0a5f0cd265d15b3d78731c660dc4b3c046e0be3c98dea873558",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "eb3050d015eb1ecd5e46309c8654bad717ca3e8d",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12214,7 +12934,7 @@
     "filename": "qwhdec.order30.holes316.1gb.col",
     "size_bytes": 263202,
     "sha256": "d899a4c8e6eb3842307633e184bab5c0102c6b8aa2017dc092d50307644eddb4",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "33de2bc746d1e5159ae94852e72b991e32c59d8a",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12239,7 +12959,7 @@
     "filename": "qwhdec.order30.holes320.1g.col",
     "size_bytes": 262721,
     "sha256": "c5053f65bb3cbff698495b956916e5ef8335baad89e309155c943c10840e5140",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "6912bbfed396f17e85d4fc0eb895fad12fbf9c64",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12264,7 +12984,7 @@
     "filename": "qwhdec.order30.holes320.1gb.col",
     "size_bytes": 263202,
     "sha256": "1fa78c1f935960eb10d9f317d2a19c3c179d183134d61ddfb2241f3b9ddfe9cb",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "eef377037e64508ef8da542d44db7a6e3e917acf",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12289,7 +13009,7 @@
     "filename": "qwhdec.order33.holes381.bal.1g.col",
     "size_bytes": 357029,
     "sha256": "b1d2eff8a90092e30f233b9fc4d3133e1ecf6f62a7ae9ce0ef301dfa65f09a4b",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "7cb3124c03c59c1d83919590477e474a32e5ed52",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12314,7 +13034,7 @@
     "filename": "qwhdec.order33.holes381.bal.1gb.col",
     "size_bytes": 357626,
     "sha256": "615a2fad333947e2738c628e58fdb856ab2105da360f70126c94b42256e9fc7d",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "b6b8c010dc779f2743106f48f3470230e1fd2688",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12339,7 +13059,7 @@
     "filename": "qwhdec.order35.holes405.1g.col",
     "size_bytes": 435337,
     "sha256": "8242f3500eaf1dc79b5b121aa919fdd2c1b9c0368755fecb45d236f62e16397b",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "b13d5239845c3dc2148df7dbf34386ca27eebb50",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12364,7 +13084,7 @@
     "filename": "qwhdec.order35.holes405.1gb.col",
     "size_bytes": 435969,
     "sha256": "3c91ce9b9d10c436703cc52996e6a7e144f22073614dbffd851acd434ef91434",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "8600d357e41d5e696b9896f4992e10bbb2a1d3dc",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12389,7 +13109,7 @@
     "filename": "qwhdec.order40.holes528.1g.col",
     "size_bytes": 676643,
     "sha256": "004ebd37ec91aafbf88aef3c3d831fcc9746341fc7b9a4f0fbb5cadc67b18f79",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "7e01d3d27db5a2da077c9e80a752baebb09cab87",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12414,7 +13134,7 @@
     "filename": "qwhdec.order40.holes528.1gb.col",
     "size_bytes": 677557,
     "sha256": "01ef6ea45babbabbd2f8801a04c6640136ab46b8c4ee2f86b5fda507f96665c3",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "914480681f7c7f26899a1f3ee815c95bd2d01728",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12439,7 +13159,7 @@
     "filename": "qwhdec.order5.holes10.1g.col",
     "size_bytes": 1771,
     "sha256": "104a9d8a5fc2588144ee7222c7e0882a946e30027266c393fc9de1ad209fc544",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "1465c28e6944139d98e86f827d6c416c3cdb76b1",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12464,7 +13184,7 @@
     "filename": "qwhdec.order5.holes10.1gb.col",
     "size_bytes": 1784,
     "sha256": "455efda3e4c764ead7fc023c18457a979778cb54e9e4f52237cdc83979328893",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "8a60c727a8707ebab2a1f307c37105504eaac44b",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12489,7 +13209,7 @@
     "filename": "qwhdec.order50.holes750.bal.1g.col",
     "size_bytes": 1383917,
     "sha256": "613f5a4f1b052b08e7f3015d4f1a7356008e2b3a612741270de8b34ecb951c69",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "9288b7ad1dfd0ad961eff3275926a271e0102d65",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12514,7 +13234,7 @@
     "filename": "qwhdec.order50.holes750.bal.1gb.col",
     "size_bytes": 1385297,
     "sha256": "237bb0a0714a1c9412f1e87d083757dd7224f97ee8ecec540e323ba6be1f648f",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "c45a246305c37f6ccc48f2bb246fab7c71b89da8",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12539,7 +13259,7 @@
     "filename": "qwhdec.order50.holes825.bal.1g.col",
     "size_bytes": 1383913,
     "sha256": "d4c4dc2de40135ec29c744de1982f27dfc5342035bf060bcb9a218b5ee73a44b",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "dccf9a0f0b18c5235b98ca9d11a7c891d5778bcd",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12564,7 +13284,7 @@
     "filename": "qwhdec.order50.holes825.bal.1gb.col",
     "size_bytes": 1385293,
     "sha256": "1578ec1937c3220b1454390b3843f15c3f099264b82cd041fb81b5df515f0ac3",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "c57997aaab657f9618b2bb65c6f9490330e35a99",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12589,7 +13309,7 @@
     "filename": "qwhdec.order60.holes1080.bal.1g.col",
     "size_bytes": 2450481,
     "sha256": "1fb213c02feb5b122e445b5e09af1f0fe6461fea3fe842e694c7a861616702c0",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "71712de54152b61cd4e53342a05caebfc7db0573",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12614,7 +13334,7 @@
     "filename": "qwhdec.order60.holes1080.bal.1gb.col",
     "size_bytes": 2452529,
     "sha256": "b20f35bff3845a27857da9e816645d84be49ddee8cc806cb8c8fb6dc2a687795",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "d1984bd13acb90041cab9093ed7ada46a571d391",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12639,7 +13359,7 @@
     "filename": "qwhdec.order60.holes1152.bal.1g.col",
     "size_bytes": 2450481,
     "sha256": "50f588f33d44a527a7a320f4d5f095ef03902fc2e381583f12752b6ed7f68eb8",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "44b7225476a963ea91006279d0036fe1a0f9d79a",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12664,7 +13384,7 @@
     "filename": "qwhdec.order60.holes1152.bal.1gb.col",
     "size_bytes": 2452529,
     "sha256": "590db8210090f623eb8bd8efc8674d2dfdb83e604ac11d73e6413f226ea51ddb",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "9c16bf72462d145bd2d225fa95292af6267f8602",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12689,7 +13409,7 @@
     "filename": "qwhdec.order60.holes1440.1g.col",
     "size_bytes": 2450369,
     "sha256": "31a3e0db05aad0ec56a40327e3a5dfdadc0d36cf7ab9186f344c71acd68fe6a1",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "b87b120339ccfd48e0d8d1f680764bb495329543",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12714,7 +13434,7 @@
     "filename": "qwhdec.order60.holes1440.1gb.col",
     "size_bytes": 2452417,
     "sha256": "b7ca67dabeecbd907b1f591df43e953a9f2e6b6e0e46e7313d4e5f08e7b2292e",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "3457a1c2b510c3f47235d51a16d0b002cc459afd",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12739,7 +13459,7 @@
     "filename": "qwhdec.order60.holes1620.1g.col",
     "size_bytes": 2450369,
     "sha256": "186eb5c7488bc79b7db19973e077db240d0732c4243dca3830251919b067dc55",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "e80d1cbaeb7c1035a9d14b673042118cf0577623",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12764,7 +13484,7 @@
     "filename": "qwhdec.order60.holes1620.1gb.col",
     "size_bytes": 2452417,
     "sha256": "3a52ec5db6bf443f95a512eff67e6491f3dbe817fa3fd5462b5c8795555486b1",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "b73d907b2b2bfbd8e30ebf4913a7919f4e017ad1",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12789,7 +13509,7 @@
     "filename": "qwhdec.order70.holes2450.1g.col",
     "size_bytes": 3948329,
     "sha256": "12bd863bb86fcfaf6c86afbb4ad8c44347f774d26dc51ed3f60ff54a45dbf163",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "218fdffe4b32fb79b615089765ba992dae7a19da",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12814,7 +13534,7 @@
     "filename": "qwhdec.order70.holes2450.1gb.col",
     "size_bytes": 3951083,
     "sha256": "88e2032444982e41df97694031d68c86715ba8ac42203769a0431b75f4e230b3",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "f9b71b56c804744438deee624ce0146370563dd0",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12839,7 +13559,7 @@
     "filename": "qwhdec.order70.holes2940.1g.col",
     "size_bytes": 3948329,
     "sha256": "0c4d625fc3ec87888cfe96070e2c045e571cd37abd8d852da7bbe9c899f9a451",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "490d5484aec31a8d45e23d1c0363ba3ff8e96815",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12864,7 +13584,7 @@
     "filename": "qwhdec.order70.holes2940.1gb.col",
     "size_bytes": 3951083,
     "sha256": "04c0123c11872f13bbed1e34b5dec9a786aa04ccd061af66f3abd7e9308e7f9a",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "5f624772cd238f6017524ed1620d9b983571661d",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12889,7 +13609,7 @@
     "filename": "qwhopt.order18.holes120.1g.col",
     "size_bytes": 54696,
     "sha256": "090c46b182f66ad11edd27295567f6569c217d86a530cb4f2dda2b47e7a41710",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "1a576495f227bcdafa42636a60307fb21087864e",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12914,7 +13634,7 @@
     "filename": "qwhopt.order18.holes120.1gb.col",
     "size_bytes": 54865,
     "sha256": "4cbcf76456e217ab2cdb14c3205ccb3d903dec6037cc3f933951fbdfd11506bf",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "17ccbc6a627c24c078cb1a36e87cc918d7b49b86",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12939,7 +13659,7 @@
     "filename": "qwhopt.order30.holes316.1g.col",
     "size_bytes": 262634,
     "sha256": "b99774cc28ef1eb166f1dd179d88cace3bc76bf6f7f49a911afc4b19d5c72ada",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "fe6402848e1f7b98bd0a2aac44a640e3e33c759a",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12964,7 +13684,7 @@
     "filename": "qwhopt.order30.holes316.1gb.col",
     "size_bytes": 263115,
     "sha256": "e9a22920f3ad4835059802c555c5ec2890bf7399954e230ee6e8d167dd5e6f19",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "96321185a4eb7ca35dc0db51651149654ed3f8e6",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -12989,7 +13709,7 @@
     "filename": "qwhopt.order30.holes320.1g.col",
     "size_bytes": 262634,
     "sha256": "c07583346ae8bb956a0e974fe5d19c8036aad76bd87aa634005cf4cf8f1cfaaa",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "2a197f218d2fdbca547110226ec5db53e00c648d",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13014,7 +13734,7 @@
     "filename": "qwhopt.order30.holes320.1gb.col",
     "size_bytes": 263115,
     "sha256": "db0cc5e1bc455e6e45f976c7edb3698495aa980416614fededd54d92fc7ceb62",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "f5183939becaaf43cd75978cf2f341fb9385479f",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13039,7 +13759,7 @@
     "filename": "qwhopt.order33.holes381.bal.1g.col",
     "size_bytes": 356942,
     "sha256": "ea88c5af458687aade8013b8d10ebe5541230aec9216896c1fef24c7bab70bdc",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "96318a289886fa421eb0ad8a1a570bec8bf359bb",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13064,7 +13784,7 @@
     "filename": "qwhopt.order33.holes381.bal.1gb.col",
     "size_bytes": 357539,
     "sha256": "8a7063bf5e897542040859ea1b9b6874718f029dd21dcbb289d561b05fe5b4b1",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "26f2c1e972229778f5e54150667265a8f21983fc",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13089,7 +13809,7 @@
     "filename": "qwhopt.order35.holes405.1g.col",
     "size_bytes": 435250,
     "sha256": "e2e296d67d2f723c958e1ad0999b336d09b3a7743c605a908915d36d9d50c1e9",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "1bfe5318335348d1aacdb1dc61aac678a992d019",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13114,7 +13834,7 @@
     "filename": "qwhopt.order35.holes405.1gb.col",
     "size_bytes": 435882,
     "sha256": "c06762bbb744056817a0dc4b053fc89ff3fe00f979497f7e9c0097f5e6b9fa7f",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "0f1248957fcf9af04619dcd06e20974fe2f367a2",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13139,7 +13859,7 @@
     "filename": "qwhopt.order40.holes528.1g.col",
     "size_bytes": 676556,
     "sha256": "6af6588544522a96c12c63196ca4447e5ff374d46b7de20867eeb6cf7a0f2413",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "866410809ebf6e711b80758ca2f9ecc27eec1fb4",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13164,7 +13884,7 @@
     "filename": "qwhopt.order40.holes528.1gb.col",
     "size_bytes": 677470,
     "sha256": "63bab3c73b536b1ad3134a4ac4c8fb169cbbe72e034e02d0f09b2d91db931672",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "b85cf1069b976b61c38f65601da7912fb71429c3",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13189,7 +13909,7 @@
     "filename": "qwhopt.order5.holes10.1g.col",
     "size_bytes": 1686,
     "sha256": "af72f211eef334ecae0e17b2f462540612ce60e7eab2772df715d6dfe60301fc",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "7dc22e599406a65b129ad5f3bbe92cdd299125f4",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13214,7 +13934,7 @@
     "filename": "qwhopt.order5.holes10.1gb.col",
     "size_bytes": 1699,
     "sha256": "9b88274da6ed447e5dd4e7db337e685675653ec8c9830309782062f93bc4073a",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "c61a9336b8180502a647a8a2101c0a2048ef104b",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13239,7 +13959,7 @@
     "filename": "qwhopt.order50.holes750.bal.1g.col",
     "size_bytes": 1383830,
     "sha256": "888ce46074bc27d31003961a0941adc42e0478e92f249007c8e13ee84a228452",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "4f281acf4ba82a8a41e468b07262efd71e6f0922",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13264,7 +13984,7 @@
     "filename": "qwhopt.order50.holes750.bal.1gb.col",
     "size_bytes": 1385210,
     "sha256": "438aef4bfbb365483b34031813c92ccedc3ea0b031ddb071f4287d9cadb24d99",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "e936d1652c0014632a2e6f166904530d9cd2ff17",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13289,7 +14009,7 @@
     "filename": "qwhopt.order50.holes825.bal.1g.col",
     "size_bytes": 1383830,
     "sha256": "2cac32cfdf27b935f1b72f362ccd4be3d51d2e4122bc4c2c3077147491ffd10d",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "bea85273fdca191301f75b6557084957b3cb91ad",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13314,7 +14034,7 @@
     "filename": "qwhopt.order50.holes825.bal.1gb.col",
     "size_bytes": 1385210,
     "sha256": "ac5dd0070e6529c4226737dc046b0605f80358d8a34355b1e1ee6c389abfb9bf",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "deed86af68011be6eb1adad38cee4baa6aad485e",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13339,7 +14059,7 @@
     "filename": "qwhopt.order60.holes1080.bal.1g.col",
     "size_bytes": 2450393,
     "sha256": "adb26b01502e79f0e4ef552727fdb87142678fa241b2a5fe330c82a9dcbded8a",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "7533372b52aadac6c87d80c6f51ccecc09a07516",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13364,7 +14084,7 @@
     "filename": "qwhopt.order60.holes1080.bal.1gb.col",
     "size_bytes": 2452441,
     "sha256": "0847a1ddaf6ac214a59c53bcf0a8b324b22ee103b6a9facc7e80431c8aabe797",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "6dca71f8494d0a4358b1aac5f99f8f3c8c929792",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13389,7 +14109,7 @@
     "filename": "qwhopt.order60.holes1152.bal.1g.col",
     "size_bytes": 2450393,
     "sha256": "8116a650df3e1e66d76b9cc7edafe9657c0564477fcdda19fb00878e9a30b18c",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "6220c46774e91c9e7f6009e99ef89036ca2b186d",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13414,7 +14134,7 @@
     "filename": "qwhopt.order60.holes1152.bal.1gb.col",
     "size_bytes": 2452441,
     "sha256": "870dfcc76d4395813604a21708f156b872e7bc3fd96ab843f3e77b906c18b544",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "327d66ee8d86dcd67fd3eb50ac442fc0ce73cea4",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13439,7 +14159,7 @@
     "filename": "qwhopt.order60.holes1440.1g.col",
     "size_bytes": 2450281,
     "sha256": "512a93b399fa5c5aa845b27cd7abc4cc766e7b5bcab3f68b582a1949d49a8760",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "3c438e70d3bd39297c0e8630d189f9bc954a8d9b",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13464,7 +14184,7 @@
     "filename": "qwhopt.order60.holes1440.1gb.col",
     "size_bytes": 2452329,
     "sha256": "b9676322b981b85c465c8ed1bce62f3959eae70f2618b3ddb9a5e19594ca5d4e",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "bf9f0dbab457655b80c253e3cf60ab5b28db6cd8",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13489,7 +14209,7 @@
     "filename": "qwhopt.order60.holes1620.1g.col",
     "size_bytes": 2450281,
     "sha256": "711738cd7ed533e224ecdb46efa4894ff6f823d908236cfebbcd5c25bfb81e4d",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "7ebbc469bd086ffb1c084107c6119072fc0853d0",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13514,7 +14234,7 @@
     "filename": "qwhopt.order60.holes1620.1gb.col",
     "size_bytes": 2452329,
     "sha256": "75a9260c30bac9202783bc9a4893a3dbf71b55ab07551441c2e153d735659f3d",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "f71feea64a2ea14047fb8422f1dc1516683abd7d",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13539,7 +14259,7 @@
     "filename": "qwhopt.order70.holes2450.1g.col",
     "size_bytes": 3948241,
     "sha256": "515edc28a577dfab94dec2c97ed080fe8dd338660bf90d62865e77c95050e72f",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "ac1ae8352ca6937c0c68b316679b5467026ab733",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13564,7 +14284,7 @@
     "filename": "qwhopt.order70.holes2450.1gb.col",
     "size_bytes": 3950995,
     "sha256": "0ff5f474bd639fce43ee92ad4447c4f789f2a3e192d6bb3f27e03af053bbbe78",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "e6050db6c72cb71b84324aa718e27f7bee8c64ac",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13589,7 +14309,7 @@
     "filename": "qwhopt.order70.holes2940.1g.col",
     "size_bytes": 3948241,
     "sha256": "9cc093b8446d64aed91fd97db2c0577c06c08a56d51cb8e58eddc5c864ddb286",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "be0de8088e4edcf5cca678789249f58050e4a1c2",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13614,7 +14334,7 @@
     "filename": "qwhopt.order70.holes2940.1gb.col",
     "size_bytes": 3950995,
     "sha256": "e6b1df6aef4682d451f3aae7e5a24e969a42d9fdd849b88c00b0df1abe33b90a",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "304fd8f3f40399f0de438fa08aa78ba3b2fdb0d0",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13639,7 +14359,7 @@
     "filename": "school1_nshg.col",
     "size_bytes": 140206,
     "sha256": "853b3df9be2ec458d8f725732eb1f09be255d50945b685894098d55ed56ecc89",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "dc57eb0718c31f7a18f38fbb1ee2bb7bc0f40256",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13664,7 +14384,7 @@
     "filename": "school1_nshgb.col",
     "size_bytes": 140396,
     "sha256": "bc135bab6530219038157783de54be2c2b669daad4ac68da965ea01389ad2724",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "13384bd21796d1970b3b55dcef11ff3a7672bcb7",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13689,7 +14409,7 @@
     "filename": "school1g.col",
     "size_bytes": 183903,
     "sha256": "fe3c6b43f4af1d6ddc609e8f4e2159eec4018a069302003babfa9c5de7e552d8",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "01da18c185e3e9337553831344d04797a0dba8df",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13714,7 +14434,7 @@
     "filename": "school1gb.col",
     "size_bytes": 184132,
     "sha256": "d49fe9065d52d917a6540df2f38469142e0aa9770f4f0a7c9868df3c3690a490",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "6ca18758a4b97378bf0ba580320a10e6faca21cb",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13739,7 +14459,7 @@
     "filename": "wap01ag.col",
     "size_bytes": 1291618,
     "sha256": "94f78f14e894824ea95db254af3f21f54ce02417b2812d478bd2230ae296a4a2",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "23850d022d118f5f04111b52b8bbd9525a2c9e85",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13764,7 +14484,7 @@
     "filename": "wap01agb.col",
     "size_bytes": 1292936,
     "sha256": "06b8308e966fba8a7e74084413e1b605e1fd6aa4098840f0f3fa1bdbd3b8315c",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "38cd702b358f25bc9a1dc4e00d583366aa9ff233",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13789,7 +14509,7 @@
     "filename": "wap01g.col",
     "size_bytes": 1402308,
     "sha256": "abf71f2d02ff3a2a652a5a1c2d080d3c9a3fd16e60a8fb1659172ec833efe87d",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "19228abea54d011a1fa46e045beb3ec335b96054",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13814,7 +14534,7 @@
     "filename": "wap01gb.col",
     "size_bytes": 1403626,
     "sha256": "1762ded4a38f3b6ee081cf738b925212ed9fbfeb23e23e56be44fa596dbb6575",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "51e1c7aba9497122ce2c1ca7f3ec166d74d9d907",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13839,7 +14559,7 @@
     "filename": "wap02ag.col",
     "size_bytes": 1306449,
     "sha256": "27cf34a216e27e96745bfb5800abc085134d4684d4449d3d46affa6e886ec9a1",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "0adbe935dc541b43353c9ba2a585e3e148a50d85",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13864,7 +14584,7 @@
     "filename": "wap02agb.col",
     "size_bytes": 1307809,
     "sha256": "7ed211eb709a59dc40f376bff853afbb3c77196ab93b3c50fdf898aacd4fe93e",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "19369e01b895518bf3fabb991913512ded2930e4",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13889,7 +14609,7 @@
     "filename": "wap02g.col",
     "size_bytes": 1418006,
     "sha256": "af91010bce2dca1a0f362b2ae2a6508ef78868c212ed1edc2469a6b54dc96e7d",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "ddb0594db37cfc2404d62c038c450e675cda497a",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13914,7 +14634,7 @@
     "filename": "wap02gb.col",
     "size_bytes": 1419366,
     "sha256": "b27ef4e881311b7e47ece4a1352c59a9d9d7c38c5d0968138a46d0722a10a603",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "2961f0f9df03e40b620a845ab6f18b5ab1ba1db4",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13939,7 +14659,7 @@
     "filename": "wap03ag.col",
     "size_bytes": 3402665,
     "sha256": "c381d4c8bc9aa7ccdd6bb8842e8b8bf44372c8f378321e5d2eeb1bbd4d896798",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "a1e400a58e13e3ea63b550ba197a5c9b41459d92",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13964,7 +14684,7 @@
     "filename": "wap03agb.col",
     "size_bytes": 3405326,
     "sha256": "8014814f21432ab94487976d74857acf15cb4da4e3231ae4d09ffa4b27482c33",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "89e420d7cf36d1f5d48d1f6c765326156467e259",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -13989,7 +14709,7 @@
     "filename": "wap03g.col",
     "size_bytes": 3689100,
     "sha256": "29964a81fec18e82ecfa6ac3719fb691c0265ea39f17335c566f4d2ab48ad34c",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "5548f3695e8f0cf2292b32c8ba789be277d2a2d4",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14014,7 +14734,7 @@
     "filename": "wap03gb.col",
     "size_bytes": 3691761,
     "sha256": "46db079e72d1000ad1d44e07535196d676609524d3ba52017061ace968c11338",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "ccbb63749f5936a30c8b2dfdfce836c02e42982e",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14039,7 +14759,7 @@
     "filename": "wap04ag.col",
     "size_bytes": 3507233,
     "sha256": "4363dc4a00fe3780b75ef8e64e50dc3aa145f446b387e6062e84f385ee53fcfa",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "8120ea87c0e2ccc35771b6abac46d93d41e63cac",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14064,7 +14784,7 @@
     "filename": "wap04agb.col",
     "size_bytes": 3510116,
     "sha256": "f8a87d30c62e46b239e81e241e511534d5b1395c52fc00e97a4988b44aab80e8",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "ec7db80952c689e3c2c354ff8a99c8bfcade3269",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14089,7 +14809,7 @@
     "filename": "wap04g.col",
     "size_bytes": 3801946,
     "sha256": "070ea1c9b32d9adf98d5439289f78daadcf72f62f0defb2e358baf31dd87312b",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "c47af5bd601976454371aae8d7c0befe32882301",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14114,7 +14834,7 @@
     "filename": "wap04gb.col",
     "size_bytes": 3804829,
     "sha256": "8231bfa4ed5b5cb11e2e6466fc09ca73c8b8e62ae601f060fa63a200d09b88fb",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "3b319baf330bbf5ff7d47548668a8613d67e2705",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14139,7 +14859,7 @@
     "filename": "wap05ag.col",
     "size_bytes": 433907,
     "sha256": "1c1967b9d3c529403f4084feb1d2c89dd090a867e182d635c3d9bc1397867bfe",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "f36411f72ad24ed2f5ae1c99a3d696a246c1db0e",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14164,7 +14884,7 @@
     "filename": "wap05agb.col",
     "size_bytes": 434418,
     "sha256": "90f562646dcb68c6953a4686d0b8c8938e3491086644529d04e66044116ad852",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "5f8c1600d4ffef58339e278d1c15248c514e5cca",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14189,7 +14909,7 @@
     "filename": "wap05g.col",
     "size_bytes": 476899,
     "sha256": "88e06392ad379f4775447256ea11b9f61717f149de6a2d07ce4a3e7b174e8112",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "3317e23ae985ce6661e99b0d5aa728c9f51d4f65",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14214,7 +14934,7 @@
     "filename": "wap05gb.col",
     "size_bytes": 477410,
     "sha256": "0be9e6661e62de055f632b8b9fba9d155f716d7ce439c8a34c537ac42b2fc2cf",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "7fd9df17024322ff7f47e9fc7098dded40f68734",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14239,7 +14959,7 @@
     "filename": "wap06ag.col",
     "size_bytes": 438917,
     "sha256": "1121316e8036f26ce5f1d336efe6644f0aef72d3147d14c26e78d8526dc5e4a3",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "7bedbfdab5e7ea5e87a207c57063e856e0232f01",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14264,7 +14984,7 @@
     "filename": "wap06agb.col",
     "size_bytes": 439444,
     "sha256": "9ee58bbe8668ed13407ba580f87852e3603ca811a7e69a229c0229d629f8ca1b",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "6a1744e25e93e921dbc14ada650d58836d68b754",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14289,7 +15009,7 @@
     "filename": "wap06g.col",
     "size_bytes": 482403,
     "sha256": "7c063d0afc1725d6a59915bb811feb875c297215eb0d29a4a778e335fa798ace",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "fb7dda976be57b339147ce7223e45a7c9b38c32b",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14314,7 +15034,7 @@
     "filename": "wap06gb.col",
     "size_bytes": 482930,
     "sha256": "14210055e66afaaa32c3e5cff76fda1150d7b2258b74d1f5e42e1e225d58111f",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "ad1019d2cf578d94bb6938f2da81699d3199bee1",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14339,7 +15059,7 @@
     "filename": "wap07ag.col",
     "size_bytes": 1164541,
     "sha256": "62229500e8e54bebcebb3c7a0c7367cfac29fb5a3c0d6fc9024a5a77bda56699",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "9f1e11f7b43b8e9c3e37d2e91e95505aded80ec8",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14364,7 +15084,7 @@
     "filename": "wap07agb.col",
     "size_bytes": 1165549,
     "sha256": "a44a7b3a682420be8e1dc4460baee2aac12e90e5e0ca666b34a8882470e55a1c",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "750141160a0961837825aaf204414f939bed669d",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14389,7 +15109,7 @@
     "filename": "wap07g.col",
     "size_bytes": 1267669,
     "sha256": "9929c550bdfe907d8c9309fefd39f7adf159865288d8dab5bb41fbf9fa04f4bd",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "e506a2f6c88a538767b6af989aae059784071bcd",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14414,7 +15134,7 @@
     "filename": "wap07gb.col",
     "size_bytes": 1268677,
     "sha256": "5048794baabad3b23dc241b5379d1eed10d908c1581d081e7d2fc34cdd37b030",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "86d57b6ff936e14ae37c5c9b445bb5349713dc8d",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14439,7 +15159,7 @@
     "filename": "wap08ag.col",
     "size_bytes": 1176979,
     "sha256": "51026c5e239dbb3eb5951c51af7c894046c52cfd60f85cbac3c0491b3cb2b5f3",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "7bf70b70a885f4c0bc2eeeb6b7e0583e5f2a49ef",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14464,7 +15184,7 @@
     "filename": "wap08agb.col",
     "size_bytes": 1178010,
     "sha256": "19cc1572dc0438186c3f710e8476e069ddf672d51eb261f069641014b67b2946",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "499464d2837675a0d03491c02affba367a049ca8",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14489,7 +15209,7 @@
     "filename": "wap08g.col",
     "size_bytes": 1280919,
     "sha256": "a859ede42aaddb42a439585d58b63193c684fde139540c50696c6b087f081b16",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "01e487535b5eda00012548b066bb62f844468623",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14514,7 +15234,7 @@
     "filename": "wap08gb.col",
     "size_bytes": 1281950,
     "sha256": "c963a142f143ac66c41e6e3d5840432ae10db57e2c6469014ac048b3b14582bc",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "de2d2fd7dad280fba387ab4abe5628f5b3fadf3b",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14539,7 +15259,7 @@
     "filename": "will199GPIAg.col",
     "size_bytes": 79140,
     "sha256": "1c0f121a3eabe04b353280d3d30f2db9e53f0d00bcb8d888eebf60d3f48db9d7",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "31ae4640cc305b36ac351dec896edb6db03c948c",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14564,7 +15284,7 @@
     "filename": "will199GPIAgb.col",
     "size_bytes": 79510,
     "sha256": "b234ef1c5a7171ebe699727197ab48955fb9ed5337976294109e31552cbe37ed",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "424b5470e62c5550da89bc48bd35e41159cb96a5",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14589,7 +15309,7 @@
     "filename": "zeroin.i.1g.col",
     "size_bytes": 36307,
     "sha256": "19199f0a1b537611887fff6935a489fb55953e1314eb8f8ff7e27df9a0c17e1c",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "004913cc3591990fb50e278a25c9babe0b3d6d87",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14614,7 +15334,7 @@
     "filename": "zeroin.i.1gb.col",
     "size_bytes": 36430,
     "sha256": "e351e87758ee960723ee2b30c8a651d68e29d55194308438a25555178a45c87f",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "983b64656cd68587cfe17b4b7cdc467a41357629",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14639,7 +15359,7 @@
     "filename": "zeroin.i.2g.col",
     "size_bytes": 31420,
     "sha256": "1f2b3b1ebe938e65dfe5db02dfe6149426be45ec290eb826369fbcde91ee1535",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "13d9f2bff76cce51a2a2a2b523179914f7b742ce",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14664,7 +15384,7 @@
     "filename": "zeroin.i.2gb.col",
     "size_bytes": 31541,
     "sha256": "e4965e457c79507df4a6f7d8a9b8542deb44838f06abbcd26c6883277bd6e248",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "1740c8a5596d6690fabed6743d23616985da099c",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14689,7 +15409,7 @@
     "filename": "zeroin.i.3g.col",
     "size_bytes": 31348,
     "sha256": "780a65f5993ab3b573950b4d73de2c69951fa5080c75fe2eb27570d3e2ab4741",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "c46e982d054ba9fd07b5d3dd8916a36eed7e2de0",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -14714,7 +15434,7 @@
     "filename": "zeroin.i.3gb.col",
     "size_bytes": 31473,
     "sha256": "0a359c633533d1bc3b2067eb37c87735aca762a4a6191777534684c515871023",
-    "git_blob_sha1": null,
+    "git_blob_sha1": "7e0fe94b1c405686a3fafa6dea3866c70230e36b",
     "kind": "ascii_dimacs",
     "parsed": {
       "problem_type": "edge",
@@ -18838,16 +19558,12 @@
       "problem_type": "edge",
       "declared_vertices": 67,
       "declared_edges": 232,
-      "decoded_undirected_edges": 200,
-      "decoded_self_loops": 7,
+      "decoded_undirected_edges": 232,
+      "decoded_self_loops": 0,
       "expected_body_bytes": 315,
-      "actual_body_bytes": 314
+      "actual_body_bytes": 315
     },
-    "issues": [
-      "binary_body_length_mismatch",
-      "self_loops",
-      "declared_edges_disagree_with_decoded"
-    ]
+    "issues": []
   },
   {
     "path": "instances/coloring/graph_color_bin_format/1-Insertions_5.col.b",
@@ -18860,16 +19576,12 @@
       "problem_type": "edge",
       "declared_vertices": 202,
       "declared_edges": 1227,
-      "decoded_undirected_edges": 1159,
-      "decoded_self_loops": 17,
+      "decoded_undirected_edges": 1227,
+      "decoded_self_loops": 0,
       "expected_body_bytes": 2652,
-      "actual_body_bytes": 2651
+      "actual_body_bytes": 2652
     },
-    "issues": [
-      "binary_body_length_mismatch",
-      "self_loops",
-      "declared_edges_disagree_with_decoded"
-    ]
+    "issues": []
   },
   {
     "path": "instances/coloring/graph_color_bin_format/1-Insertions_6.col.b",
@@ -18882,16 +19594,12 @@
       "problem_type": "edge",
       "declared_vertices": 607,
       "declared_edges": 6337,
-      "decoded_undirected_edges": 6198,
-      "decoded_self_loops": 34,
+      "decoded_undirected_edges": 6337,
+      "decoded_self_loops": 0,
       "expected_body_bytes": 23332,
-      "actual_body_bytes": 23331
+      "actual_body_bytes": 23332
     },
-    "issues": [
-      "binary_body_length_mismatch",
-      "self_loops",
-      "declared_edges_disagree_with_decoded"
-    ]
+    "issues": []
   },
   {
     "path": "instances/coloring/graph_color_bin_format/2-FullIns_3.col.b",
@@ -18958,16 +19666,12 @@
       "problem_type": "edge",
       "declared_vertices": 37,
       "declared_edges": 72,
-      "decoded_undirected_edges": 58,
-      "decoded_self_loops": 5,
+      "decoded_undirected_edges": 72,
+      "decoded_self_loops": 0,
       "expected_body_bytes": 105,
-      "actual_body_bytes": 104
+      "actual_body_bytes": 105
     },
-    "issues": [
-      "binary_body_length_mismatch",
-      "self_loops",
-      "declared_edges_disagree_with_decoded"
-    ]
+    "issues": []
   },
   {
     "path": "instances/coloring/graph_color_bin_format/2-Insertions_4.col.b",
@@ -18980,16 +19684,12 @@
       "problem_type": "edge",
       "declared_vertices": 149,
       "declared_edges": 541,
-      "decoded_undirected_edges": 509,
-      "decoded_self_loops": 8,
+      "decoded_undirected_edges": 541,
+      "decoded_self_loops": 0,
       "expected_body_bytes": 1463,
-      "actual_body_bytes": 1462
+      "actual_body_bytes": 1463
     },
-    "issues": [
-      "binary_body_length_mismatch",
-      "self_loops",
-      "declared_edges_disagree_with_decoded"
-    ]
+    "issues": []
   },
   {
     "path": "instances/coloring/graph_color_bin_format/2-Insertions_5.col.b",
@@ -19002,16 +19702,12 @@
       "problem_type": "edge",
       "declared_vertices": 597,
       "declared_edges": 3936,
-      "decoded_undirected_edges": 3869,
-      "decoded_self_loops": 15,
+      "decoded_undirected_edges": 3936,
+      "decoded_self_loops": 0,
       "expected_body_bytes": 22575,
-      "actual_body_bytes": 22574
+      "actual_body_bytes": 22575
     },
-    "issues": [
-      "binary_body_length_mismatch",
-      "self_loops",
-      "declared_edges_disagree_with_decoded"
-    ]
+    "issues": []
   },
   {
     "path": "instances/coloring/graph_color_bin_format/3-FullIns_3.col.b",
@@ -19078,16 +19774,12 @@
       "problem_type": "edge",
       "declared_vertices": 56,
       "declared_edges": 110,
-      "decoded_undirected_edges": 97,
-      "decoded_self_loops": 5,
+      "decoded_undirected_edges": 110,
+      "decoded_self_loops": 0,
       "expected_body_bytes": 224,
-      "actual_body_bytes": 223
+      "actual_body_bytes": 224
     },
-    "issues": [
-      "binary_body_length_mismatch",
-      "self_loops",
-      "declared_edges_disagree_with_decoded"
-    ]
+    "issues": []
   },
   {
     "path": "instances/coloring/graph_color_bin_format/3-Insertions_4.col.b",
@@ -19100,16 +19792,12 @@
       "problem_type": "edge",
       "declared_vertices": 281,
       "declared_edges": 1046,
-      "decoded_undirected_edges": 1015,
-      "decoded_self_loops": 10,
+      "decoded_undirected_edges": 1046,
+      "decoded_self_loops": 0,
       "expected_body_bytes": 5076,
-      "actual_body_bytes": 5075
+      "actual_body_bytes": 5076
     },
-    "issues": [
-      "binary_body_length_mismatch",
-      "self_loops",
-      "declared_edges_disagree_with_decoded"
-    ]
+    "issues": []
   },
   {
     "path": "instances/coloring/graph_color_bin_format/3-Insertions_5.col.b",
@@ -19122,16 +19810,12 @@
       "problem_type": "edge",
       "declared_vertices": 1406,
       "declared_edges": 9695,
-      "decoded_undirected_edges": 9628,
-      "decoded_self_loops": 16,
+      "decoded_undirected_edges": 9695,
+      "decoded_self_loops": 0,
       "expected_body_bytes": 124256,
-      "actual_body_bytes": 124255
+      "actual_body_bytes": 124256
     },
-    "issues": [
-      "binary_body_length_mismatch",
-      "self_loops",
-      "declared_edges_disagree_with_decoded"
-    ]
+    "issues": []
   },
   {
     "path": "instances/coloring/graph_color_bin_format/4-FullIns_3.col.b",
@@ -19198,16 +19882,12 @@
       "problem_type": "edge",
       "declared_vertices": 79,
       "declared_edges": 156,
-      "decoded_undirected_edges": 142,
-      "decoded_self_loops": 5,
+      "decoded_undirected_edges": 156,
+      "decoded_self_loops": 0,
       "expected_body_bytes": 430,
-      "actual_body_bytes": 429
+      "actual_body_bytes": 430
     },
-    "issues": [
-      "binary_body_length_mismatch",
-      "self_loops",
-      "declared_edges_disagree_with_decoded"
-    ]
+    "issues": []
   },
   {
     "path": "instances/coloring/graph_color_bin_format/4-Insertions_4.col.b",
@@ -19220,16 +19900,12 @@
       "problem_type": "edge",
       "declared_vertices": 475,
       "declared_edges": 1795,
-      "decoded_undirected_edges": 1764,
-      "decoded_self_loops": 8,
+      "decoded_undirected_edges": 1795,
+      "decoded_self_loops": 0,
       "expected_body_bytes": 14340,
-      "actual_body_bytes": 14339
+      "actual_body_bytes": 14340
     },
-    "issues": [
-      "binary_body_length_mismatch",
-      "self_loops",
-      "declared_edges_disagree_with_decoded"
-    ]
+    "issues": []
   },
   {
     "path": "instances/coloring/graph_color_bin_format/5-FullIns_3.col.b",

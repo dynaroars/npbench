@@ -1,0 +1,66 @@
+{
+  "id": "bhoslib-clique-frb35-frb35-17-3-clq-b",
+  "name": "frb35-17-3",
+  "filename": "frb35-17-3.clq.b",
+  "problem": [
+    "maximum-clique",
+    "graph-coloring"
+  ],
+  "collection": "bhoslib-clique",
+  "family": "frb35",
+  "graph": {
+    "vertices_declared": 595,
+    "edges_declared": 148784,
+    "unique_undirected_edges": 148784,
+    "self_loops": 0,
+    "normalized_sha256": "6db4d71151b71e2b2640d52428c61a105799cee069d6d8f281183610a8fe458d"
+  },
+  "format": {
+    "name": "DIMACS",
+    "variant": "b",
+    "encoding": "binary"
+  },
+  "files": {
+    "path": "instances/clique/benchmarks/frb35-17-3.clq.b",
+    "sha256": "cfaf5c7bca25aab92b50fa62b5b9f7ba437db2293acc142c326bb68118b1bf71",
+    "size_bytes": 22446
+  },
+  "issues": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "optimum": 35,
+    "lower_bound": 35,
+    "upper_bound": 35,
+    "status": "author-reported-optimum",
+    "solution_source": "https://rb-bench.github.io/benchmarks/hidden-opt-graph.html",
+    "last_verified": "2026-12-31",
+    "verified": null,
+    "results": {
+      "maximum-clique": {
+        "lower_bound": 35,
+        "upper_bound": 35,
+        "optimum": 35,
+        "bks": 35,
+        "status": "author-reported-optimum"
+      },
+      "graph-coloring": {
+        "lower_bound": 35,
+        "upper_bound": 35,
+        "optimum": 35,
+        "bks": 35,
+        "status": "author-reported-optimum"
+      }
+    }
+  },
+  "tags": [],
+  "relationships": [
+    {
+      "type": "complement_has_vertex_cover_instance",
+      "target_ids": [
+        "bhoslib-mis-frb35-frb35-17-3-mis"
+      ],
+      "note": "The complement of this graph is hosted as a vertex-cover/independent-set instance."
+    }
+  ]
+}

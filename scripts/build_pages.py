@@ -12,6 +12,9 @@ Output layout (mirrors the URL scheme sketched in TODO §27-30):
     search/family/<id>/index.html
 plus search/sitemap.xml and search/robots.txt.
 """
+import csv
+from collections import defaultdict
+from itertools import groupby
 import html
 import json
 import os
@@ -72,16 +75,208 @@ def write_page(path, title, description, canonical, depth, body):
         f.write(content)
 
 
-def instance_page(inst, families_by_name, collections_by_id, family_id_by_name, instances_by_id):
+def table(head, rows):
+    headers = "".join(f"<th>{esc(h)}</th>" for h in head)
+    return (
+        f'<div class="table-wrap"><table><thead><tr>{headers}</tr></thead>'
+        f"<tbody>{''.join(rows)}</tbody></table></div>"
+    )
+
+
+def result_pages():
+    results = load("results.json")
+    by_instance = defaultdict(list)
+    with open(os.path.join(ROOT, "reports", "comparisons.csv")) as stream:
+        trials = defaultdict(list)
+        for row in csv.DictReader(stream):
+            trials[row["problem"], row["sha256"]].append(row)
+    parts = [
+        """<h1>Benchmark results</h1>
+<p>Each row represents one objective on one input.
+LB and UB are the strongest lower and upper bounds in the cited sources.
+BKS is the best feasible value they report.
+A dash means the catalog lacks evidence.</p>
+<p><a href="../api/results.csv">Results CSV</a> · <a href="../api/results.json">Full history JSON</a> ·
+<a href="../../reports/comparisons.csv">Solver comparisons CSV</a></p>"""
+    ]
+    sections = []
+    for problem, group in groupby(results, key=lambda r: r["problem"]):
+        rows = []
+        count = 0
+        for r in group:
+            runs = trials[problem, r["identity"]]
+            for i in r["instances"]:
+                by_instance[i].append((r, runs))
+            count += bool(r["history"])
+            best = (
+                max if problem in ("maximum-clique", "maximum-independent-set") else min
+            )
+            own = [
+                int(t["best"]) for t in runs if t["solver"] in ("colorbee", "cliquefox")
+            ]
+            names = []
+            for key in ("solver", "proof_solver"):
+                names.append(
+                    ", ".join(
+                        sorted(
+                            {
+                                s[key]
+                                for s in r["history"]
+                                if s.get(key)
+                                and not s.get("derived_from")
+                                and s["claimed_value"] == r["bks"]
+                            }
+                        )
+                    )
+                )
+            link = f'<a href="../instance/{r["instances"][0]}/index.html">{esc(r["name"])}</a>'
+            cells = [
+                r["lower_bound"],
+                r["upper_bound"],
+                r["bks"],
+                r["status"],
+                *names,
+                best(own, default=None),
+            ]
+            rows.append(
+                "<tr><td>"
+                + link
+                + "</td>"
+                + "".join(f"<td>{esc(v) or '—'}</td>" for v in cells)
+                + "</tr>"
+            )
+        label = problem.replace("-", " ").capitalize()
+        parts.append(f'<a href="#{problem}">{label} ({count}/{len(rows)})</a> ')
+        sections.append(
+            f'<h2 id="{problem}">{label}</h2>'
+            + table(
+                [
+                    "Instance",
+                    "LB",
+                    "UB",
+                    "BKS",
+                    "Status",
+                    "Solver",
+                    "Proof solver",
+                    "Our best",
+                ],
+                rows,
+            )
+        )
+    parts.append("""<p>Counts show sourced rows out of all rows.
+Follow an instance link for citations and runs.
+Solver names identify documented runs, without claiming priority.
+Our best combines archived CliqueFox or ColorBee runs across budgets.</p>""")
+    write_page(
+        os.path.join(SEARCH_DIR, "results", "index.html"),
+        "Benchmark results | NPBench",
+        "Bounds, solver attribution and trial comparisons.",
+        SITE_BASE + "/results/",
+        1,
+        "".join(parts + sections),
+    )
+    return by_instance
+
+
+def result_detail(r, runs):
+    if not r["history"] and not runs:
+        return f"<p>{esc(r['problem'])} · No sourced result recorded.</p>"
+    p = r["problem"]
+    out = f'<h3><a href="../../results/index.html#{p}">{esc(p)}</a></h3>'
+    out += (
+        f"<p>Lower bound <strong>{esc(r['lower_bound']) or '—'}</strong> · Upper bound <strong>{esc(r['upper_bound']) or '—'}</strong>"
+        f" · Best known <strong>{esc(r['bks']) or '—'}</strong> · {esc(r['status'])}</p>"
+    )
+    for s in r["history"]:
+        out += f'<p>{esc(s["value_type"])} {s["claimed_value"]} · <a href="{esc(s["citation_url"])}">{esc(s["citation"])}</a>'
+        if s.get("year") and str(s["year"]) not in s["citation"]:
+            out += f" ({s['year']})"
+        if s.get("derived_from"):
+            out += " · derived from " + esc(s["derived_from"])
+        if s.get("selected_items"):
+            out += " · selected items (one-based) " + ", ".join(map(str, s["selected_items"]))
+        if s.get("witness_url"):
+            out += f' · <a href="{esc(s["witness_url"])}">certificate</a>'
+        if s.get("solver"):
+            out += " · solution by " + esc(s["solver"])
+        if s.get("proof_solver"):
+            out += " · proof by " + esc(s["proof_solver"])
+        if s.get("witness"):
+            out += f" · add {s['vertex_shift']} to each certificate ID"
+        out += "</p>"
+        if s.get("notes"):
+            out += (
+                f"<details><summary>Source notes</summary>{esc(s['notes'])}</details>"
+            )
+    if runs:
+        rows = []
+        for t in runs:
+            link = f'<a href="../../../{esc(t["file"])}">{esc(t["file"].split("/")[-1])}, line {t["line"]}</a>'
+            cells = [
+                t[k]
+                for k in (
+                    "solver",
+                    "mode",
+                    "threads",
+                    "budget_s",
+                    "best",
+                    "median",
+                    "gap",
+                )
+            ]
+            cells += [
+                t["hits"] + "/" + t["runs"] if t["hits"] else "",
+                t["fastest_hit_s"],
+                t["seed"],
+                t["elapsed_s"],
+                t["review"],
+            ]
+            rows.append(
+                "<tr>"
+                + "".join(f"<td>{esc(c) or '—'}</td>" for c in cells)
+                + f"<td>{link}</td></tr>"
+            )
+        out += "<h4>Archived trials</h4><p>Gap counts vertices short or extra colors. A negative gap needs review. Hit times require a trace.</p>"
+        out += table(
+            [
+                "Solver",
+                "Mode",
+                "Threads",
+                "Budget (s)",
+                "Best",
+                "Median",
+                "Gap",
+                "Hits",
+                "First hit (s)",
+                "Best seed",
+                "Elapsed (s)",
+                "Review",
+                "Witness",
+            ],
+            rows,
+        )
+    return out
+
+
+def instance_page(inst, families_by_name, collections_by_id, family_id_by_name, instances_by_id, results):
     depth = 2  # search/instance/<id>/index.html -- relative to search/
     root_rel = "../../"  # search/instance/<id>/ -> search/
     repo_root_rel = "../../../"  # search/instance/<id>/ -> repo root (instances/ lives there)
     graph = inst.get("graph", {})
-    sol = inst.get("solution", {}) or {}
-    legacy = sol.get("legacy")
+    legacy = inst["solution"].get("legacy")
     file_rel = repo_root_rel + inst["files"]["path"]
+    derived = inst["collection"] == "bhoslib-clique" and inst["filename"].endswith(".clq.b")
+    file_label = "Derived DIMACS binary" if derived else "Original file"
 
+    if "url" in inst["files"]:
+        file_rel = esc(inst["files"]["url"])
+        file_label = "Upstream download"
+        if file_rel.endswith(".gz"):
+            file_label += " (gzip, size and hash refer to the extracted file)"
     rows = []
+    for key, label in (("edge_weight_type", "Distance rule"), ("items", "Items"), ("capacity", "Capacity")):
+        if key in graph:
+            rows.append((label, esc(graph[key])))
     if graph.get("vertices_declared") is not None:
         rows.append(("Vertices", graph["vertices_declared"]))
     if graph.get("edges_declared") is not None:
@@ -101,35 +296,11 @@ def instance_page(inst, families_by_name, collections_by_id, family_id_by_name, 
 
     key_facts = "\n".join(f"<tr><th>{esc(k)}</th><td>{v}</td></tr>" for k, v in rows)
 
-    verified = sol.get("verified")
-    solution_html = f"<p>Status: <strong>{esc(sol.get('status'))}</strong></p>"
-    if verified:
-        agree = verified.get("agrees_with_legacy_value")
-        agree_note = {
-            True: "matches the legacy table value",
-            False: "<strong>differs from the legacy table value above</strong> — the legacy value is outdated",
-            None: "",
-        }.get(agree, "")
-        solution_html += (
-            f'<div style="border-left:3px solid #5b8def;padding-left:0.75rem;margin:0.5rem 0;">'
-            f"<p><strong>Literature-verified ({verified.get('year')}): {esc(verified.get('value'))} "
-            f"({esc(verified.get('value_type'))})</strong>{f' &mdash; {agree_note}' if agree_note else ''}</p>"
-            f"<p>{esc(verified.get('citation'))}"
-            + (f' <a href="{esc(verified["citation_url"])}">{esc(verified["citation_url"])}</a>'
-               if verified.get("citation_url") else "")
-            + "</p>"
-            + (f"<p><small>{esc(verified.get('notes'))}</small></p>" if verified.get("notes") else "")
-            + "</div>"
-        )
+    solution_html = ''.join(result_detail(r, runs) for r, runs in results)
+    if not solution_html:
+        solution_html = '<p>No sourced result recorded.</p>'
     if legacy:
-        solution_html += (
-            f"<p>Legacy value ({esc(legacy.get('column'))}): <code>{esc(legacy.get('raw'))}</code> "
-            f"&mdash; carried over from a prior NPBench table"
-            + ("." if verified else ", <strong>not independently verified</strong>. See <code>TODO.md</code> §38.")
-            + "</p>"
-        )
-    if not legacy and not verified:
-        solution_html += "<p>No legacy or verified solution value recorded.</p>"
+        solution_html += f'<p>Historical table entry (unverified) <code>{esc(legacy["raw"])}</code></p>'
 
     issues = inst.get("issues", [])
     issues_html = (
@@ -164,18 +335,18 @@ def instance_page(inst, families_by_name, collections_by_id, family_id_by_name, 
 <h1>{esc(inst['name'])}</h1>
 <p>{esc(', '.join(inst['problem']))} &middot; {esc(inst['collection'])}</p>
 
+<h2>Downloads</h2>
+<p><a href="{file_rel}">{file_label}</a> ({inst['files']['size_bytes']} bytes)
+&middot; <a href="{root_rel}api/instance/{esc(inst['id'])}.json">Metadata JSON</a></p>
+
+<h2 id="results">Known results</h2>
+{solution_html}
+
 <h2>Key facts</h2>
 <table>{key_facts}</table>
 
-<h2>Downloads</h2>
-<p><a href="{file_rel}">Original file</a> ({inst['files']['size_bytes']} bytes)
-&middot; <a href="{root_rel}api/instance/{esc(inst['id'])}.json">Metadata JSON</a></p>
-
 <h2>Integrity</h2>
 <p>SHA-256: <code style="word-break:break-all;">{esc(inst['files']['sha256'])}</code></p>
-
-<h2>Known results</h2>
-{solution_html}
 
 <h2>Known issues</h2>
 {issues_html}
@@ -255,7 +426,7 @@ def open_problems_page(instances):
     depth = 1
     open_instances = [i for i in instances if (i.get("solution") or {}).get("status") == "unknown"]
     rows = "".join(
-        f'<tr><td><a href="instance/{i["id"]}/index.html">{esc(i["name"])}</a></td>'
+        f'<tr><td><a href="../instance/{i["id"]}/index.html">{esc(i["name"])}</a></td>'
         f'<td>{esc(", ".join(i["problem"]))}</td>'
         f'<td>{i.get("graph", {}).get("vertices_declared") or ""}</td>'
         f'<td>{esc(i["collection"])}</td></tr>'
@@ -293,8 +464,9 @@ def main():
     family_id_by_name = {f["name"]: f["id"] for f in families}
     instances_by_id = {i["id"]: i for i in instances}
 
+    results = result_pages()
     for inst in instances:
-        instance_page(inst, families_by_name, collections_by_id, family_id_by_name, instances_by_id)
+        instance_page(inst, families_by_name, collections_by_id, family_id_by_name, instances_by_id, results[inst["id"]])
 
     by_collection = {}
     by_problem = {}
@@ -320,7 +492,7 @@ def main():
 
     # sitemap.xml + robots.txt
     urls = [f"{SITE_BASE}/", f"{SITE_BASE}/collection/", f"{SITE_BASE}/problem/",
-            f"{SITE_BASE}/family/", f"{SITE_BASE}/open/"]
+            f"{SITE_BASE}/family/", f"{SITE_BASE}/open/", f"{SITE_BASE}/results/"]
     urls += [f"{SITE_BASE}/instance/{i['id']}/" for i in instances]
     urls += [f"{SITE_BASE}/collection/{c['id']}/" for c in collections]
     urls += [f"{SITE_BASE}/problem/{p['id']}/" for p in problems]

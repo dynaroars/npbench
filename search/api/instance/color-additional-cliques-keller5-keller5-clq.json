@@ -13,7 +13,8 @@
     "edge_records": 225990,
     "unique_undirected_edges": 225990,
     "self_loops": 0,
-    "max_vertex_id": 776
+    "max_vertex_id": 776,
+    "normalized_sha256": "bd49adc4b429d091f9a35f2704674f8c3420c5b569b2f75132553b3276ba8f45"
   },
   "format": {
     "name": "DIMACS",
@@ -46,20 +47,28 @@
       "is_lower_bound": false,
       "status": "historical-unverified"
     },
-    "optimum": null,
-    "lower_bound": null,
-    "upper_bound": null,
+    "optimum": 27,
+    "lower_bound": 27,
+    "upper_bound": 27,
     "status": "verified-proven-optimum",
-    "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null,
+    "solution_source": "https://optimization-online.org/wp-content/uploads/2018/07/6710.pdf#page=2",
+    "last_verified": "2026-12-31",
     "verified": {
       "value": 27,
       "value_type": "proven-optimum",
-      "citation": "P. R. J. \u00d6sterg\u00e5rd, \"A fast algorithm for the maximum clique problem\", Discrete Applied Mathematics 120 (2002) 197-207.",
-      "citation_url": "https://doi.org/10.1016/S0166-218X(01)00290-6",
-      "year": 2002,
-      "agrees_with_legacy_value": true,
-      "notes": "keller5 (776 vertices) was solved to proven optimality (omega=27) by Ostergard's exact branch-and-bound algorithm in 2002, matching the legacy DIMACS table value."
+      "citation": "J. Walteros and A. Buchanan, Why is maximum clique often easy in practice?, Table 1",
+      "citation_url": "https://optimization-online.org/wp-content/uploads/2018/07/6710.pdf#page=2",
+      "year": 2018,
+      "notes": null
+    },
+    "results": {
+      "maximum-clique": {
+        "lower_bound": 27,
+        "upper_bound": 27,
+        "optimum": 27,
+        "bks": 27,
+        "status": "proven-optimum"
+      }
     }
   },
   "tags": [],

@@ -11,17 +11,19 @@
 <header class="hero">
   <h1>NPBench</h1>
   <p class="subtitle">Curated benchmarks for NP-hard combinatorial optimization</p>
-  <p class="tagline">Classic DIMACS benchmarks, modern challenge datasets, known solutions,
+  <p class="tagline">Graph optimization, routing and knapsack benchmarks, known solutions,
     provenance, and machine-readable metadata.</p>
   <div id="stats" class="stats" aria-live="polite"></div>
   <div class="searchbar">
-    <input id="q" type="search" placeholder="Search: DSJC500, brock, queen, DIMACS, BHOSLIB, 500 vertices..."
+    <input id="q" type="search" placeholder="Search: DSJC500, berlin52, KPLIB, PACE, Biq Mac, BHOSLIB..."
            autocomplete="off" spellcheck="false">
   </div>
   <div id="quick-filters" class="quick-filters"></div>
   <p class="tagline" style="margin-top:0.75rem;">
-    Browse by <a href="problem/index.html">Problem</a> &middot;
+    <a href="results/index.html">Benchmark results</a> &middot;
     <a href="updates/">New datasets and papers</a> &middot;
+    <a href="../paper/paper.pdf">NPBench paper (PDF)</a><br>
+    Browse by <a href="problem/index.html">Problem</a> &middot;
     <a href="collection/index.html">Collection</a> &middot;
     <a href="family/index.html">Family</a> &middot;
     <a href="open/index.html">Unresolved</a>
@@ -63,12 +65,12 @@
         <thead>
           <tr>
             <th data-sort="name">Instance</th>
+            <th data-sort="bks">Best known</th>
             <th data-sort="problem">Problem</th>
             <th data-sort="collection">Collection</th>
             <th data-sort="family">Family</th>
             <th data-sort="vertices" class="num">|V|</th>
             <th data-sort="edges" class="num">|E|</th>
-            <th data-sort="legacy_value">Legacy Value</th>
             <th data-sort="status">Status</th>
             <th data-sort="format">Format</th>
           </tr>

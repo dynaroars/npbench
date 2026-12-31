@@ -6,8 +6,7 @@ Classic DIMACS benchmarks, modern challenge datasets, known solutions,
 provenance, and machine-readable metadata for classical and modern
 NP-hard graph/combinatorial optimization problems.
 
-Website: <https://dynaroars.github.io/npbench/> (legacy pages; a new
-generated search UI is in progress, see below)
+[Browse the original collections](https://npbench.roars.dev/) or [search the public catalog](https://npbench.roars.dev/search/).
 
 ## What this is
 
@@ -33,14 +32,25 @@ a structured, searchable, verifiable archive rather than a set of
 hand-maintained HTML/org tables. This is in progress — some of what's
 below describes where the project is headed, not only where it is today.
 
+## Heuristic solvers and benchmarks
+
+[Build and run CliqueFox and ColorBee](solvers/README.md) for maximum clique and graph coloring, respectively.
+Both C++17 solvers support independent, cooperative, and adaptive CPU search, plus an optional graph-based selector.
+The [longer runs](reports/endurance.md) compare solution quality at budgets of one, five, and 30 minutes and record when each improvement occurred.
+The [four-worker comparison](reports/adaptive.md) covers 32 additional graphs and a separate test at one and 60 seconds.
+The [scaling experiment](reports/scaling.md) measures solution quality and CPU time from one to 24 workers.
+The [comparison with external solvers](reports/challenge.md) covers 16 additional graphs and four external heuristics.
+The [first comparison](reports/heuristics.md) records 560 runs of the earlier versions and their baselines.
+The [graph collection guide](docs/graph-collections.md) covers BHOSLIB, verified clique certificates, SNAP, and CG:SHOP 2022.
+
 ## By the numbers (current snapshot)
 
-- **~912 files** (~615 MB) under `instances/`, hashed and inventoried in
+- **1,244 files** (~824 MiB) under `instances/`, hashed and inventoried in
   `catalog/inventory.json`
-- **1164 instances** in the canonical catalog (`catalog/instances.json`),
-  across **14 collections**, **142 families**, and **8** first-class
-  problems (graph coloring + generalizations, maximum clique, maximum
-  independent set, minimum vertex cover, degree-constrained spanning tree)
+- **2,015 entries** across **18 collections**, **196 families**, and **12 problems** in [the catalog](catalog/instances.json).
+  We host 1,496 entries for eight problems and link to 519 upstream inputs for Max-Cut, minimum dominating set, 0–1 knapsack, and symmetric TSP.
+
+Read the [five-page paper](paper/paper.pdf) or see [how we document solutions and download linked inputs](docs/results.md).
 
 ## Repository layout
 
@@ -50,7 +60,7 @@ catalog/            Machine-readable catalog: instances/collections/families/pro
 scripts/            Inventory, parsing, audit, catalog-build, and validation scripts
 npbench/, bin/      Python API + CLI over the catalog
 reports/            Human-readable audit/scouting/reconciliation reports
-search/             Prototype static client-side search UI (not yet the deployed site)
+search/             Static search UI, generated pages and API
 docs/, *.org, *.html   Legacy hand-maintained pages (being superseded by the catalog)
 ```
 
@@ -73,10 +83,14 @@ catalog/candidates.json         external collections scouted but not (yet)
 Regenerate the catalog from source with:
 
 ```bash
+python3 scripts/bhoslib.py --check
+python3 scripts/clique_witnesses.py --check
 python3 scripts/inventory.py
 python3 scripts/build_audit.py
 python3 scripts/scrape_legacy_org.py
+python3 scripts/graph_identity.py
 python3 scripts/build_catalog.py
+python3 scripts/compare_results.py
 python3 scripts/build_search_index.py
 python3 scripts/build_pages.py
 python3 scripts/build_api.py
@@ -112,15 +126,10 @@ path = npbench.path(inst["id"])
 optimality) of a candidate clique/independent-set/vertex-cover/coloring
 solution against a hosted graph — it does not just trust a claimed value.
 
-## Search and permalink pages (prototype)
+## Search and permalink pages
 
-A dependency-free static search/filter UI over the catalog lives in
-`search/` (see `search/index.html`), plus a generated, server-renderable
-permalink page for every instance/collection/problem/family
-(`search/{instance,collection,problem,family}/<id>/index.html`,
-`search/sitemap.xml`, `search/robots.txt` — Task 27-30/47). None of this
-is wired into the deployed `dynaroars.github.io/npbench` site yet. Try it
-locally:
+The [public search site](https://npbench.roars.dev/search/) and this working tree can describe different snapshots.
+Run the following command from the repository root to browse the generated instance pages and results in your checkout.
 
 ```bash
 python3 -m http.server 8000
@@ -129,13 +138,9 @@ python3 -m http.server 8000
 
 ## Solution values
 
-Where a legacy NPBench table had a solution value for an instance, it's
-carried forward under `solution.legacy` in `catalog/instances.json` — but
-it is **not** presented as a current, proven optimum. `solution.status`
-distinguishes `historical-unverified`, `lower-bound-only-historical`,
-`unknown` (legacy table said "?"), and `not_researched`. Re-verifying
-these against current literature is future work (see `TODO.md` §38);
-please don't treat an old table value as settled.
+Browse the [results table](search/results/index.html) or download the [bounds and solver credits](catalog/results.csv), [source history](catalog/results.json), and [trial comparisons](reports/comparisons.csv).
+The [results guide](docs/results.md) explains how we match graph encodings, distinguish claims from proofs, and compare solver runs.
+The catalog keeps uncited historical values under `solution.legacy` and reports sourced bounds separately for each objective under `solution.results`.
 
 ## Provenance and preservation policy
 

@@ -11,7 +11,8 @@
     "vertices_declared": 800,
     "edges_declared": 207333,
     "unique_undirected_edges": 207333,
-    "self_loops": 0
+    "self_loops": 0,
+    "normalized_sha256": "052fb9bfb762c76fb5b531764df398d926316bb71544d5943e9ba267d71543c2"
   },
   "format": {
     "name": "DIMACS",
@@ -44,13 +45,29 @@
       "is_lower_bound": false,
       "status": "historical-unverified"
     },
-    "optimum": null,
-    "lower_bound": null,
-    "upper_bound": null,
-    "status": "historical-unverified",
-    "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null,
-    "verified": null
+    "optimum": 25,
+    "lower_bound": 25,
+    "upper_bound": 25,
+    "status": "verified-proven-optimum",
+    "solution_source": "https://optimization-online.org/wp-content/uploads/2018/07/6710.pdf#page=2",
+    "last_verified": "2026-12-31",
+    "verified": {
+      "value": 25,
+      "value_type": "proven-optimum",
+      "citation": "J. Walteros and A. Buchanan, Why is maximum clique often easy in practice?, Table 1",
+      "citation_url": "https://optimization-online.org/wp-content/uploads/2018/07/6710.pdf#page=2",
+      "year": 2018,
+      "notes": null
+    },
+    "results": {
+      "maximum-clique": {
+        "lower_bound": 25,
+        "upper_bound": 25,
+        "optimum": 25,
+        "bks": 25,
+        "status": "proven-optimum"
+      }
+    }
   },
   "tags": [],
   "relationships": [

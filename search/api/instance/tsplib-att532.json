@@ -1,0 +1,57 @@
+{
+  "id": "tsplib-att532",
+  "name": "att532",
+  "filename": "att532.tsp",
+  "problem": [
+    "traveling-salesman-problem"
+  ],
+  "collection": "tsplib",
+  "family": "ATT",
+  "graph": {
+    "vertices_declared": 532,
+    "edge_weight_type": "ATT"
+  },
+  "format": {
+    "name": "TSPLIB",
+    "variant": "TSPLIB",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "build/benchmarks/tsplib/att532.tsp",
+    "url": "https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/tsp/att532.tsp.gz",
+    "size_bytes": 7391,
+    "sha256": "ac1707613da7f07e65604dbfb52bdbcfe572747f01e776cc82d39659b52b18fc"
+  },
+  "issues": [],
+  "tags": [
+    "on-demand"
+  ],
+  "relationships": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "lower_bound": 27686,
+    "upper_bound": 27686,
+    "optimum": 27686,
+    "status": "verified-proven-optimum",
+    "solution_source": "https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/tsp/TSP-BEST.html",
+    "last_verified": null,
+    "verified": {
+      "value": 27686,
+      "value_type": "proven-optimum",
+      "citation": "G. Reinelt, TSPLIB, symmetric traveling salesman instances and optimal values",
+      "citation_url": "https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/tsp/TSP-BEST.html",
+      "year": null,
+      "notes": null
+    },
+    "results": {
+      "traveling-salesman-problem": {
+        "lower_bound": 27686,
+        "upper_bound": 27686,
+        "optimum": 27686,
+        "bks": 27686,
+        "status": "proven-optimum"
+      }
+    }
+  }
+}

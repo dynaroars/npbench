@@ -13,7 +13,8 @@
     "edge_records": 999836,
     "unique_undirected_edges": 999836,
     "self_loops": 0,
-    "max_vertex_id": 2000
+    "max_vertex_id": 2000,
+    "normalized_sha256": "2cc41186142f93aebf1a47ad7ce1856970985fce223e433f9e6e02978b3a78c4"
   },
   "format": {
     "name": "DIMACS",
@@ -46,13 +47,29 @@
       "is_lower_bound": true,
       "status": "lower-bound-only-historical"
     },
-    "optimum": null,
-    "lower_bound": null,
-    "upper_bound": null,
-    "status": "lower-bound-only-historical",
-    "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null,
-    "verified": null
+    "optimum": 16,
+    "lower_bound": 16,
+    "upper_bound": 16,
+    "status": "verified-proven-optimum",
+    "solution_source": "https://github.com/TJU-NSL/Datasets-Course/blob/main/4.5%20DIMACS%20benchmark%20set/4.5%20DIMACS%20benchmark%20set.htm",
+    "last_verified": "2026-12-31",
+    "verified": {
+      "value": 16,
+      "value_type": "proven-optimum",
+      "citation": "F. Mascia, DIMACS benchmark set, archived copy",
+      "citation_url": "https://github.com/TJU-NSL/Datasets-Course/blob/main/4.5%20DIMACS%20benchmark%20set/4.5%20DIMACS%20benchmark%20set.htm",
+      "year": null,
+      "notes": null
+    },
+    "results": {
+      "maximum-clique": {
+        "lower_bound": 16,
+        "upper_bound": 16,
+        "optimum": 16,
+        "bks": 16,
+        "status": "proven-optimum"
+      }
+    }
   },
   "tags": [],
   "relationships": [

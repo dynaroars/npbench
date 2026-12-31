@@ -13,7 +13,8 @@
     "edge_records": 449449,
     "unique_undirected_edges": 449449,
     "self_loops": 0,
-    "max_vertex_id": 1000
+    "max_vertex_id": 1000,
+    "normalized_sha256": "9c75ecdaf9cd23c4c79cbf2c7b26b9ccde647b7af3b4dc58452ab623ed9ce0ff"
   },
   "format": {
     "name": "DIMACS",
@@ -51,19 +52,27 @@
       "status": "unknown"
     },
     "optimum": null,
-    "lower_bound": null,
-    "upper_bound": null,
-    "status": "verified-upper-bound",
-    "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null,
+    "lower_bound": 216,
+    "upper_bound": 222,
+    "status": "verified-bounded",
+    "solution_source": "https://arxiv.org/pdf/1401.2184v2#page=8",
+    "last_verified": "2026-12-31",
     "verified": {
       "value": 222,
       "value_type": "upper-bound",
-      "citation": "M. Zheng, R. Baldacci, F. Furini, and Q. Wu, \"Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results\", arXiv:2606.08356 (2026), Table EC.2 (best known bounds: LB=216, UB=222).",
-      "citation_url": "https://arxiv.org/abs/2606.08356",
-      "year": 2026,
-      "agrees_with_legacy_value": null,
-      "notes": "DSJC1000.9 chromatic number remains OPEN as of 2026: LB=216, UB=222."
+      "citation": "L. Moalic and A. Gondran, Variations on Memetic Algorithms for Graph Coloring Problems, Table 3",
+      "citation_url": "https://arxiv.org/pdf/1401.2184v2#page=8",
+      "year": 2016,
+      "notes": null
+    },
+    "results": {
+      "graph-coloring": {
+        "lower_bound": 216,
+        "upper_bound": 222,
+        "optimum": null,
+        "bks": 222,
+        "status": "bounded"
+      }
     }
   },
   "tags": [],

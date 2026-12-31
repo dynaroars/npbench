@@ -14,7 +14,8 @@
     "edge_records": 94226,
     "unique_undirected_edges": 94226,
     "self_loops": 0,
-    "max_vertex_id": 1272
+    "max_vertex_id": 1272,
+    "normalized_sha256": "82d38c872a45061399ce9684eca23b6cbe5bd373c001223876a22acf9363a94d"
   },
   "format": {
     "name": "DIMACS",
@@ -33,11 +34,35 @@
     "optimum": null,
     "lower_bound": null,
     "upper_bound": null,
-    "status": "not_researched",
+    "status": "multiple-objectives",
     "solution_source": null,
     "last_verified": null,
-    "verified": null
+    "verified": null,
+    "results": {
+      "minimum-vertex-cover": {
+        "lower_bound": 1219,
+        "upper_bound": 1219,
+        "optimum": 1219,
+        "bks": 1219,
+        "status": "author-reported-optimum"
+      },
+      "maximum-independent-set": {
+        "lower_bound": 53,
+        "upper_bound": 53,
+        "optimum": 53,
+        "bks": 53,
+        "status": "author-reported-optimum"
+      }
+    }
   },
   "tags": [],
-  "relationships": []
+  "relationships": [
+    {
+      "type": "complement_of",
+      "target_ids": [
+        "bhoslib-clique-frb53-frb53-24-5-clq-b"
+      ],
+      "note": "This graph is the complement of the named clique instance(s): alpha(G) = omega(complement(G)) and tau(G) = |V| - alpha(G) (TODO.md \u00a710/\u00a752)."
+    }
+  ]
 }

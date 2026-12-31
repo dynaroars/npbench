@@ -17,6 +17,13 @@
 <h1>frb100-40</h1>
 <p>minimum-vertex-cover, maximum-independent-set &middot; bhoslib-mis</p>
 
+<h2>Downloads</h2>
+<p><a href="../../../instances/vertex_cover/benchmarks/frb100-40.mis">Original file</a> (7134976 bytes)
+&middot; <a href="../../api/instance/bhoslib-mis-frb100-frb100-40-mis.json">Metadata JSON</a></p>
+
+<h2 id="results">Known results</h2>
+<h3><a href="../../results/index.html#maximum-independent-set">maximum-independent-set</a></h3><p>Lower bound <strong>100</strong> · Upper bound <strong>100</strong> · Best known <strong>100</strong> · proven-optimum</p><p>proven-optimum 100 · <a href="https://arxiv.org/abs/2609.02804">O. Uğurlu, &quot;frb100-40 After Two Decades: An Optimality Certificate and a Preregistered Search Study&quot;, arXiv:2609.02804 (2026).</a> · <a href="https://arxiv.org/src/2609.02804v1/anc/frb100-40_IS100_canonical.txt">certificate</a> · solution by ULSA+</p><details><summary>Source notes</summary>The independent set and the partition into 100 cliques of size 40 prove optimality.</details><p>author-reported-optimum 100 · <a href="https://rb-bench.github.io/benchmarks/hidden-opt-graph.html">K. Xu, BHOSLIB, hidden optima for graph problems</a></p><h3><a href="../../results/index.html#minimum-vertex-cover">minimum-vertex-cover</a></h3><p>Lower bound <strong>3900</strong> · Upper bound <strong>3900</strong> · Best known <strong>3900</strong> · proven-optimum</p><p>author-reported-optimum 3900 · <a href="https://rb-bench.github.io/benchmarks/hidden-opt-graph.html">K. Xu, BHOSLIB, hidden optima for graph problems</a></p><p>proven-optimum 3900 · <a href="https://arxiv.org/abs/2609.02804">O. Uğurlu, &quot;frb100-40 After Two Decades: An Optimality Certificate and a Preregistered Search Study&quot;, arXiv:2609.02804 (2026).</a> · derived from maximum-independent-set · <a href="https://arxiv.org/src/2609.02804v1/anc/frb100-40_IS100_canonical.txt">certificate</a></p>
+
 <h2>Key facts</h2>
 <table><tr><th>Vertices</th><td>4000</td></tr>
 <tr><th>Edges (declared)</th><td>572774</td></tr>
@@ -27,21 +34,14 @@
 <tr><th>Problem</th><td><a href="../../problem/minimum-vertex-cover/index.html">minimum-vertex-cover</a></td></tr>
 <tr><th>Problem</th><td><a href="../../problem/maximum-independent-set/index.html">maximum-independent-set</a></td></tr></table>
 
-<h2>Downloads</h2>
-<p><a href="../../../instances/vertex_cover/benchmarks/frb100-40.mis">Original file</a> (7134976 bytes)
-&middot; <a href="../../api/instance/bhoslib-mis-frb100-frb100-40-mis.json">Metadata JSON</a></p>
-
 <h2>Integrity</h2>
 <p>SHA-256: <code style="word-break:break-all;">1f94968e4506fa91674e5728ff2d0a54a006e44363302c2c83b188cb2c870066</code></p>
-
-<h2>Known results</h2>
-<p>Status: <strong>verified-proven-optimum</strong></p><div style="border-left:3px solid #5b8def;padding-left:0.75rem;margin:0.5rem 0;"><p><strong>Literature-verified (2026): 100 (proven-optimum)</strong></p><p>O. Uğurlu, &quot;frb100-40 After Two Decades: An Optimality Certificate and a Preregistered Search Study&quot;, arXiv:2609.02804 (2026). <a href="https://arxiv.org/abs/2609.02804">https://arxiv.org/abs/2609.02804</a></p><p><small>NOTABLE FINDING (already flagged in NPBench&#x27;s own reports/benchmark-scouting.md): frb100-40 is a 4,000-vertex BHOSLIB/Model-RB graph whose maximum-independent-set size stood at a public record of 99 (out of a claimed-100 planted structure) since 2014, for two decades. In September 2026, Ugurlu published a directly checkable 100-vertex independent-set witness plus a verified partition of the graph into 100 disjoint 40-cliques, jointly proving max independent set = 100 and min vertex cover = 3,900. This resolves a long-standing gap between the best found solution and the conjectured/planted optimum. NPBench&#x27;s frb100-40 catalog entries (bhoslib-clique-frb100-frb100-40-clq and bhoslib-mis-frb100-frb100-40-mis) currently have solution.legacy = null / status = not_researched, so there is no legacy value to compare against; this is a case where NPBench should ADD a modern verified value rather than correct an old one. Note the citation applies to the .mis (independent set / vertex cover) file; the .clq (clique) file&#x27;s own clique number was not separately re-derived here.</small></p></div>
 
 <h2>Known issues</h2>
 <p>None recorded.</p>
 
 <h2>Related transformations</h2>
-<p>None recorded.</p>
+<ul><li><strong>complement_of</strong>: <a href="../bhoslib-clique-frb100-frb100-40-clq/index.html">frb100-40</a><br><small>This graph is the complement of the named clique instance(s): alpha(G) = omega(complement(G)) and tau(G) = |V| - alpha(G) (TODO.md §10/§52).</small></li></ul>
 
 <h2>Related instances (same family)</h2>
 <ul><li><a href="../bhoslib-clique-frb100-frb100-40-clq/index.html">frb100-40</a> (bhoslib-clique)</li></ul>

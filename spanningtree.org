@@ -4,6 +4,8 @@
 #+HTML_HEAD: <link rel="stylesheet" href="https://nguyenthanhvuh.github.io/files/org.css">
 #+HTML_HEAD: <link rel="alternative stylesheet" href="https://nguyenthanhvuh.github.io/files/org-orig.css">
 
+[[./search/results/#degree-constrained-spanning-tree][Known results, bounds, and solver citations]]
+
 * Spanning Tree Instances 
   [[https://github.com/unsat/npbench/tree/master/instances/spanning_tree/SHRD-Graphs][Directory]]
 

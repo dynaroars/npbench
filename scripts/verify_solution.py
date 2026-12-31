@@ -128,6 +128,9 @@ def main():
             print("ERROR: --problem coloring requires 'vertex:color' lines in the solution file.",
                   file=sys.stderr)
             return 2
+        if num_vertices is None or set(coloring) != set(range(1, num_vertices + 1)):
+            print(f"INVALID: expected exactly vertices 1 through {num_vertices}")
+            return 1
         ok, reason = is_proper_coloring(coloring, edges)
         num_colors = len(set(coloring.values()))
         print(f"vertices colored: {len(coloring)}, colors used: {num_colors}")

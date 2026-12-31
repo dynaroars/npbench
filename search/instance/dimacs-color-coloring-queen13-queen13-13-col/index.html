@@ -17,6 +17,13 @@
 <h1>queen13_13</h1>
 <p>graph-coloring &middot; dimacs-color-coloring</p>
 
+<h2>Downloads</h2>
+<p><a href="../../../instances/coloring/graph_color/queen13_13.col">Original file</a> (58221 bytes)
+&middot; <a href="../../api/instance/dimacs-color-coloring-queen13-queen13-13-col.json">Metadata JSON</a></p>
+
+<h2 id="results">Known results</h2>
+<h3><a href="../../results/index.html#graph-coloring">graph-coloring</a></h3><p>Lower bound <strong>13</strong> · Upper bound <strong>13</strong> · Best known <strong>13</strong> · proven-optimum</p><p>proven-optimum 13 · <a href="https://arxiv.org/abs/2606.08356">M. Zheng, R. Baldacci, F. Furini, and Q. Wu, &quot;Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results&quot;, arXiv:2606.08356 (2026), Table EC.2 (LB=UB=13).</a></p><details><summary>Source notes</summary>queen13_13 chromatic number = 13 confirmed proven; matches legacy value. Notably the 2026 paper&#x27;s own solver (BPCOL+) needed the full ZDD/branch-and-price machinery and still could only confirm the UPPER bound in &lt;=0.01s while other exact solvers (exactcolors, DSATUR, gc-cdcl, POP-S) all timed out, illustrating how hard the lower-bound (proof of no 12-coloring) side is even though the answer itself has long been believed to be 13.</details><p>proven-optimum 13 · <a href="https://arxiv.org/pdf/2606.08356#page=43">M. Zheng, R. Baldacci, F. Furini and Q. Wu, Advancing Branch-and-Price for Graph Coloring, Table EC.2</a> (2026) · proof by BPCOL+UB</p><h4>Archived trials</h4><p>Gap counts vertices short or extra colors. A negative gap needs review. Hit times require a trace.</p><div class="table-wrap"><table><thead><tr><th>Solver</th><th>Mode</th><th>Threads</th><th>Budget (s)</th><th>Best</th><th>Median</th><th>Gap</th><th>Hits</th><th>First hit (s)</th><th>Best seed</th><th>Elapsed (s)</th><th>Review</th><th>Witness</th></tr></thead><tbody><tr><td>HybridEA</td><td>—</td><td>1</td><td>1</td><td>14</td><td>14</td><td>1</td><td>0/5</td><td>—</td><td>1</td><td>1.0031</td><td>—</td><td><a href="../../../reports/coloring-trials.csv">coloring-trials.csv, line 112</a></td></tr><tr><td>colorbee</td><td>—</td><td>1</td><td>1</td><td>14</td><td>14</td><td>1</td><td>0/5</td><td>—</td><td>1</td><td>1.0007</td><td>—</td><td><a href="../../../reports/coloring-trials.csv">coloring-trials.csv, line 113</a></td></tr></tbody></table></div><p>Historical table entry (unverified) <code>13</code></p>
+
 <h2>Key facts</h2>
 <table><tr><th>Vertices</th><td>169</td></tr>
 <tr><th>Edges (declared)</th><td>6656</td></tr>
@@ -26,15 +33,8 @@
 <tr><th>Family</th><td><a href="../../family/queen13/index.html">queen13</a></td></tr>
 <tr><th>Problem</th><td><a href="../../problem/graph-coloring/index.html">graph-coloring</a></td></tr></table>
 
-<h2>Downloads</h2>
-<p><a href="../../../instances/coloring/graph_color/queen13_13.col">Original file</a> (58221 bytes)
-&middot; <a href="../../api/instance/dimacs-color-coloring-queen13-queen13-13-col.json">Metadata JSON</a></p>
-
 <h2>Integrity</h2>
 <p>SHA-256: <code style="word-break:break-all;">26b5f7f36d833c5d322c57ebcb39b6aa7c5c3cf21f1caa680bd614b815428241</code></p>
-
-<h2>Known results</h2>
-<p>Status: <strong>verified-proven-optimum</strong></p><div style="border-left:3px solid #5b8def;padding-left:0.75rem;margin:0.5rem 0;"><p><strong>Literature-verified (2026): 13 (proven-optimum)</strong> &mdash; matches the legacy table value</p><p>M. Zheng, R. Baldacci, F. Furini, and Q. Wu, &quot;Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results&quot;, arXiv:2606.08356 (2026), Table EC.2 (LB=UB=13). <a href="https://arxiv.org/abs/2606.08356">https://arxiv.org/abs/2606.08356</a></p><p><small>queen13_13 chromatic number = 13 confirmed proven; matches legacy value. Notably the 2026 paper&#x27;s own solver (BPCOL+) needed the full ZDD/branch-and-price machinery and still could only confirm the UPPER bound in &lt;=0.01s while other exact solvers (exactcolors, DSATUR, gc-cdcl, POP-S) all timed out, illustrating how hard the lower-bound (proof of no 12-coloring) side is even though the answer itself has long been believed to be 13.</small></p></div><p>Legacy value (Sol): <code>13</code> &mdash; carried over from a prior NPBench table.</p>
 
 <h2>Known issues</h2>
 <ul><li><code>both_uv_and_vu_present</code></li></ul>

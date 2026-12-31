@@ -26,7 +26,7 @@ def git_blob_sha(path):
             cwd=ROOT, capture_output=True, text=True, check=True,
         ).stdout.strip()
         if not out:
-            return None
+            return subprocess.check_output(["git", "hash-object", "--", rel], cwd=ROOT, text=True).strip()
         # format: <mode> <sha> <stage>\t<path>
         return out.split()[1]
     except subprocess.CalledProcessError:

@@ -13,7 +13,8 @@
     "edge_records": 15668,
     "unique_undirected_edges": 15668,
     "self_loops": 0,
-    "max_vertex_id": 250
+    "max_vertex_id": 250,
+    "normalized_sha256": "f196632602b4c2fb6293a6e159a1912a6fa3e83c2613041da5b20902c363c718"
   },
   "format": {
     "name": "DIMACS",
@@ -51,19 +52,27 @@
       "status": "unknown"
     },
     "optimum": null,
-    "lower_bound": null,
-    "upper_bound": null,
-    "status": "verified-upper-bound",
-    "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null,
+    "lower_bound": 26,
+    "upper_bound": 28,
+    "status": "verified-bounded",
+    "solution_source": "https://arxiv.org/pdf/1401.2184v2#page=8",
+    "last_verified": "2026-12-31",
     "verified": {
       "value": 28,
       "value_type": "upper-bound",
-      "citation": "M. Zheng, R. Baldacci, F. Furini, and Q. Wu, \"Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results\", arXiv:2606.08356 (2026), Table EC.2 (best known bounds: LB=26, UB=28).",
-      "citation_url": "https://arxiv.org/abs/2606.08356",
-      "year": 2026,
-      "agrees_with_legacy_value": null,
-      "notes": "DSJC250.5 chromatic number remains OPEN as of 2026: best known bounds are LB=26 (clique/LP-based), UB=28 (best coloring found); no exact algorithm has closed the gap. NPBench should record this as a bounded-open instance (LB 26 / UB 28), not 'unknown'."
+      "citation": "L. Moalic and A. Gondran, Variations on Memetic Algorithms for Graph Coloring Problems, Table 3",
+      "citation_url": "https://arxiv.org/pdf/1401.2184v2#page=8",
+      "year": 2016,
+      "notes": null
+    },
+    "results": {
+      "graph-coloring": {
+        "lower_bound": 26,
+        "upper_bound": 28,
+        "optimum": null,
+        "bks": 28,
+        "status": "bounded"
+      }
     }
   },
   "tags": [],

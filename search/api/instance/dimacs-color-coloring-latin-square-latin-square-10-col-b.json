@@ -11,7 +11,8 @@
     "vertices_declared": 900,
     "edges_declared": 307350,
     "unique_undirected_edges": 307350,
-    "self_loops": 0
+    "self_loops": 0,
+    "normalized_sha256": "f0719f52b343a3b30b8dd2ecd12b7a971ea9047d6d7d617ae318fb048c0938b7"
   },
   "format": {
     "name": "DIMACS",
@@ -49,12 +50,28 @@
       "status": "unknown"
     },
     "optimum": null,
-    "lower_bound": null,
-    "upper_bound": null,
-    "status": "unknown",
-    "solution_source": "legacy npbench table (uncited)",
+    "lower_bound": 90,
+    "upper_bound": 97,
+    "status": "verified-bounded",
+    "solution_source": "https://arxiv.org/abs/2606.08356",
     "last_verified": null,
-    "verified": null
+    "verified": {
+      "value": 97,
+      "value_type": "upper-bound",
+      "citation": "M. Zheng, R. Baldacci, F. Furini, and Q. Wu, \"Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results\", arXiv:2606.08356 (2026), Table EC.2 (best known bounds: LB=90, UB=97).",
+      "citation_url": "https://arxiv.org/abs/2606.08356",
+      "year": 2026,
+      "notes": "latin_square_10 (900 vertices, from an order-10 Latin square) is one of the notoriously hardest COLOR02/03/04 instances. It remains OPEN as of 2026: best known bounds LB=90, UB=97 -- no exact solver in the 2026 comparison (including the paper's own new BPCOL+ algorithm) closes this instance within the 1-hour time limit."
+    },
+    "results": {
+      "graph-coloring": {
+        "lower_bound": 90,
+        "upper_bound": 97,
+        "optimum": null,
+        "bks": 97,
+        "status": "bounded"
+      }
+    }
   },
   "tags": [],
   "relationships": []

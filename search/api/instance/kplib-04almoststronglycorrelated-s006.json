@@ -1,0 +1,57 @@
+{
+  "id": "kplib-04almoststronglycorrelated-s006",
+  "name": "04AlmostStronglyCorrelated-s006",
+  "filename": "s006.kp",
+  "problem": [
+    "0-1-knapsack"
+  ],
+  "collection": "kplib",
+  "family": "04AlmostStronglyCorrelated",
+  "graph": {
+    "items": 50,
+    "capacity": 13327
+  },
+  "format": {
+    "name": "KPLIB",
+    "variant": "KPLIB",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "build/benchmarks/kplib/04AlmostStronglyCorrelated/n00050/R01000/s006.kp",
+    "url": "https://raw.githubusercontent.com/likr/kplib/c5bea0df8169749caaba5ce7dfcf21437aa1ca5c/04AlmostStronglyCorrelated/n00050/R01000/s006.kp",
+    "size_bytes": 409,
+    "sha256": "e50a999aea12704ac0a5d08ac4953a4bfb5f52d321f376a5166e57630bbe5e16"
+  },
+  "issues": [],
+  "tags": [
+    "on-demand"
+  ],
+  "relationships": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "lower_bound": 16632,
+    "upper_bound": 16632,
+    "optimum": 16632,
+    "status": "verified-proven-optimum",
+    "solution_source": "https://github.com/dynaroars/npbench/blob/master/scripts/on_demand.py",
+    "last_verified": null,
+    "verified": {
+      "value": 16632,
+      "value_type": "proven-optimum",
+      "citation": "NPBench dynamic programming on KPLIB (one-based item indices)",
+      "citation_url": "https://github.com/dynaroars/npbench/blob/master/scripts/on_demand.py",
+      "year": null,
+      "notes": null
+    },
+    "results": {
+      "0-1-knapsack": {
+        "lower_bound": 16632,
+        "upper_bound": 16632,
+        "optimum": 16632,
+        "bks": 16632,
+        "status": "proven-optimum"
+      }
+    }
+  }
+}

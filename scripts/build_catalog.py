@@ -16,6 +16,8 @@ import sys
 import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from results import build_results
+import on_demand
 from parse_dcst import parse_dcst_file  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -275,14 +277,14 @@ COLLECTION_CITATIONS = {
                      "\"Random Constraint Satisfaction: Easy Generation of Hard "
                      "(Satisfiable) Instances,\" Artificial Intelligence, 171 "
                      "(2007), pp. 514-534.",
-        "source_url": "http://www.nlsde.buaa.edu.cn/~kexu/benchmarks/graph-benchmarks.htm",
+        "source_url": "https://rb-bench.github.io/benchmarks/hidden-opt-graph.html",
     },
     "bhoslib-mis": {
         "citation": "K. Xu, F. Boussemart, F. Hemery, and C. Lecoutre, "
                      "\"Random Constraint Satisfaction: Easy Generation of Hard "
                      "(Satisfiable) Instances,\" Artificial Intelligence, 171 "
                      "(2007), pp. 514-534.",
-        "source_url": "http://www.nlsde.buaa.edu.cn/~kexu/benchmarks/graph-benchmarks.htm",
+        "source_url": "https://rb-bench.github.io/benchmarks/hidden-opt-graph.html",
     },
     "shrd-dcst": {
         "citation": "A. T. Ernst, M. Krishnamoorthy, and R. H. Sharaiha, "
@@ -307,7 +309,7 @@ def _register(collections, families, problems, collection_id, collection_name,
         collections[collection_id] = {
             "id": collection_id,
             "name": collection_name,
-            "problems": probs,
+            "problems": list(probs),
             "instance_count": 0,
             "hosted": True,
             "citation": citation_info.get("citation"),
@@ -327,6 +329,8 @@ def _register(collections, families, problems, collection_id, collection_name,
         families[family]["collections"].append(collection_id)
 
     for p in probs:
+        if p not in collections[collection_id]["problems"]:
+            collections[collection_id]["problems"].append(p)
         if p not in problems:
             problems[p] = {"id": p, "name": p.replace("-", " ").title(),
                             "instance_count": 0, "collections": []}
@@ -349,43 +353,6 @@ def guess_dcst_family(name):
     return name
 
 
-def apply_result_sources(instances):
-    """TODO §38: merge literature-verified solution status from
-    catalog/result-sources.json (a curated, cited, human/agent-researched
-    side file -- see reports/result-sources.md) into each matching
-    instance as `solution.verified`, kept explicitly separate from
-    `solution.legacy` rather than overwriting it. Only a sample of
-    instances have an entry; absence means 'not yet researched', not
-    'no solution'."""
-    path = os.path.join(ROOT, "catalog", "result-sources.json")
-    if not os.path.exists(path):
-        return 0
-    with open(path) as f:
-        sources = json.load(f)
-
-    by_id = {}
-    for inst in instances:
-        by_id[inst["id"]] = inst
-
-    applied = 0
-    for src in sources:
-        inst = by_id.get(src["instance_id"])
-        if inst is None:
-            continue  # stale reference; instance_id no longer exists in this build
-        inst["solution"]["verified"] = {
-            "value": src["claimed_value"],
-            "value_type": src["value_type"],
-            "citation": src["citation"],
-            "citation_url": src.get("citation_url"),
-            "year": src.get("year"),
-            "agrees_with_legacy_value": src.get("agrees_with_legacy_value"),
-            "notes": src.get("notes"),
-        }
-        inst["solution"]["status"] = f"verified-{src['value_type']}"
-        applied += 1
-    return applied
-
-
 def link_complement_relationships(instances):
     """TODO §52: record known mathematical relationships explicitly
     instead of duplicating graph data. clique_complement/*.txt files are
@@ -405,7 +372,7 @@ def link_complement_relationships(instances):
     linked = 0
     for inst in instances:
         inst.setdefault("relationships", [])
-        if inst["collection"] != "clique-complement-derived":
+        if inst["collection"] not in ("clique-complement-derived", "bhoslib-mis"):
             continue
         base_name = re.sub(r"\.clq-compliment$", "", inst["name"])
         targets = clique_by_name.get(base_name, [])
@@ -505,6 +472,9 @@ def build_dcst_instances(current, legacy_index):
             }
             inst_id = slugify(collection_id, family, filename.replace(".", "-"),
                                f"deg{degree_bound}" if degree_bound is not None else "deg-unknown")
+            # Preserve the old permalink while repairing the omitted degree in row 308.
+            if filename == "str508" and degree_bound is None and sol_value == 9941:
+                degree_bound = 5  # SHRD-Graphs/bestSolutions.txt
             records.append({
                 "id": inst_id, "name": f"{filename} (degree ≤ {degree_bound})",
                 "filename": filename,
@@ -550,6 +520,8 @@ def main():
         else:
             _, collection_id, collection_name, probs = rule
 
+        if collection_id == "bhoslib-clique" and filename.endswith(".clq.b"):
+            probs = ["maximum-clique", "graph-coloring"]
         family = guess_family(filename)
         inst_id = slugify(collection_id, family, filename.replace(".", "-"))
 
@@ -628,9 +600,20 @@ def main():
                    COLLECTION_NAMES[record["collection"]], record["problem"],
                    record["family"])
 
+    for inst in on_demand.records():
+        cid = inst["collection"]
+        problem, title, _, citation, url = on_demand.SOURCES[cid]
+        instances.append(inst)
+        _register(collections, families, problems, cid, title, [problem], inst["family"])
+        collections[cid].update(hosted=False, citation=citation, source_url=url)
+    problems['traveling-salesman-problem']['name'] = 'Traveling Salesman Problem'
+    problems['0-1-knapsack']['name'] = '0–1 Knapsack'
+    problems['maximum-cut']['name'] = 'Max-Cut'
+    problems['dominating-set']['name'] = 'Minimum Dominating Set'
+
     for inst in instances:
         inst["solution"].setdefault("verified", None)
-    verified_count = apply_result_sources(instances)
+    verified_count = build_results(instances)
 
     linked = link_complement_relationships(instances)
 
@@ -651,7 +634,7 @@ def main():
     )
     print(f"Legacy metadata matched for {matched_legacy}/{len(instances)} instances.",
           file=sys.stderr)
-    print(f"Applied literature-verified solution status to {verified_count} instances.",
+    print(f"Found sourced results for {verified_count} problem and instance pairs.",
           file=sys.stderr)
     print(f"Linked {linked} clique-complement instances to their source clique instance(s).",
           file=sys.stderr)

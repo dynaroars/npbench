@@ -3,12 +3,13 @@
     "id": "bhoslib-clique",
     "name": "BHOSLIB / FRB (clique form)",
     "problems": [
-      "maximum-clique"
+      "maximum-clique",
+      "graph-coloring"
     ],
-    "instance_count": 1,
+    "instance_count": 41,
     "hosted": true,
     "citation": "K. Xu, F. Boussemart, F. Hemery, and C. Lecoutre, \"Random Constraint Satisfaction: Easy Generation of Hard (Satisfiable) Instances,\" Artificial Intelligence, 171 (2007), pp. 514-534.",
-    "source_url": "http://www.nlsde.buaa.edu.cn/~kexu/benchmarks/graph-benchmarks.htm"
+    "source_url": "https://rb-bench.github.io/benchmarks/hidden-opt-graph.html"
   },
   {
     "id": "bhoslib-mis",
@@ -20,7 +21,18 @@
     "instance_count": 41,
     "hosted": true,
     "citation": "K. Xu, F. Boussemart, F. Hemery, and C. Lecoutre, \"Random Constraint Satisfaction: Easy Generation of Hard (Satisfiable) Instances,\" Artificial Intelligence, 171 (2007), pp. 514-534.",
-    "source_url": "http://www.nlsde.buaa.edu.cn/~kexu/benchmarks/graph-benchmarks.htm"
+    "source_url": "https://rb-bench.github.io/benchmarks/hidden-opt-graph.html"
+  },
+  {
+    "id": "biqmac",
+    "name": "Biq Mac \u00b7 Max-Cut",
+    "problems": [
+      "maximum-cut"
+    ],
+    "instance_count": 178,
+    "hosted": false,
+    "citation": "A. Wiegele, Biq Mac Library (2007), Max-Cut tables",
+    "source_url": "https://biqmac.aau.at/biqmaclib.html"
   },
   {
     "id": "clique-complement-derived",
@@ -144,6 +156,28 @@
     "source_url": null
   },
   {
+    "id": "kplib",
+    "name": "KPLIB \u00b7 50 items",
+    "problems": [
+      "0-1-knapsack"
+    ],
+    "instance_count": 130,
+    "hosted": false,
+    "citation": "likr/kplib, 0\u20131 knapsack instances, CC BY 4.0, n=50, R=1000, seeds 0\u20139",
+    "source_url": "https://github.com/likr/kplib"
+  },
+  {
+    "id": "pace-ds",
+    "name": "PACE 2025 \u00b7 public exact track",
+    "problems": [
+      "dominating-set"
+    ],
+    "instance_count": 100,
+    "hosted": false,
+    "citation": "PACE 2025, Dominating Set, public exact-track graphs",
+    "source_url": "https://pacechallenge.org/2025/ds/"
+  },
+  {
     "id": "shrd-dcst",
     "name": "SHRD Degree-Constrained Spanning Tree",
     "problems": [
@@ -153,5 +187,16 @@
     "hosted": true,
     "citation": "A. T. Ernst, M. Krishnamoorthy, and R. H. Sharaiha, \"Comparison of algorithms for the degree constrained minimum spanning tree.\" CRD/SYM instance sets originally from A. Volgenant.",
     "source_url": null
+  },
+  {
+    "id": "tsplib",
+    "name": "TSPLIB95 \u00b7 symmetric TSP",
+    "problems": [
+      "traveling-salesman-problem"
+    ],
+    "instance_count": 111,
+    "hosted": false,
+    "citation": "G. Reinelt, TSPLIB, symmetric traveling salesman instances and optimal values",
+    "source_url": "https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/tsp/TSP-BEST.html"
   }
 ]

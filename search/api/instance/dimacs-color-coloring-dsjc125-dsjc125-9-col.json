@@ -13,7 +13,8 @@
     "edge_records": 6961,
     "unique_undirected_edges": 6961,
     "self_loops": 0,
-    "max_vertex_id": 125
+    "max_vertex_id": 125,
+    "normalized_sha256": "b2ff0c7091c6115d797055f852d1b70c66b39a3466dd44574d9e7fa6a19ad42d"
   },
   "format": {
     "name": "DIMACS",
@@ -50,20 +51,28 @@
       "is_lower_bound": false,
       "status": "unknown"
     },
-    "optimum": null,
-    "lower_bound": null,
-    "upper_bound": null,
+    "optimum": 44,
+    "lower_bound": 44,
+    "upper_bound": 44,
     "status": "verified-proven-optimum",
-    "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null,
+    "solution_source": "https://arxiv.org/pdf/2606.08356#page=43",
+    "last_verified": "2026-12-31",
     "verified": {
       "value": 44,
       "value_type": "proven-optimum",
-      "citation": "M. Zheng, R. Baldacci, F. Furini, and Q. Wu, \"Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results\", arXiv:2606.08356 (2026), Table EC.2 (LB=UB=44).",
-      "citation_url": "https://arxiv.org/abs/2606.08356",
+      "citation": "M. Zheng, R. Baldacci, F. Furini and Q. Wu, Advancing Branch-and-Price for Graph Coloring, Table EC.2",
+      "citation_url": "https://arxiv.org/pdf/2606.08356#page=43",
       "year": 2026,
-      "agrees_with_legacy_value": null,
-      "notes": "Legacy value was unknown ('?'). Current literature reports chromatic number proven exactly at 44."
+      "notes": null
+    },
+    "results": {
+      "graph-coloring": {
+        "lower_bound": 44,
+        "upper_bound": 44,
+        "optimum": 44,
+        "bks": 44,
+        "status": "proven-optimum"
+      }
     }
   },
   "tags": [],

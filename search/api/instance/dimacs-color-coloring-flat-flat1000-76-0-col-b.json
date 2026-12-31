@@ -11,7 +11,8 @@
     "vertices_declared": 1000,
     "edges_declared": 246708,
     "unique_undirected_edges": 246708,
-    "self_loops": 0
+    "self_loops": 0,
+    "normalized_sha256": "1761171687c6d85db35a79afa089d64e6573e5356ab5db4484047e01a42291fc"
   },
   "format": {
     "name": "DIMACS",
@@ -28,19 +29,27 @@
   "solution": {
     "legacy": null,
     "optimum": null,
-    "lower_bound": null,
-    "upper_bound": null,
-    "status": "verified-upper-bound",
-    "solution_source": null,
-    "last_verified": null,
+    "lower_bound": 72,
+    "upper_bound": 81,
+    "status": "verified-bounded",
+    "solution_source": "https://arxiv.org/pdf/1401.2184v2#page=8",
+    "last_verified": "2026-12-31",
     "verified": {
       "value": 81,
       "value_type": "upper-bound",
-      "citation": "M. Zheng, R. Baldacci, F. Furini, and Q. Wu, \"Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results\", arXiv:2606.08356 (2026), Table EC.2 (best known bounds: LB=72, UB=81).",
-      "citation_url": "https://arxiv.org/abs/2606.08356",
-      "year": 2026,
-      "agrees_with_legacy_value": null,
-      "notes": "NOTABLE FINDING: unlike its flat300/flat1000_50/60 siblings, flat1000_76_0 is NOT resolved despite being constructed with a planted target chromatic number of 76. As of the 2026 compiled literature table, the best proven lower bound is only 72 and the best coloring found uses 81 colors -- the planted value of 76 has never been confirmed as either a valid lower or matching upper bound in this compiled table. This is one of the most famous 'still hard after decades' graph-coloring instances (heuristics historically struggled to get below ~82-83 colors for many years). NPBench should record this as OPEN with LB=72/UB=81, not assume 76."
+      "citation": "L. Moalic and A. Gondran, Variations on Memetic Algorithms for Graph Coloring Problems, Table 3",
+      "citation_url": "https://arxiv.org/pdf/1401.2184v2#page=8",
+      "year": 2016,
+      "notes": null
+    },
+    "results": {
+      "graph-coloring": {
+        "lower_bound": 72,
+        "upper_bound": 81,
+        "optimum": null,
+        "bks": 81,
+        "status": "bounded"
+      }
     }
   },
   "tags": [],

@@ -11,7 +11,8 @@
     "vertices_declared": 1000,
     "edges_declared": 245830,
     "unique_undirected_edges": 245830,
-    "self_loops": 0
+    "self_loops": 0,
+    "normalized_sha256": "754b25f4f33adb77dd821609624c9468fda679046192705ec131cbec520c2ed5"
   },
   "format": {
     "name": "DIMACS",
@@ -27,11 +28,11 @@
   "legacy_metadata": null,
   "solution": {
     "legacy": null,
-    "optimum": null,
-    "lower_bound": null,
-    "upper_bound": null,
+    "optimum": 60,
+    "lower_bound": 60,
+    "upper_bound": 60,
     "status": "verified-proven-optimum",
-    "solution_source": null,
+    "solution_source": "https://arxiv.org/abs/2606.08356",
     "last_verified": null,
     "verified": {
       "value": 60,
@@ -39,8 +40,16 @@
       "citation": "M. Zheng, R. Baldacci, F. Furini, and Q. Wu, \"Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results\", arXiv:2606.08356 (2026), Table EC.2 (LB=UB=60).",
       "citation_url": "https://arxiv.org/abs/2606.08356",
       "year": 2026,
-      "agrees_with_legacy_value": null,
       "notes": "Legacy had no recorded value; current literature confirms chromatic number proven exactly at 60, matching the planted-by-construction target."
+    },
+    "results": {
+      "graph-coloring": {
+        "lower_bound": 60,
+        "upper_bound": 60,
+        "optimum": 60,
+        "bks": 60,
+        "status": "proven-optimum"
+      }
     }
   },
   "tags": [],

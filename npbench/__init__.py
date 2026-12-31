@@ -81,6 +81,9 @@ def get(name):
 def path(name):
     """Return the absolute filesystem path to the hosted file for `name`."""
     inst = get(name)
+    if "url" in inst["files"]:
+        from .fetch import fetch
+        return fetch(inst["files"], _ROOT)
     return os.path.join(_ROOT, inst["files"]["path"])
 
 
@@ -91,4 +94,6 @@ def load(name):
     import sys
     sys.path.insert(0, os.path.join(_ROOT, "scripts"))
     from parse_graph import load_graph_edges  # noqa: E402
+    if "url" in get(name)["files"]:
+        raise ValueError("This benchmark uses its own format. Use npbench download for the original file.")
     return load_graph_edges(path(name))

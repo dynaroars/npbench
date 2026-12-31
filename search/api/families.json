@@ -1,5 +1,85 @@
 [
   {
+    "id": "00uncorrelated",
+    "name": "00Uncorrelated",
+    "collections": [
+      "kplib"
+    ],
+    "instance_count": 10
+  },
+  {
+    "id": "01weaklycorrelated",
+    "name": "01WeaklyCorrelated",
+    "collections": [
+      "kplib"
+    ],
+    "instance_count": 10
+  },
+  {
+    "id": "02stronglycorrelated",
+    "name": "02StronglyCorrelated",
+    "collections": [
+      "kplib"
+    ],
+    "instance_count": 10
+  },
+  {
+    "id": "03inversestronglycorrelated",
+    "name": "03InverseStronglyCorrelated",
+    "collections": [
+      "kplib"
+    ],
+    "instance_count": 10
+  },
+  {
+    "id": "04almoststronglycorrelated",
+    "name": "04AlmostStronglyCorrelated",
+    "collections": [
+      "kplib"
+    ],
+    "instance_count": 10
+  },
+  {
+    "id": "05subsetsum",
+    "name": "05SubsetSum",
+    "collections": [
+      "kplib"
+    ],
+    "instance_count": 10
+  },
+  {
+    "id": "06uncorrelatedwithsimilarweights",
+    "name": "06UncorrelatedWithSimilarWeights",
+    "collections": [
+      "kplib"
+    ],
+    "instance_count": 10
+  },
+  {
+    "id": "07spanneruncorrelated",
+    "name": "07SpannerUncorrelated",
+    "collections": [
+      "kplib"
+    ],
+    "instance_count": 10
+  },
+  {
+    "id": "08spannerweaklycorrelated",
+    "name": "08SpannerWeaklyCorrelated",
+    "collections": [
+      "kplib"
+    ],
+    "instance_count": 10
+  },
+  {
+    "id": "09spannerstronglycorrelated",
+    "name": "09SpannerStronglyCorrelated",
+    "collections": [
+      "kplib"
+    ],
+    "instance_count": 10
+  },
+  {
     "id": "1-fullins",
     "name": "1-FullIns",
     "collections": [
@@ -16,6 +96,30 @@
       "dimacs-color-coloring"
     ],
     "instance_count": 12
+  },
+  {
+    "id": "10multiplestronglycorrelated",
+    "name": "10MultipleStronglyCorrelated",
+    "collections": [
+      "kplib"
+    ],
+    "instance_count": 10
+  },
+  {
+    "id": "11profitceiling",
+    "name": "11ProfitCeiling",
+    "collections": [
+      "kplib"
+    ],
+    "instance_count": 10
+  },
+  {
+    "id": "12circle",
+    "name": "12Circle",
+    "collections": [
+      "kplib"
+    ],
+    "instance_count": 10
   },
   {
     "id": "2-fullins",
@@ -141,6 +245,14 @@
     "instance_count": 4
   },
   {
+    "id": "att",
+    "name": "ATT",
+    "collections": [
+      "tsplib"
+    ],
+    "instance_count": 2
+  },
+  {
     "id": "brock200",
     "name": "brock200",
     "collections": [
@@ -259,6 +371,14 @@
     "instance_count": 2
   },
   {
+    "id": "ceil-2d",
+    "name": "CEIL_2D",
+    "collections": [
+      "tsplib"
+    ],
+    "instance_count": 4
+  },
+  {
     "id": "crd",
     "name": "crd",
     "collections": [
@@ -338,6 +458,22 @@
     "instance_count": 12
   },
   {
+    "id": "euc-2d",
+    "name": "EUC_2D",
+    "collections": [
+      "tsplib"
+    ],
+    "instance_count": 78
+  },
+  {
+    "id": "explicit",
+    "name": "EXPLICIT",
+    "collections": [
+      "tsplib"
+    ],
+    "instance_count": 17
+  },
+  {
     "id": "flat",
     "name": "flat",
     "collections": [
@@ -367,65 +503,81 @@
     "id": "frb30",
     "name": "frb30",
     "collections": [
+      "bhoslib-clique",
       "bhoslib-mis"
     ],
-    "instance_count": 5
+    "instance_count": 10
   },
   {
     "id": "frb35",
     "name": "frb35",
     "collections": [
+      "bhoslib-clique",
       "bhoslib-mis"
     ],
-    "instance_count": 5
+    "instance_count": 10
   },
   {
     "id": "frb40",
     "name": "frb40",
     "collections": [
+      "bhoslib-clique",
       "bhoslib-mis"
     ],
-    "instance_count": 5
+    "instance_count": 10
   },
   {
     "id": "frb45",
     "name": "frb45",
     "collections": [
+      "bhoslib-clique",
       "bhoslib-mis"
     ],
-    "instance_count": 5
+    "instance_count": 10
   },
   {
     "id": "frb50",
     "name": "frb50",
     "collections": [
+      "bhoslib-clique",
       "bhoslib-mis"
     ],
-    "instance_count": 5
+    "instance_count": 10
   },
   {
     "id": "frb53",
     "name": "frb53",
     "collections": [
+      "bhoslib-clique",
       "bhoslib-mis"
     ],
-    "instance_count": 5
+    "instance_count": 10
   },
   {
     "id": "frb56",
     "name": "frb56",
     "collections": [
+      "bhoslib-clique",
       "bhoslib-mis"
     ],
-    "instance_count": 5
+    "instance_count": 10
   },
   {
     "id": "frb59",
     "name": "frb59",
     "collections": [
+      "bhoslib-clique",
       "bhoslib-mis"
     ],
-    "instance_count": 5
+    "instance_count": 10
+  },
+  {
+    "id": "g05",
+    "name": "g05",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 30
   },
   {
     "id": "games120",
@@ -453,6 +605,14 @@
       "clique-complement-derived"
     ],
     "instance_count": 6
+  },
+  {
+    "id": "geo",
+    "name": "GEO",
+    "collections": [
+      "tsplib"
+    ],
+    "instance_count": 10
   },
   {
     "id": "geom",
@@ -550,6 +710,86 @@
       "dimacs-color-coloring"
     ],
     "instance_count": 12
+  },
+  {
+    "id": "ising2-5-100",
+    "name": "ising2.5-100",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 3
+  },
+  {
+    "id": "ising2-5-150",
+    "name": "ising2.5-150",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 3
+  },
+  {
+    "id": "ising2-5-200",
+    "name": "ising2.5-200",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 3
+  },
+  {
+    "id": "ising2-5-250",
+    "name": "ising2.5-250",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 3
+  },
+  {
+    "id": "ising2-5-300",
+    "name": "ising2.5-300",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 3
+  },
+  {
+    "id": "ising3-0-100",
+    "name": "ising3.0-100",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 3
+  },
+  {
+    "id": "ising3-0-150",
+    "name": "ising3.0-150",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 3
+  },
+  {
+    "id": "ising3-0-200",
+    "name": "ising3.0-200",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 3
+  },
+  {
+    "id": "ising3-0-250",
+    "name": "ising3.0-250",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 3
+  },
+  {
+    "id": "ising3-0-300",
+    "name": "ising3.0-300",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 3
   },
   {
     "id": "jean",
@@ -957,6 +1197,54 @@
     "instance_count": 12
   },
   {
+    "id": "pace-2025-exact",
+    "name": "PACE 2025 exact",
+    "collections": [
+      "pace-ds"
+    ],
+    "instance_count": 100
+  },
+  {
+    "id": "pm1d",
+    "name": "pm1d",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 20
+  },
+  {
+    "id": "pm1s",
+    "name": "pm1s",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 20
+  },
+  {
+    "id": "pw01",
+    "name": "pw01",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 10
+  },
+  {
+    "id": "pw05",
+    "name": "pw05",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 10
+  },
+  {
+    "id": "pw09",
+    "name": "pw09",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 10
+  },
+  {
     "id": "qg-order",
     "name": "qg.order",
     "collections": [
@@ -1262,6 +1550,78 @@
       "shrd-dcst"
     ],
     "instance_count": 120
+  },
+  {
+    "id": "t2g10",
+    "name": "t2g10",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 3
+  },
+  {
+    "id": "t2g15",
+    "name": "t2g15",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 3
+  },
+  {
+    "id": "t2g20",
+    "name": "t2g20",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 3
+  },
+  {
+    "id": "t3g5",
+    "name": "t3g5",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 3
+  },
+  {
+    "id": "t3g6",
+    "name": "t3g6",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 3
+  },
+  {
+    "id": "t3g7",
+    "name": "t3g7",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 3
+  },
+  {
+    "id": "w01",
+    "name": "w01",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 10
+  },
+  {
+    "id": "w05",
+    "name": "w05",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 10
+  },
+  {
+    "id": "w09",
+    "name": "w09",
+    "collections": [
+      "biqmac"
+    ],
+    "instance_count": 10
   },
   {
     "id": "wap01",

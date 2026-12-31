@@ -17,6 +17,13 @@
 <h1>flat1000_50_0</h1>
 <p>graph-coloring &middot; dimacs-color-coloring</p>
 
+<h2>Downloads</h2>
+<p><a href="../../../instances/coloring/graph_color_bin_format/flat1000_50_0.col.b">Original file</a> (63439 bytes)
+&middot; <a href="../../api/instance/dimacs-color-coloring-flat-flat1000-50-0-col-b.json">Metadata JSON</a></p>
+
+<h2 id="results">Known results</h2>
+<h3><a href="../../results/index.html#graph-coloring">graph-coloring</a></h3><p>Lower bound <strong>50</strong> · Upper bound <strong>50</strong> · Best known <strong>50</strong> · proven-optimum</p><p>proven-optimum 50 · <a href="https://arxiv.org/abs/2606.08356">M. Zheng, R. Baldacci, F. Furini, and Q. Wu, &quot;Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results&quot;, arXiv:2606.08356 (2026), Table EC.2 (LB=UB=50).</a></p><details><summary>Source notes</summary>Legacy had no recorded value; current literature confirms chromatic number proven exactly at 50, matching the planted-by-construction target.</details><p>proven-optimum 50 · <a href="https://arxiv.org/pdf/2606.08356#page=43">M. Zheng, R. Baldacci, F. Furini and Q. Wu, Advancing Branch-and-Price for Graph Coloring, Table EC.2</a> (2026)</p><p>upper-bound 50 · <a href="https://arxiv.org/pdf/1401.2184v2#page=8">L. Moalic and A. Gondran, Variations on Memetic Algorithms for Graph Coloring Problems, Table 3</a> (2016) · solution by HEAD (with elites)</p><h4>Archived trials</h4><p>Gap counts vertices short or extra colors. A negative gap needs review. Hit times require a trace.</p><div class="table-wrap"><table><thead><tr><th>Solver</th><th>Mode</th><th>Threads</th><th>Budget (s)</th><th>Best</th><th>Median</th><th>Gap</th><th>Hits</th><th>First hit (s)</th><th>Best seed</th><th>Elapsed (s)</th><th>Review</th><th>Witness</th></tr></thead><tbody><tr><td>colorbee</td><td>adaptive</td><td>4</td><td>1</td><td>92</td><td>93</td><td>42</td><td>0/5</td><td>—</td><td>5</td><td>1.0025</td><td>—</td><td><a href="../../../reports/adaptive.csv">adaptive.csv, line 643</a></td></tr><tr><td>HybridEA</td><td>independent</td><td>1</td><td>1</td><td>95</td><td>95.0</td><td>45</td><td>0/20</td><td>—</td><td>1</td><td>1.0079</td><td>—</td><td><a href="../../../reports/adaptive.csv">adaptive.csv, line 633</a></td></tr><tr><td>colorbee</td><td>independent</td><td>4</td><td>1</td><td>92</td><td>93</td><td>42</td><td>0/5</td><td>—</td><td>9</td><td>1.0023</td><td>—</td><td><a href="../../../reports/adaptive.csv">adaptive.csv, line 652</a></td></tr><tr><td>pre-adaptive/colorbee</td><td>independent</td><td>4</td><td>1</td><td>92</td><td>93</td><td>42</td><td>0/5</td><td>—</td><td>9</td><td>1.0025</td><td>—</td><td><a href="../../../reports/adaptive.csv">adaptive.csv, line 646</a></td></tr></tbody></table></div>
+
 <h2>Key facts</h2>
 <table><tr><th>Vertices</th><td>1000</td></tr>
 <tr><th>Edges (declared)</th><td>245000</td></tr>
@@ -26,15 +33,8 @@
 <tr><th>Family</th><td><a href="../../family/flat/index.html">flat</a></td></tr>
 <tr><th>Problem</th><td><a href="../../problem/graph-coloring/index.html">graph-coloring</a></td></tr></table>
 
-<h2>Downloads</h2>
-<p><a href="../../../instances/coloring/graph_color_bin_format/flat1000_50_0.col.b">Original file</a> (63439 bytes)
-&middot; <a href="../../api/instance/dimacs-color-coloring-flat-flat1000-50-0-col-b.json">Metadata JSON</a></p>
-
 <h2>Integrity</h2>
 <p>SHA-256: <code style="word-break:break-all;">343b7535f22ae85df9816db1cbb7442cb2d688217c0e827bc3fbaa28b9315f68</code></p>
-
-<h2>Known results</h2>
-<p>Status: <strong>verified-proven-optimum</strong></p><div style="border-left:3px solid #5b8def;padding-left:0.75rem;margin:0.5rem 0;"><p><strong>Literature-verified (2026): 50 (proven-optimum)</strong></p><p>M. Zheng, R. Baldacci, F. Furini, and Q. Wu, &quot;Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results&quot;, arXiv:2606.08356 (2026), Table EC.2 (LB=UB=50). <a href="https://arxiv.org/abs/2606.08356">https://arxiv.org/abs/2606.08356</a></p><p><small>Legacy had no recorded value; current literature confirms chromatic number proven exactly at 50, matching the planted-by-construction target.</small></p></div>
 
 <h2>Known issues</h2>
 <p>None recorded.</p>

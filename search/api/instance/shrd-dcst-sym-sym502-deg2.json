@@ -48,11 +48,27 @@
     },
     "optimum": null,
     "lower_bound": null,
-    "upper_bound": null,
-    "status": "historical-unverified",
-    "solution_source": "legacy npbench table (uncited)",
+    "upper_bound": 2508,
+    "status": "verified-upper-bound",
+    "solution_source": "https://github.com/dynaroars/npbench/blob/master/instances/spanning_tree/SHRD-Graphs/bestSolutions.txt#L402",
     "last_verified": null,
-    "verified": null
+    "verified": {
+      "value": 2508,
+      "value_type": "upper-bound",
+      "citation": "Ernst, Krishnamoorthy and Sharaiha (2001), archived bestSolutions.txt",
+      "citation_url": "https://github.com/dynaroars/npbench/blob/master/instances/spanning_tree/SHRD-Graphs/bestSolutions.txt#L402",
+      "year": 2001,
+      "notes": null
+    },
+    "results": {
+      "degree-constrained-spanning-tree": {
+        "lower_bound": null,
+        "upper_bound": 2508,
+        "optimum": null,
+        "bks": 2508,
+        "status": "upper-bound"
+      }
+    }
   },
   "tags": [],
   "relationships": []

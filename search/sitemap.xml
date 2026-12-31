@@ -5,6 +5,7 @@
   <url><loc>https://dynaroars.github.io/npbench/search/problem/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/open/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/results/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/dimacs-dfmax-benchmark-r-r100-5-b/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/dimacs-dfmax-benchmark-r-r200-5-b/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/dimacs-dfmax-benchmark-r-r300-5-b/</loc></url>
@@ -180,6 +181,46 @@
   <url><loc>https://dynaroars.github.io/npbench/search/instance/dimacs-ii-clique-sanr400-sanr400-0-5-clq-b/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/dimacs-ii-clique-sanr400-sanr400-0-7-clq-b/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb100-frb100-40-clq/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb30-frb30-15-1-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb30-frb30-15-2-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb30-frb30-15-3-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb30-frb30-15-4-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb30-frb30-15-5-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb35-frb35-17-1-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb35-frb35-17-2-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb35-frb35-17-3-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb35-frb35-17-4-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb35-frb35-17-5-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb40-frb40-19-1-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb40-frb40-19-2-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb40-frb40-19-3-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb40-frb40-19-4-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb40-frb40-19-5-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb45-frb45-21-1-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb45-frb45-21-2-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb45-frb45-21-3-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb45-frb45-21-4-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb45-frb45-21-5-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb50-frb50-23-1-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb50-frb50-23-2-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb50-frb50-23-3-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb50-frb50-23-4-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb50-frb50-23-5-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb53-frb53-24-1-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb53-frb53-24-2-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb53-frb53-24-3-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb53-frb53-24-4-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb53-frb53-24-5-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb56-frb56-25-1-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb56-frb56-25-2-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb56-frb56-25-3-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb56-frb56-25-4-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb56-frb56-25-5-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb59-frb59-26-1-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb59-frb59-26-2-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb59-frb59-26-3-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb59-frb59-26-4-clq-b/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb59-frb59-26-5-clq-b/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-geom-geom100-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-geom-geom100a-col/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/color-bandwidth-multicoloring-geom-geom100b-col/</loc></url>
@@ -1461,8 +1502,528 @@
   <url><loc>https://dynaroars.github.io/npbench/search/instance/shrd-dcst-sym-sym709-deg3/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/shrd-dcst-sym-sym709-deg4/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/instance/shrd-dcst-sym-sym709-deg5/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-a280/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-ali535/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-att48/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-att532/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-bayg29/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-bays29/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-berlin52/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-bier127/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-brazil58/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-brd14051/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-brg180/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-burma14/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-ch130/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-ch150/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-d1291/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-d15112/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-d1655/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-d18512/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-d198/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-d2103/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-d493/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-d657/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-dantzig42/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-dsj1000/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-eil101/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-eil51/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-eil76/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-fl1400/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-fl1577/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-fl3795/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-fl417/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-fnl4461/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-fri26/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-gil262/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-gr120/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-gr137/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-gr17/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-gr202/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-gr21/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-gr229/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-gr24/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-gr431/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-gr48/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-gr666/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-gr96/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-hk48/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-kroa100/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-kroa150/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-kroa200/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-krob100/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-krob150/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-krob200/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-kroc100/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-krod100/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-kroe100/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-lin105/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-lin318/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-linhp318/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-nrw1379/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-p654/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-pa561/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-pcb1173/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-pcb3038/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-pcb442/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-pla33810/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-pla7397/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-pla85900/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-pr1002/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-pr107/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-pr124/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-pr136/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-pr144/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-pr152/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-pr226/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-pr2392/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-pr264/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-pr299/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-pr439/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-pr76/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-rat195/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-rat575/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-rat783/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-rat99/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-rd100/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-rd400/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-rl11849/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-rl1304/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-rl1323/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-rl1889/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-rl5915/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-rl5934/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-si1032/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-si175/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-si535/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-st70/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-swiss42/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-ts225/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-tsp225/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-u1060/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-u1432/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-u159/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-u1817/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-u2152/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-u2319/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-u574/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-u724/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-ulysses16/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-ulysses22/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-usa13509/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-vm1084/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/tsplib-vm1748/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising2-5-100-5555/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising2-5-100-6666/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising2-5-100-7777/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising2-5-150-5555/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising2-5-150-6666/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising2-5-150-7777/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising2-5-200-5555/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising2-5-200-6666/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising2-5-200-7777/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising2-5-250-5555/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising2-5-250-6666/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising2-5-250-7777/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising2-5-300-5555/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising2-5-300-6666/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising2-5-300-7777/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising3-0-100-5555/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising3-0-100-6666/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising3-0-100-7777/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising3-0-150-5555/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising3-0-150-6666/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising3-0-150-7777/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising3-0-200-5555/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising3-0-200-6666/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising3-0-200-7777/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising3-0-250-5555/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising3-0-250-6666/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising3-0-250-7777/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising3-0-300-5555/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising3-0-300-6666/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-ising3-0-300-7777/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-t2g10-5555/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-t2g10-6666/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-t2g10-7777/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-t2g15-5555/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-t2g15-6666/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-t2g15-7777/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-t2g20-5555/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-t2g20-6666/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-t2g20-7777/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-t3g5-5555/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-t3g5-6666/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-t3g5-7777/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-t3g6-5555/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-t3g6-6666/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-t3g6-7777/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-t3g7-5555/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-t3g7-6666/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-t3g7-7777/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-100-0/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-100-1/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-100-2/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-100-3/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-100-4/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-100-5/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-100-6/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-100-7/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-100-8/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-100-9/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-60-0/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-60-1/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-60-2/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-60-3/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-60-4/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-60-5/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-60-6/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-60-7/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-60-8/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-60-9/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-80-0/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-80-1/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-80-2/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-80-3/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-80-4/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-80-5/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-80-6/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-80-7/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-80-8/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-g05-80-9/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1d-100-0/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1d-100-1/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1d-100-2/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1d-100-3/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1d-100-4/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1d-100-5/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1d-100-6/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1d-100-7/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1d-100-8/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1d-100-9/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1d-80-0/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1d-80-1/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1d-80-2/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1d-80-3/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1d-80-4/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1d-80-5/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1d-80-6/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1d-80-7/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1d-80-8/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1d-80-9/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1s-100-0/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1s-100-1/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1s-100-2/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1s-100-3/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1s-100-4/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1s-100-5/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1s-100-6/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1s-100-7/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1s-100-8/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1s-100-9/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1s-80-0/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1s-80-1/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1s-80-2/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1s-80-3/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1s-80-4/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1s-80-5/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1s-80-6/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1s-80-7/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1s-80-8/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pm1s-80-9/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw01-100-0/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw01-100-1/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw01-100-2/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw01-100-3/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw01-100-4/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw01-100-5/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw01-100-6/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw01-100-7/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw01-100-8/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw01-100-9/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw05-100-0/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw05-100-1/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw05-100-2/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw05-100-3/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw05-100-4/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw05-100-5/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw05-100-6/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw05-100-7/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw05-100-8/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw05-100-9/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw09-100-0/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw09-100-1/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw09-100-2/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw09-100-3/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw09-100-4/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw09-100-5/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw09-100-6/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw09-100-7/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw09-100-8/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-pw09-100-9/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w01-100-0/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w01-100-1/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w01-100-2/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w01-100-3/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w01-100-4/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w01-100-5/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w01-100-6/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w01-100-7/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w01-100-8/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w01-100-9/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w05-100-0/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w05-100-1/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w05-100-2/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w05-100-3/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w05-100-4/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w05-100-5/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w05-100-6/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w05-100-7/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w05-100-8/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w05-100-9/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w09-100-0/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w09-100-1/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w09-100-2/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w09-100-3/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w09-100-4/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w09-100-5/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w09-100-6/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w09-100-7/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w09-100-8/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/biqmac-w09-100-9/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-001/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-002/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-003/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-004/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-005/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-006/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-007/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-008/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-009/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-010/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-011/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-012/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-013/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-014/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-015/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-016/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-017/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-018/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-019/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-020/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-021/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-022/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-023/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-024/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-025/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-026/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-027/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-028/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-029/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-030/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-031/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-032/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-033/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-034/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-035/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-036/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-037/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-038/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-039/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-040/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-041/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-042/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-043/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-044/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-045/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-046/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-047/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-048/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-049/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-050/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-051/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-052/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-053/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-054/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-055/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-056/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-057/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-058/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-059/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-060/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-061/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-062/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-063/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-064/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-065/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-066/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-067/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-068/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-069/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-070/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-071/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-072/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-073/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-074/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-075/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-076/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-077/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-078/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-079/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-080/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-081/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-082/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-083/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-084/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-085/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-086/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-087/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-088/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-089/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-090/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-091/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-092/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-093/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-094/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-095/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-096/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-097/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-098/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-099/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/pace-ds-exact-100/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-00uncorrelated-s000/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-00uncorrelated-s001/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-00uncorrelated-s002/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-00uncorrelated-s003/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-00uncorrelated-s004/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-00uncorrelated-s005/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-00uncorrelated-s006/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-00uncorrelated-s007/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-00uncorrelated-s008/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-00uncorrelated-s009/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-01weaklycorrelated-s000/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-01weaklycorrelated-s001/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-01weaklycorrelated-s002/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-01weaklycorrelated-s003/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-01weaklycorrelated-s004/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-01weaklycorrelated-s005/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-01weaklycorrelated-s006/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-01weaklycorrelated-s007/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-01weaklycorrelated-s008/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-01weaklycorrelated-s009/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-02stronglycorrelated-s000/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-02stronglycorrelated-s001/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-02stronglycorrelated-s002/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-02stronglycorrelated-s003/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-02stronglycorrelated-s004/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-02stronglycorrelated-s005/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-02stronglycorrelated-s006/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-02stronglycorrelated-s007/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-02stronglycorrelated-s008/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-02stronglycorrelated-s009/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-03inversestronglycorrelated-s000/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-03inversestronglycorrelated-s001/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-03inversestronglycorrelated-s002/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-03inversestronglycorrelated-s003/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-03inversestronglycorrelated-s004/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-03inversestronglycorrelated-s005/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-03inversestronglycorrelated-s006/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-03inversestronglycorrelated-s007/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-03inversestronglycorrelated-s008/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-03inversestronglycorrelated-s009/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-04almoststronglycorrelated-s000/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-04almoststronglycorrelated-s001/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-04almoststronglycorrelated-s002/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-04almoststronglycorrelated-s003/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-04almoststronglycorrelated-s004/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-04almoststronglycorrelated-s005/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-04almoststronglycorrelated-s006/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-04almoststronglycorrelated-s007/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-04almoststronglycorrelated-s008/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-04almoststronglycorrelated-s009/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-05subsetsum-s000/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-05subsetsum-s001/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-05subsetsum-s002/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-05subsetsum-s003/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-05subsetsum-s004/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-05subsetsum-s005/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-05subsetsum-s006/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-05subsetsum-s007/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-05subsetsum-s008/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-05subsetsum-s009/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-06uncorrelatedwithsimilarweights-s000/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-06uncorrelatedwithsimilarweights-s001/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-06uncorrelatedwithsimilarweights-s002/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-06uncorrelatedwithsimilarweights-s003/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-06uncorrelatedwithsimilarweights-s004/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-06uncorrelatedwithsimilarweights-s005/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-06uncorrelatedwithsimilarweights-s006/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-06uncorrelatedwithsimilarweights-s007/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-06uncorrelatedwithsimilarweights-s008/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-06uncorrelatedwithsimilarweights-s009/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-07spanneruncorrelated-s000/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-07spanneruncorrelated-s001/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-07spanneruncorrelated-s002/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-07spanneruncorrelated-s003/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-07spanneruncorrelated-s004/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-07spanneruncorrelated-s005/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-07spanneruncorrelated-s006/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-07spanneruncorrelated-s007/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-07spanneruncorrelated-s008/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-07spanneruncorrelated-s009/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-08spannerweaklycorrelated-s000/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-08spannerweaklycorrelated-s001/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-08spannerweaklycorrelated-s002/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-08spannerweaklycorrelated-s003/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-08spannerweaklycorrelated-s004/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-08spannerweaklycorrelated-s005/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-08spannerweaklycorrelated-s006/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-08spannerweaklycorrelated-s007/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-08spannerweaklycorrelated-s008/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-08spannerweaklycorrelated-s009/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-09spannerstronglycorrelated-s000/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-09spannerstronglycorrelated-s001/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-09spannerstronglycorrelated-s002/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-09spannerstronglycorrelated-s003/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-09spannerstronglycorrelated-s004/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-09spannerstronglycorrelated-s005/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-09spannerstronglycorrelated-s006/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-09spannerstronglycorrelated-s007/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-09spannerstronglycorrelated-s008/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-09spannerstronglycorrelated-s009/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-10multiplestronglycorrelated-s000/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-10multiplestronglycorrelated-s001/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-10multiplestronglycorrelated-s002/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-10multiplestronglycorrelated-s003/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-10multiplestronglycorrelated-s004/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-10multiplestronglycorrelated-s005/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-10multiplestronglycorrelated-s006/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-10multiplestronglycorrelated-s007/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-10multiplestronglycorrelated-s008/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-10multiplestronglycorrelated-s009/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-11profitceiling-s000/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-11profitceiling-s001/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-11profitceiling-s002/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-11profitceiling-s003/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-11profitceiling-s004/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-11profitceiling-s005/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-11profitceiling-s006/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-11profitceiling-s007/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-11profitceiling-s008/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-11profitceiling-s009/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-12circle-s000/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-12circle-s001/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-12circle-s002/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-12circle-s003/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-12circle-s004/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-12circle-s005/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-12circle-s006/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-12circle-s007/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-12circle-s008/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/instance/kplib-12circle-s009/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/collection/bhoslib-clique/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/collection/bhoslib-mis/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/collection/biqmac/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/collection/clique-complement-derived/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/collection/color-additional-cliques/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/collection/color-bandwidth-multicoloring/</loc></url>
@@ -1474,17 +2035,37 @@
   <url><loc>https://dynaroars.github.io/npbench/search/collection/dimacs-ii-clique-ftp-mirror/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/collection/dimacs-ii-volume-color/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/collection/ieee-dcst/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/collection/kplib/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/collection/pace-ds/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/collection/shrd-dcst/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/collection/tsplib/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/problem/0-1-knapsack/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/problem/bandwidth-coloring/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/problem/degree-constrained-spanning-tree/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/problem/dominating-set/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/problem/fixed-set-coloring/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/problem/graph-coloring/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/problem/maximum-clique/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/problem/maximum-cut/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/problem/maximum-independent-set/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/problem/minimum-vertex-cover/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/problem/multicoloring/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/problem/traveling-salesman-problem/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/00uncorrelated/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/01weaklycorrelated/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/02stronglycorrelated/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/03inversestronglycorrelated/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/04almoststronglycorrelated/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/05subsetsum/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/06uncorrelatedwithsimilarweights/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/07spanneruncorrelated/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/08spannerweaklycorrelated/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/09spannerstronglycorrelated/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/1-fullins/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/1-insertions/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/10multiplestronglycorrelated/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/11profitceiling/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/12circle/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/2-fullins/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/2-insertions/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/3-fullins/</loc></url>
@@ -1499,6 +2080,7 @@
   <url><loc>https://dynaroars.github.io/npbench/search/family/ash331gpia/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/ash608gpia/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/ash958gpia/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/att/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/brock200/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/brock400/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/brock800/</loc></url>
@@ -1511,6 +2093,7 @@
   <url><loc>https://dynaroars.github.io/npbench/search/family/c250-9/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/c4000-5/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/c500-9/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/ceil-2d/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/crd/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/david/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/davidg/</loc></url>
@@ -1520,6 +2103,8 @@
   <url><loc>https://dynaroars.github.io/npbench/search/family/dsjc250/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/dsjc500/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/dsjr500/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/euc-2d/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/explicit/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/flat/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/fpsol2/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/frb100/</loc></url>
@@ -1531,9 +2116,11 @@
   <url><loc>https://dynaroars.github.io/npbench/search/family/frb53/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/frb56/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/frb59/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/g05/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/games120/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/gen200/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/gen400/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/geo/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/geom/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/hamming10/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/hamming6/</loc></url>
@@ -1545,6 +2132,16 @@
   <url><loc>https://dynaroars.github.io/npbench/search/family/huckg/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/huckgb/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/inithx/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/ising2-5-100/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/ising2-5-150/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/ising2-5-200/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/ising2-5-250/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/ising2-5-300/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/ising3-0-100/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/ising3-0-150/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/ising3-0-200/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/ising3-0-250/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/ising3-0-300/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/jean/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/jeang/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/jeangb/</loc></url>
@@ -1589,6 +2186,12 @@
   <url><loc>https://dynaroars.github.io/npbench/search/family/p-hat300/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/p-hat500/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/p-hat700/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/pace-2025-exact/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/pm1d/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/pm1s/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/pw01/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/pw05/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/pw09/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/qg-order/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/queen10/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/queen11/</loc></url>
@@ -1624,6 +2227,15 @@
   <url><loc>https://dynaroars.github.io/npbench/search/family/shrd/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/str/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/sym/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/t2g10/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/t2g15/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/t2g20/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/t3g5/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/t3g6/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/t3g7/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/w01/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/w05/</loc></url>
+  <url><loc>https://dynaroars.github.io/npbench/search/family/w09/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/wap01/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/wap02/</loc></url>
   <url><loc>https://dynaroars.github.io/npbench/search/family/wap03/</loc></url>

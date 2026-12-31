@@ -10,8 +10,9 @@
   "graph": {
     "vertices_declared": 607,
     "edges_declared": 6337,
-    "unique_undirected_edges": 6198,
-    "self_loops": 34
+    "unique_undirected_edges": 6337,
+    "self_loops": 0,
+    "normalized_sha256": "1fc7514da85779036a4cf34189b78d0283d1b68edcd85ab44041aae65eaf5d38"
   },
   "format": {
     "name": "DIMACS",
@@ -23,11 +24,7 @@
     "sha256": "188712f9dd1cb295a7c4ec1f81c6a44dc28e8cfb9bc0b01dba483144988e6bd6",
     "size_bytes": 23515
   },
-  "issues": [
-    "binary_body_length_mismatch",
-    "self_loops",
-    "declared_edges_disagree_with_decoded"
-  ],
+  "issues": [],
   "legacy_metadata": {
     "source_org_file": "graphcoloring.org",
     "section": "Graph Coloring instances",
@@ -53,12 +50,28 @@
       "status": "unknown"
     },
     "optimum": null,
-    "lower_bound": null,
-    "upper_bound": null,
-    "status": "unknown",
-    "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null,
-    "verified": null
+    "lower_bound": 4,
+    "upper_bound": 7,
+    "status": "verified-bounded",
+    "solution_source": "https://arxiv.org/pdf/2606.08356#page=43",
+    "last_verified": "2026-12-31",
+    "verified": {
+      "value": 7,
+      "value_type": "upper-bound",
+      "citation": "M. Zheng, R. Baldacci, F. Furini and Q. Wu, Advancing Branch-and-Price for Graph Coloring, Table EC.2",
+      "citation_url": "https://arxiv.org/pdf/2606.08356#page=43",
+      "year": 2026,
+      "notes": null
+    },
+    "results": {
+      "graph-coloring": {
+        "lower_bound": 4,
+        "upper_bound": 7,
+        "optimum": null,
+        "bks": 7,
+        "status": "bounded"
+      }
+    }
   },
   "tags": [],
   "relationships": []

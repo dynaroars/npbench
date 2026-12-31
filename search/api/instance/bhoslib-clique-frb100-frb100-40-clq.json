@@ -13,7 +13,8 @@
     "edge_records": 7425226,
     "unique_undirected_edges": 7425226,
     "self_loops": 0,
-    "max_vertex_id": 4000
+    "max_vertex_id": 4000,
+    "normalized_sha256": "36cd120298373cf5689dd581e80a9c2d9362180f31740c5f0167d37089cbe5ca"
   },
   "format": {
     "name": "DIMACS",
@@ -29,14 +30,38 @@
   "legacy_metadata": null,
   "solution": {
     "legacy": null,
-    "optimum": null,
-    "lower_bound": null,
-    "upper_bound": null,
-    "status": "not_researched",
-    "solution_source": null,
-    "last_verified": null,
-    "verified": null
+    "optimum": 100,
+    "lower_bound": 100,
+    "upper_bound": 100,
+    "status": "verified-proven-optimum",
+    "solution_source": "https://arxiv.org/abs/2609.02804",
+    "last_verified": "2026-12-31",
+    "verified": {
+      "value": 100,
+      "value_type": "proven-optimum",
+      "citation": "O. U\u011furlu, \"frb100-40 After Two Decades: An Optimality Certificate and a Preregistered Search Study\", arXiv:2609.02804 (2026).",
+      "citation_url": "https://arxiv.org/abs/2609.02804",
+      "year": 2026,
+      "notes": null
+    },
+    "results": {
+      "maximum-clique": {
+        "lower_bound": 100,
+        "upper_bound": 100,
+        "optimum": 100,
+        "bks": 100,
+        "status": "proven-optimum"
+      }
+    }
   },
   "tags": [],
-  "relationships": []
+  "relationships": [
+    {
+      "type": "complement_has_vertex_cover_instance",
+      "target_ids": [
+        "bhoslib-mis-frb100-frb100-40-mis"
+      ],
+      "note": "The complement of this graph is hosted as a vertex-cover/independent-set instance."
+    }
+  ]
 }

@@ -11,7 +11,8 @@
     "vertices_declared": 300,
     "edges_declared": 21375,
     "unique_undirected_edges": 21375,
-    "self_loops": 0
+    "self_loops": 0,
+    "normalized_sha256": "6bce086c9dbeac36164298b808817cdfb463b5d901eadc224357689c90f22ba4"
   },
   "format": {
     "name": "DIMACS",
@@ -27,20 +28,28 @@
   "legacy_metadata": null,
   "solution": {
     "legacy": null,
-    "optimum": null,
-    "lower_bound": null,
-    "upper_bound": null,
+    "optimum": 20,
+    "lower_bound": 20,
+    "upper_bound": 20,
     "status": "verified-proven-optimum",
-    "solution_source": null,
-    "last_verified": null,
+    "solution_source": "https://arxiv.org/pdf/2606.08356#page=43",
+    "last_verified": "2026-12-31",
     "verified": {
       "value": 20,
       "value_type": "proven-optimum",
-      "citation": "M. Zheng, R. Baldacci, F. Furini, and Q. Wu, \"Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results\", arXiv:2606.08356 (2026), Table EC.2 (LB=UB=20).",
-      "citation_url": "https://arxiv.org/abs/2606.08356",
+      "citation": "M. Zheng, R. Baldacci, F. Furini and Q. Wu, Advancing Branch-and-Price for Graph Coloring, Table EC.2",
+      "citation_url": "https://arxiv.org/pdf/2606.08356#page=43",
       "year": 2026,
-      "agrees_with_legacy_value": null,
-      "notes": "Legacy had no recorded value; current literature confirms chromatic number proven exactly at 20."
+      "notes": null
+    },
+    "results": {
+      "graph-coloring": {
+        "lower_bound": 20,
+        "upper_bound": 20,
+        "optimum": 20,
+        "bks": 20,
+        "status": "proven-optimum"
+      }
     }
   },
   "tags": [],

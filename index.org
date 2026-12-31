@@ -6,7 +6,7 @@
 #+HTML_HEAD: <link rel="alternative stylesheet" href="https://nguyenthanhvuh.github.io/files/org-orig.css">
 
 
-[[./search/][Search benchmarks]] · [[./search/updates/][New datasets and papers]]
+[[./search/][Search benchmarks]] · [[./search/results/][Known results and bounds]] · [[./search/updates/][New datasets and papers]] · [[./paper/paper.pdf][NPBench paper (PDF)]]
 
 1. [[./graphcoloring.html][Graph Coloring and its Generalizations]]
 - [[./clique.html][Clique]]

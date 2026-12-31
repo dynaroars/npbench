@@ -102,7 +102,7 @@ a { color: var(--accent); }
 
 main {
   display: grid;
-  grid-template-columns: 220px 1fr;
+  grid-template-columns: 220px minmax(0, 1fr);
   gap: 1.5rem;
   max-width: 1200px;
   margin: 1.5rem auto;
@@ -241,6 +241,10 @@ footer {
 }
 
 @media (max-width: 800px) {
-  main { grid-template-columns: 1fr; }
+  main { grid-template-columns: minmax(0, 1fr); }
   .filters { border-right: none; border-bottom: 1px solid var(--border); padding-bottom: 1rem; }
 }
+
+main { overflow-wrap: anywhere; }
+main > table td { white-space: normal; }
+main > table th { overflow-wrap: anywhere; }

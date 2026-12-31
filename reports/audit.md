@@ -1,19 +1,19 @@
 # NPBench Phase 1 Audit Report
 
-Total files inventoried: 1204
+Total files inventoried: 1244
 
 ## Notes on interpreting issues
 
 - `declared_edges_is_2x_decoded_directed_count` / the ascii equivalent (declared M matches 2x the unique undirected edge count) is an **expected historical quirk**, not a bug: several original DIMACS-era generators counted each undirected edge twice (once per direction) in the `p` header. Preserved as-is.
 - `nonstandard_p_prefixed_edge_lines`: the `vertex_cover/clique_complement/*.txt` files reuse the letter `p` as the edge-line prefix (`p u v`) instead of the standard `e u v`, in addition to the normal `p col N M` header line. Handled by the parser as a documented format variant, not an error.
-- `binary_body_length_mismatch` (11 files, all under `coloring/graph_color_bin_format/`): these `.col.b` files are exactly 1 byte shorter than the byte count implied by the standard DIMACS-II binary layout (`README.binformat`) applied literally with rows `i = 1..N`. The discrepancy is consistent with these encoders omitting the always-trivial row for vertex 1 (which under the `j <= i` convention only ever encodes a meaningless self-loop bit), i.e. body rows run `i = 2..N`. This does not appear to lose any edge information (edges `(i,1)` for `i>1` are still captured in row `i`), but it means this subset of files uses a slightly different binary sub-variant than `clique/DIMACS_cliques/*.clq.b`. Flagged here rather than silently reinterpreted; a normalized re-decoding should confirm this before being relied upon.
+- The 11 Insertions binaries count the zero byte of row 1 in the header length. The parser includes this byte in the matrix, and the tests compare every edge with the ASCII copies.
 
 ## File classification
 
 | Kind | Count |
 |---|---|
 | ascii_dimacs | 681 |
-| binary_dimacs | 281 |
+| binary_dimacs | 321 |
 | other | 179 |
 | other_txt | 36 |
 | sol | 27 |
@@ -24,11 +24,10 @@ Total files inventoried: 1204
 |---|---|
 | nonstandard_p_prefixed_edge_lines | 78 |
 | both_uv_and_vu_present | 72 |
-| self_loops | 48 |
 | declared_edges_disagree_with_unique_undirected | 42 |
+| self_loops | 37 |
 | declared_edges_is_2x_decoded_directed_count | 29 |
-| declared_edges_disagree_with_decoded | 23 |
-| binary_body_length_mismatch | 11 |
+| declared_edges_disagree_with_decoded | 12 |
 | edge_record_count_mismatch | 9 |
 | duplicate_edge_records | 8 |
 
@@ -1635,127 +1634,6 @@ Total files inventoried: 1204
   - both_directions_present: 0
   - raw_duplicate_edge_records: 293
   - max_vertex_id: 701
-
-### `instances/coloring/graph_color_bin_format/1-Insertions_4.col.b`
-
-- kind: `binary_dimacs`
-- issues: binary_body_length_mismatch, self_loops, declared_edges_disagree_with_decoded
-  - declared_vertices: 67
-  - declared_edges: 232
-  - decoded_undirected_edges: 200
-  - decoded_self_loops: 7
-  - expected_body_bytes: 315
-  - actual_body_bytes: 314
-
-### `instances/coloring/graph_color_bin_format/1-Insertions_5.col.b`
-
-- kind: `binary_dimacs`
-- issues: binary_body_length_mismatch, self_loops, declared_edges_disagree_with_decoded
-  - declared_vertices: 202
-  - declared_edges: 1227
-  - decoded_undirected_edges: 1159
-  - decoded_self_loops: 17
-  - expected_body_bytes: 2652
-  - actual_body_bytes: 2651
-
-### `instances/coloring/graph_color_bin_format/1-Insertions_6.col.b`
-
-- kind: `binary_dimacs`
-- issues: binary_body_length_mismatch, self_loops, declared_edges_disagree_with_decoded
-  - declared_vertices: 607
-  - declared_edges: 6337
-  - decoded_undirected_edges: 6198
-  - decoded_self_loops: 34
-  - expected_body_bytes: 23332
-  - actual_body_bytes: 23331
-
-### `instances/coloring/graph_color_bin_format/2-Insertions_3.col.b`
-
-- kind: `binary_dimacs`
-- issues: binary_body_length_mismatch, self_loops, declared_edges_disagree_with_decoded
-  - declared_vertices: 37
-  - declared_edges: 72
-  - decoded_undirected_edges: 58
-  - decoded_self_loops: 5
-  - expected_body_bytes: 105
-  - actual_body_bytes: 104
-
-### `instances/coloring/graph_color_bin_format/2-Insertions_4.col.b`
-
-- kind: `binary_dimacs`
-- issues: binary_body_length_mismatch, self_loops, declared_edges_disagree_with_decoded
-  - declared_vertices: 149
-  - declared_edges: 541
-  - decoded_undirected_edges: 509
-  - decoded_self_loops: 8
-  - expected_body_bytes: 1463
-  - actual_body_bytes: 1462
-
-### `instances/coloring/graph_color_bin_format/2-Insertions_5.col.b`
-
-- kind: `binary_dimacs`
-- issues: binary_body_length_mismatch, self_loops, declared_edges_disagree_with_decoded
-  - declared_vertices: 597
-  - declared_edges: 3936
-  - decoded_undirected_edges: 3869
-  - decoded_self_loops: 15
-  - expected_body_bytes: 22575
-  - actual_body_bytes: 22574
-
-### `instances/coloring/graph_color_bin_format/3-Insertions_3.col.b`
-
-- kind: `binary_dimacs`
-- issues: binary_body_length_mismatch, self_loops, declared_edges_disagree_with_decoded
-  - declared_vertices: 56
-  - declared_edges: 110
-  - decoded_undirected_edges: 97
-  - decoded_self_loops: 5
-  - expected_body_bytes: 224
-  - actual_body_bytes: 223
-
-### `instances/coloring/graph_color_bin_format/3-Insertions_4.col.b`
-
-- kind: `binary_dimacs`
-- issues: binary_body_length_mismatch, self_loops, declared_edges_disagree_with_decoded
-  - declared_vertices: 281
-  - declared_edges: 1046
-  - decoded_undirected_edges: 1015
-  - decoded_self_loops: 10
-  - expected_body_bytes: 5076
-  - actual_body_bytes: 5075
-
-### `instances/coloring/graph_color_bin_format/3-Insertions_5.col.b`
-
-- kind: `binary_dimacs`
-- issues: binary_body_length_mismatch, self_loops, declared_edges_disagree_with_decoded
-  - declared_vertices: 1406
-  - declared_edges: 9695
-  - decoded_undirected_edges: 9628
-  - decoded_self_loops: 16
-  - expected_body_bytes: 124256
-  - actual_body_bytes: 124255
-
-### `instances/coloring/graph_color_bin_format/4-Insertions_3.col.b`
-
-- kind: `binary_dimacs`
-- issues: binary_body_length_mismatch, self_loops, declared_edges_disagree_with_decoded
-  - declared_vertices: 79
-  - declared_edges: 156
-  - decoded_undirected_edges: 142
-  - decoded_self_loops: 5
-  - expected_body_bytes: 430
-  - actual_body_bytes: 429
-
-### `instances/coloring/graph_color_bin_format/4-Insertions_4.col.b`
-
-- kind: `binary_dimacs`
-- issues: binary_body_length_mismatch, self_loops, declared_edges_disagree_with_decoded
-  - declared_vertices: 475
-  - declared_edges: 1795
-  - decoded_undirected_edges: 1764
-  - decoded_self_loops: 8
-  - expected_body_bytes: 14340
-  - actual_body_bytes: 14339
 
 ### `instances/coloring/graph_color_bin_format/DSJC500.9.col.b`
 

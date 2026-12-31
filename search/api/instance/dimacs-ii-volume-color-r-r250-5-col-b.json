@@ -11,7 +11,8 @@
     "vertices_declared": 250,
     "edges_declared": 14849,
     "unique_undirected_edges": 14849,
-    "self_loops": 0
+    "self_loops": 0,
+    "normalized_sha256": "61f09140397970ea70e801c1a4a444ce7f951fe96a3069d857192715e603ca26"
   },
   "format": {
     "name": "DIMACS",
@@ -27,13 +28,29 @@
   "legacy_metadata": null,
   "solution": {
     "legacy": null,
-    "optimum": null,
-    "lower_bound": null,
-    "upper_bound": null,
-    "status": "not_researched",
-    "solution_source": null,
-    "last_verified": null,
-    "verified": null
+    "optimum": 65,
+    "lower_bound": 65,
+    "upper_bound": 65,
+    "status": "verified-proven-optimum",
+    "solution_source": "https://arxiv.org/pdf/2606.08356#page=43",
+    "last_verified": "2026-12-31",
+    "verified": {
+      "value": 65,
+      "value_type": "proven-optimum",
+      "citation": "M. Zheng, R. Baldacci, F. Furini and Q. Wu, Advancing Branch-and-Price for Graph Coloring, Table EC.2",
+      "citation_url": "https://arxiv.org/pdf/2606.08356#page=43",
+      "year": 2026,
+      "notes": null
+    },
+    "results": {
+      "graph-coloring": {
+        "lower_bound": 65,
+        "upper_bound": 65,
+        "optimum": 65,
+        "bks": 65,
+        "status": "proven-optimum"
+      }
+    }
   },
   "tags": [],
   "relationships": []

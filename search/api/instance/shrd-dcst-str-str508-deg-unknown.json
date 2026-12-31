@@ -1,6 +1,6 @@
 {
   "id": "shrd-dcst-str-str508-deg-unknown",
-  "name": "str508 (degree \u2264 None)",
+  "name": "str508 (degree \u2264 5)",
   "filename": "str508",
   "problem": [
     "degree-constrained-spanning-tree"
@@ -12,7 +12,7 @@
     "edges_declared": 1225,
     "format_detail": "triangular-distance-matrix",
     "parse_consistent": true,
-    "degree_bound": null
+    "degree_bound": 5
   },
   "format": {
     "name": "DCST-dense",
@@ -46,13 +46,29 @@
       "is_lower_bound": false,
       "status": "historical-unverified-optimal"
     },
-    "optimum": null,
-    "lower_bound": null,
-    "upper_bound": null,
-    "status": "historical-unverified-optimal",
-    "solution_source": "legacy npbench table (uncited)",
+    "optimum": 9941,
+    "lower_bound": 9941,
+    "upper_bound": 9941,
+    "status": "verified-proven-optimum",
+    "solution_source": "https://github.com/dynaroars/npbench/blob/master/instances/spanning_tree/SHRD-Graphs/bestSolutions.txt#L309",
     "last_verified": null,
-    "verified": null
+    "verified": {
+      "value": 9941,
+      "value_type": "proven-optimum",
+      "citation": "Ernst, Krishnamoorthy and Sharaiha (2001), archived bestSolutions.txt",
+      "citation_url": "https://github.com/dynaroars/npbench/blob/master/instances/spanning_tree/SHRD-Graphs/bestSolutions.txt#L309",
+      "year": 2001,
+      "notes": null
+    },
+    "results": {
+      "degree-constrained-spanning-tree": {
+        "lower_bound": 9941,
+        "upper_bound": 9941,
+        "optimum": 9941,
+        "bks": 9941,
+        "status": "proven-optimum"
+      }
+    }
   },
   "tags": [],
   "relationships": []

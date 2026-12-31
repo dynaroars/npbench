@@ -28,6 +28,8 @@ def main():
             "edges": graph.get("edges_declared") or graph.get("unique_undirected_edges"),
             "format": inst["format"]["variant"],
             "status": (inst.get("solution") or {}).get("status"),
+            "bks": ", ".join(f"{k} {v['bks']}" if len(inst['problem']) > 1 else str(v['bks'])
+                              for k, v in inst['solution'].get('results', {}).items() if v['bks'] is not None),
             "legacy_value": legacy["raw"] if legacy else None,
             "issues": inst.get("issues", []),
             "path": inst["files"]["path"],

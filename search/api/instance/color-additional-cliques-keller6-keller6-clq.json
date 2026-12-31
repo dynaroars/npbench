@@ -13,7 +13,8 @@
     "edge_records": 4619898,
     "unique_undirected_edges": 4619898,
     "self_loops": 0,
-    "max_vertex_id": 3361
+    "max_vertex_id": 3361,
+    "normalized_sha256": "b2a1b9838e3786332fc60394517e4bc15426cfef7465529707271e10edbc0ac1"
   },
   "format": {
     "name": "DIMACS",
@@ -47,19 +48,27 @@
       "status": "lower-bound-only-historical"
     },
     "optimum": null,
-    "lower_bound": null,
+    "lower_bound": 59,
     "upper_bound": null,
     "status": "verified-lower-bound",
-    "solution_source": "legacy npbench table (uncited)",
-    "last_verified": null,
+    "solution_source": "https://arxiv.org/pdf/1109.5717#page=8",
+    "last_verified": "2026-12-31",
     "verified": {
       "value": 59,
       "value_type": "lower-bound",
-      "citation": "J. L. Walteros and A. Buchanan, \"Why is maximum clique often easy in practice?\", Operations Research 68(6) (2020) 1866-1895 (preprint: Optimization Online 2018), Table 1, citing P. Prosser, \"Exact Algorithms for Maximum Clique: A Computational Study\", Algorithms 5(4) (2012) 545-587.",
-      "citation_url": "https://optimization-online.org/wp-content/uploads/2018/07/6710.pdf",
-      "year": 2018,
-      "agrees_with_legacy_value": true,
-      "notes": "keller6 (3,361 vertices) remains one of the canonical UNSOLVED 2nd-DIMACS-Challenge clique instances: best known clique is 59 (found decades ago) but no exact algorithm has proved optimality; the degeneracy-based upper bound is only ~2,632-2,691. Confirmed still open as of Walteros & Buchanan (2018/2020); targeted 2026-era searches for a newer resolution found none. NPBench's legacy 'lower-bound-only-historical' status for keller6 is correct and should NOT be upgraded to proven."
+      "citation": "W. Pullan and H. Hoos, Dynamic Local Search for the Maximum Clique Problem, Table 1",
+      "citation_url": "https://arxiv.org/pdf/1109.5717#page=8",
+      "year": 2006,
+      "notes": null
+    },
+    "results": {
+      "maximum-clique": {
+        "lower_bound": 59,
+        "upper_bound": null,
+        "optimum": null,
+        "bks": 59,
+        "status": "lower-bound"
+      }
     }
   },
   "tags": [],

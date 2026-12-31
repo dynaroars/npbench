@@ -14,7 +14,8 @@
     "edge_records": 23940,
     "unique_undirected_edges": 23940,
     "self_loops": 0,
-    "max_vertex_id": 400
+    "max_vertex_id": 400,
+    "normalized_sha256": "540ee29c6dbd9116c49d0a08dc25a1eed7d4aa0870a6b25f43669f6762112f77"
   },
   "format": {
     "name": "DIMACS",
@@ -35,10 +36,26 @@
     "optimum": null,
     "lower_bound": null,
     "upper_bound": null,
-    "status": "not_researched",
+    "status": "multiple-objectives",
     "solution_source": null,
     "last_verified": null,
-    "verified": null
+    "verified": null,
+    "results": {
+      "minimum-vertex-cover": {
+        "lower_bound": 360,
+        "upper_bound": 360,
+        "optimum": 360,
+        "bks": 360,
+        "status": "proven-optimum"
+      },
+      "maximum-independent-set": {
+        "lower_bound": 40,
+        "upper_bound": 40,
+        "optimum": 40,
+        "bks": 40,
+        "status": "proven-optimum"
+      }
+    }
   },
   "tags": [],
   "relationships": [

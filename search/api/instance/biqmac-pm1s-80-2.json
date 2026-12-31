@@ -1,0 +1,57 @@
+{
+  "id": "biqmac-pm1s-80-2",
+  "name": "pm1s_80.2",
+  "filename": "pm1s_80.2",
+  "problem": [
+    "maximum-cut"
+  ],
+  "collection": "biqmac",
+  "family": "pm1s",
+  "graph": {
+    "vertices_declared": 80,
+    "edges_declared": 316
+  },
+  "format": {
+    "name": "Rudy",
+    "variant": "Rudy",
+    "encoding": "ascii"
+  },
+  "files": {
+    "path": "build/benchmarks/biqmac/rudy/pm1s_80.2",
+    "url": "https://biqmac.aau.at/library/mac/rudy/pm1s_80.2",
+    "size_bytes": 2611,
+    "sha256": "f190092a570808e8042078c1e29b3fe82ffd3901e1b516c6d60892ea816d226a"
+  },
+  "issues": [],
+  "tags": [
+    "on-demand"
+  ],
+  "relationships": [],
+  "legacy_metadata": null,
+  "solution": {
+    "legacy": null,
+    "lower_bound": 82,
+    "upper_bound": 82,
+    "optimum": 82,
+    "status": "verified-proven-optimum",
+    "solution_source": "https://biqmac.aau.at/biqmaclib.pdf",
+    "last_verified": null,
+    "verified": {
+      "value": 82,
+      "value_type": "proven-optimum",
+      "citation": "A. Wiegele, Biq Mac Library (2007), Max-Cut tables",
+      "citation_url": "https://biqmac.aau.at/biqmaclib.pdf",
+      "year": 2007,
+      "notes": null
+    },
+    "results": {
+      "maximum-cut": {
+        "lower_bound": 82,
+        "upper_bound": 82,
+        "optimum": 82,
+        "bks": 82,
+        "status": "proven-optimum"
+      }
+    }
+  }
+}
