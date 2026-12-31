@@ -11,6 +11,14 @@
         ]
       },
       {
+        "doi": "10.5281/zenodo.25735534",
+        "title": "Readout Thresholds Can Change the Inferred Maximum Independent Set Size in Neutral-Atom Quantum Benchmarks",
+        "registered": "2026-12-29",
+        "topics": [
+          "Maximum independent set"
+        ]
+      },
+      {
         "doi": "10.5281/zenodo.25568902",
         "title": "MEC-Inspired Conflict Graphs for Minimum-Conflict Graph Coloring",
         "registered": "2026-12-24",
@@ -27,11 +35,19 @@
         ]
       },
       {
-        "doi": "10.5281/zenodo.25511170",
+        "doi": "10.5281/zenodo.25511171",
         "title": "Proving optimality on the open Jooken knapsack instances: paper, packings, Lean 4 certificates and solver",
         "registered": "2026-12-22",
         "topics": [
           "0–1 knapsack"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.25481025",
+        "title": "Tree-Reweighted Neural Cavity Belief Propagation with Caro–Wei Adaptive Decimation for Maximum Independent Set",
+        "registered": "2026-12-21",
+        "topics": [
+          "Maximum independent set"
         ]
       },
       {
@@ -99,14 +115,6 @@
         ]
       },
       {
-        "doi": "10.5281/zenodo.24996938",
-        "title": "Tree-Reweighted Neural Cavity Belief Propagation with Caro–Wei Adaptive Decimation for Maximum Independent Set",
-        "registered": "2026-12-09",
-        "topics": [
-          "Maximum independent set"
-        ]
-      },
-      {
         "doi": "10.5281/zenodo.24890694",
         "title": "Solved or Remembered? A Twin-Instance Benchmark of 52 Reasoning Language Models on the Traveling Salesman Problem with Certified Optima — code, data and results",
         "registered": "2026-12-06",
@@ -155,7 +163,7 @@
         ]
       },
       {
-        "doi": "10.5281/zenodo.24362119",
+        "doi": "10.5281/zenodo.24362120",
         "title": "Typical-case Hamming travelling salesman: code and data",
         "registered": "2026-11-19",
         "topics": [
@@ -227,6 +235,14 @@
         ]
       },
       {
+        "doi": "10.7910/dvn/5p9cfc",
+        "title": "Proofs and Formal Verification Materials for Eleven Problems in Graph Coloring",
+        "registered": "2026-10-26",
+        "topics": [
+          "Graph coloring"
+        ]
+      },
+      {
         "doi": "10.5281/zenodo.23630629",
         "title": "Scaling-Guided Parameter Setting for Digitized Counterdiabatic QAOA: A Formula-Based Approach to Weighted MaxCut",
         "registered": "2026-10-25",
@@ -235,7 +251,7 @@
         ]
       },
       {
-        "doi": "10.5281/zenodo.23325516",
+        "doi": "10.5281/zenodo.23325517",
         "title": "QKPCG-L: large instances of the quadratic knapsack problem with conflict graphs",
         "registered": "2026-10-12",
         "topics": [
@@ -251,7 +267,7 @@
         ]
       },
       {
-        "doi": "10.5281/zenodo.23051334",
+        "doi": "10.5281/zenodo.23051335",
         "title": "Dataset for k weighted dominating set problem",
         "registered": "2026-09-30",
         "topics": [
