@@ -5,6 +5,7 @@ import unittest
 from itertools import combinations
 from pathlib import Path
 
+from build_pages import result_summary
 from compare_results import compare, verify
 from graph_identity import adjacency, normalized
 from results import CLIQUE, COLOR, COVER, MIS, ROOT, derive, read, summarize
@@ -26,6 +27,24 @@ class ResultsTest(unittest.TestCase):
             summarize(
                 claims + [{"claimed_value": 8, "value_type": "lower-bound"}], COLOR
             )
+
+    def test_result_summary(self):
+        def summary(problem, *claims):
+            history = [{"claimed_value": n, "value_type": k} for n, k in claims]
+            return result_summary({"problem": problem, **summarize(history, problem)})
+
+        lo, hi = (73, "lower-bound"), (82, "upper-bound")
+        self.assertEqual(summary(COLOR, lo, hi), (82, "≥73", 9, "Unproven"))
+        self.assertEqual(summary(CLIQUE, lo, hi), (73, "≤82", 9, "Unproven"))
+        self.assertEqual(summary(COLOR, lo), (None, "≥73", None, None))
+        self.assertEqual(summary(COLOR, hi), (82, None, None, "Unproven"))
+        self.assertEqual(summary(COLOR), (None, None, None, None))
+        self.assertEqual(
+            summary("maximum-cut", (0, "proven-optimum")), (0, "≤0", 0, "Yes")
+        )
+        self.assertEqual(
+            summary(COLOR, (7, "author-reported-optimum")), (7, None, None, "Reported")
+        )
 
     def test_normalization(self):
         with tempfile.TemporaryDirectory() as temp:

@@ -20,6 +20,8 @@ import json
 import os
 import sys
 
+from results import MAXIMIZE
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SEARCH_DIR = os.path.join(ROOT, "search")
 SITE_BASE = "https://dynaroars.github.io/npbench/search"  # best-known current deploy base
@@ -83,6 +85,20 @@ def table(head, rows):
     )
 
 
+def result_summary(r):
+    """Pair a feasible value with the bound that limits further improvement."""
+    best = r["bks"]
+    if r["status"] == "author-reported-optimum":
+        return best, None, None, "Reported"
+    maximize = r["problem"] in MAXIMIZE
+    bound = r["upper_bound" if maximize else "lower_bound"]
+    limit = None if bound is None else f"{'≤' if maximize else '≥'}{bound}"
+    if best is None or bound is None:
+        return best, limit, None, "Unproven" if best is not None else None
+    gap = bound - best if maximize else best - bound
+    return best, limit, gap, "Yes" if gap == 0 else "Unproven"
+
+
 def result_pages():
     results = load("results.json")
     by_instance = defaultdict(list)
@@ -92,10 +108,12 @@ def result_pages():
             trials[row["problem"], row["sha256"]].append(row)
     parts = [
         """<h1>Benchmark results</h1>
-<p>Each row represents one objective on one input.
-LB and UB are the strongest lower and upper bounds in the cited sources.
-BKS is the best feasible value they report.
-A dash means the catalog lacks evidence.</p>
+<p>Best known is the best feasible value in the cited sources.
+The proven bound limits how low (≥) or high (≤) the optimum can be.
+Gap is the difference between these values in objective units.</p>
+<p>A zero gap proves optimality.
+Reported means the author gives an optimum without a proof in the catalog.
+A dash marks missing evidence.</p>
 <p><a href="../api/results.csv">Results CSV</a> · <a href="../api/results.json">Full history JSON</a> ·
 <a href="../../reports/comparisons.csv">Solver comparisons CSV</a></p>"""
     ]
@@ -108,12 +126,6 @@ A dash means the catalog lacks evidence.</p>
             for i in r["instances"]:
                 by_instance[i].append((r, runs))
             count += bool(r["history"])
-            best = (
-                max if problem in ("maximum-clique", "maximum-independent-set") else min
-            )
-            own = [
-                int(t["best"]) for t in runs if t["solver"] in ("colorbee", "cliquefox")
-            ]
             names = []
             for key in ("solver", "proof_solver"):
                 names.append(
@@ -130,14 +142,7 @@ A dash means the catalog lacks evidence.</p>
                     )
                 )
             link = f'<a href="../instance/{r["instances"][0]}/index.html">{esc(r["name"])}</a>'
-            cells = [
-                r["lower_bound"],
-                r["upper_bound"],
-                r["bks"],
-                r["status"],
-                *names,
-                best(own, default=None),
-            ]
+            cells = [*result_summary(r), *names]
             rows.append(
                 "<tr><td>"
                 + link
@@ -152,21 +157,20 @@ A dash means the catalog lacks evidence.</p>
             + table(
                 [
                     "Instance",
-                    "LB",
-                    "UB",
-                    "BKS",
-                    "Status",
+                    "Best known",
+                    "Proven bound",
+                    "Gap",
+                    "Optimal?",
                     "Solver",
-                    "Proof solver",
-                    "Our best",
+                    "Proof Solver",
                 ],
                 rows,
             )
         )
     parts.append("""<p>Counts show sourced rows out of all rows.
 Follow an instance link for citations and runs.
-Solver names identify documented runs, without claiming priority.
-Our best combines archived CliqueFox or ColorBee runs across budgets.</p>""")
+Solver credits the best known solution.
+Proof Solver credits the proof of optimality.</p>""")
     write_page(
         os.path.join(SEARCH_DIR, "results", "index.html"),
         "Benchmark results | NPBench",
