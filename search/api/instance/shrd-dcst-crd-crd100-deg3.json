@@ -49,25 +49,30 @@
     "optimum": 6196,
     "lower_bound": 6196,
     "upper_bound": 6196,
-    "status": "verified-proven-optimum",
+    "status": "sourced-proven-optimum",
     "solution_source": "https://doi.org/10.1023/A:1011977126230",
     "last_verified": null,
-    "verified": {
-      "value": 6196,
-      "value_type": "proven-optimum",
-      "citation": "A. T. Ernst, M. Krishnamoorthy, and Y. M. Sharaiha, \"Comparison of Algorithms for the Degree Constrained Minimum Spanning Tree\", Journal of Heuristics 7(6) (2001) 587-611.",
-      "citation_url": "https://doi.org/10.1023/A:1011977126230",
-      "year": 2001,
-      "notes": "Value marked with '*' (proven optimal) in the paper's own bestSolutions.txt table (shipped alongside the SHRD-Graphs data in NPBench's repo). This is a self-reported optimality claim by the originating paper's branch-and-bound method; no independent third-party re-verification was found in this pass, so treat as 'paper-proven' rather than independently re-confirmed by a later author."
-    },
+    "verified": null,
     "results": {
       "degree-constrained-spanning-tree": {
         "lower_bound": 6196,
         "upper_bound": 6196,
         "optimum": 6196,
         "bks": 6196,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": null
       }
+    },
+    "reported_optimum": null,
+    "bks": 6196,
+    "source_reviewed_on": null,
+    "sourced": {
+      "value": 6196,
+      "value_type": "proven-optimum",
+      "citation": "A. T. Ernst, M. Krishnamoorthy, and Y. M. Sharaiha, \"Comparison of Algorithms for the Degree Constrained Minimum Spanning Tree\", Journal of Heuristics 7(6) (2001) 587-611.",
+      "citation_url": "https://doi.org/10.1023/A:1011977126230",
+      "year": 2001,
+      "notes": "Value marked with '*' (proven optimal) in the paper's own bestSolutions.txt table (shipped alongside the SHRD-Graphs data in NPBench's repo). This is a self-reported optimality claim by the originating paper's branch-and-bound method; no independent third-party re-verification was found in this pass, so treat as 'paper-proven' rather than independently re-confirmed by a later author."
     }
   },
   "tags": [],

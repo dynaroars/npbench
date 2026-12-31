@@ -60,7 +60,8 @@
         "upper_bound": 21,
         "optimum": 21,
         "bks": 21,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": null
       }
     }
   },

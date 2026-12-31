@@ -48,25 +48,30 @@
     "optimum": 1100,
     "lower_bound": 1100,
     "upper_bound": 1100,
-    "status": "verified-proven-optimum",
+    "status": "sourced-proven-optimum",
     "solution_source": "https://doi.org/10.1145/2742359",
     "last_verified": null,
-    "verified": {
-      "value": 1100,
-      "value_type": "proven-optimum",
-      "citation": "C. McCreesh and P. Prosser, \"The Shape of the Search Tree for the Maximum Clique Problem, and the Implications for Parallel Branch and Bound\", ACM Transactions on Parallel Computing 2(1) (2015), article 8.",
-      "citation_url": "https://doi.org/10.1145/2742359",
-      "year": 2015,
-      "notes": "MANN_a81 (3,321 vertices) was one of the longest-standing open 2nd-DIMACS-Challenge instances (best known clique >=1100 since Mascia et al. 2011). McCreesh & Prosser's 32-thread parallel branch-and-bound algorithm proved optimality (omega=1100) for the first time in 2015, together with C4000.5 and p_hat1500-3. This is a genuine legacy-lower-bound -> proven-optimum upgrade that NPBench should record."
-    },
+    "verified": null,
     "results": {
       "maximum-clique": {
         "lower_bound": 1100,
         "upper_bound": 1100,
         "optimum": 1100,
         "bks": 1100,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": null
       }
+    },
+    "reported_optimum": null,
+    "bks": 1100,
+    "source_reviewed_on": null,
+    "sourced": {
+      "value": 1100,
+      "value_type": "proven-optimum",
+      "citation": "C. McCreesh and P. Prosser, \"The Shape of the Search Tree for the Maximum Clique Problem, and the Implications for Parallel Branch and Bound\", ACM Transactions on Parallel Computing 2(1) (2015), article 8.",
+      "citation_url": "https://doi.org/10.1145/2742359",
+      "year": 2015,
+      "notes": "MANN_a81 (3,321 vertices) was one of the longest-standing open 2nd-DIMACS-Challenge instances (best known clique >=1100 since Mascia et al. 2011). McCreesh & Prosser's 32-thread parallel branch-and-bound algorithm proved optimality (omega=1100) for the first time in 2015, together with C4000.5 and p_hat1500-3. This is a genuine legacy-lower-bound -> proven-optimum upgrade that NPBench should record."
     }
   },
   "tags": [],

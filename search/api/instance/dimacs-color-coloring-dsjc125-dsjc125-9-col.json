@@ -54,25 +54,30 @@
     "optimum": 44,
     "lower_bound": 44,
     "upper_bound": 44,
-    "status": "verified-proven-optimum",
+    "status": "sourced-proven-optimum",
     "solution_source": "https://arxiv.org/pdf/2606.08356#page=43",
-    "last_verified": "2026-12-31",
-    "verified": {
-      "value": 44,
-      "value_type": "proven-optimum",
-      "citation": "M. Zheng, R. Baldacci, F. Furini and Q. Wu, Advancing Branch-and-Price for Graph Coloring, Table EC.2",
-      "citation_url": "https://arxiv.org/pdf/2606.08356#page=43",
-      "year": 2026,
-      "notes": null
-    },
+    "last_verified": null,
+    "verified": null,
     "results": {
       "graph-coloring": {
         "lower_bound": 44,
         "upper_bound": 44,
         "optimum": 44,
         "bks": 44,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": null
       }
+    },
+    "reported_optimum": null,
+    "bks": 44,
+    "source_reviewed_on": "2026-12-31",
+    "sourced": {
+      "value": 44,
+      "value_type": "proven-optimum",
+      "citation": "M. Zheng, R. Baldacci, F. Furini and Q. Wu, Advancing Branch-and-Price for Graph Coloring, Table EC.2",
+      "citation_url": "https://arxiv.org/pdf/2606.08356#page=43",
+      "year": 2026,
+      "notes": null
     }
   },
   "tags": [],

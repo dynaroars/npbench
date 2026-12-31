@@ -6,6 +6,21 @@ correct metadata, or fill a documented gap are very welcome. Arbitrary
 generated benchmark dumps without a stated reason they're an established
 benchmark will not be accepted.
 
+## Submit a source
+
+[Submit a public URL or DOI](https://npbench.roars.dev/search/submit/) and confirm the public issue on GitHub.
+Keep the generated title prefix and first line so the daily job can find the link.
+Add page numbers or instance names below that line for maintainers.
+Gemini receives the public link and reads the source.
+Relevant sources appear under Community in Discoveries with an unverified summary.
+Maintainers check the source and record supported claims in `catalog/result-sources.json` before closing the issue.
+Closing the issue removes its lead on the next run unless another open submission cites the same URL.
+
+The discovery workflow uses the repository secret `GEMINI_API_KEY`.
+It reviews up to five new or failed URLs per run and skips previously reviewed links.
+Maintainers can run the workflow manually to process more submissions.
+The workflow only writes to the discovery branch.
+
 ## What NPBench is looking for
 
 - Missing instances from a collection NPBench already partially hosts

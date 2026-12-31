@@ -33,25 +33,30 @@
     "lower_bound": 10628,
     "upper_bound": 10628,
     "optimum": 10628,
-    "status": "verified-proven-optimum",
+    "status": "sourced-proven-optimum",
     "solution_source": "https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/tsp/TSP-BEST.html",
     "last_verified": null,
-    "verified": {
-      "value": 10628,
-      "value_type": "proven-optimum",
-      "citation": "G. Reinelt, TSPLIB, symmetric traveling salesman instances and optimal values",
-      "citation_url": "https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/tsp/TSP-BEST.html",
-      "year": null,
-      "notes": null
-    },
+    "verified": null,
     "results": {
       "traveling-salesman-problem": {
         "lower_bound": 10628,
         "upper_bound": 10628,
         "optimum": 10628,
         "bks": 10628,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": null
       }
+    },
+    "reported_optimum": null,
+    "bks": 10628,
+    "source_reviewed_on": null,
+    "sourced": {
+      "value": 10628,
+      "value_type": "proven-optimum",
+      "citation": "G. Reinelt, TSPLIB, symmetric traveling salesman instances and optimal values",
+      "citation_url": "https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/tsp/TSP-BEST.html",
+      "year": null,
+      "notes": null
     }
   }
 }

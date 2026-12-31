@@ -46,14 +46,16 @@
         "upper_bound": 443,
         "optimum": null,
         "bks": 443,
-        "status": "upper-bound"
+        "status": "upper-bound",
+        "reported_optimum": null
       },
       "maximum-independent-set": {
         "lower_bound": 57,
         "upper_bound": null,
         "optimum": null,
         "bks": 57,
-        "status": "lower-bound"
+        "status": "lower-bound",
+        "reported_optimum": null
       }
     }
   },

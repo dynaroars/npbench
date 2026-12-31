@@ -49,25 +49,30 @@
     "optimum": 1731,
     "lower_bound": 1731,
     "upper_bound": 1731,
-    "status": "verified-proven-optimum",
+    "status": "sourced-proven-optimum",
     "solution_source": "https://github.com/dynaroars/npbench/blob/master/instances/spanning_tree/SHRD-Graphs/bestSolutions.txt#L390",
     "last_verified": null,
-    "verified": {
-      "value": 1731,
-      "value_type": "proven-optimum",
-      "citation": "Ernst, Krishnamoorthy and Sharaiha (2001), archived bestSolutions.txt",
-      "citation_url": "https://github.com/dynaroars/npbench/blob/master/instances/spanning_tree/SHRD-Graphs/bestSolutions.txt#L390",
-      "year": 2001,
-      "notes": null
-    },
+    "verified": null,
     "results": {
       "degree-constrained-spanning-tree": {
         "lower_bound": 1731,
         "upper_bound": 1731,
         "optimum": 1731,
         "bks": 1731,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": null
       }
+    },
+    "reported_optimum": null,
+    "bks": 1731,
+    "source_reviewed_on": null,
+    "sourced": {
+      "value": 1731,
+      "value_type": "proven-optimum",
+      "citation": "Ernst, Krishnamoorthy and Sharaiha (2001), archived bestSolutions.txt",
+      "citation_url": "https://github.com/dynaroars/npbench/blob/master/instances/spanning_tree/SHRD-Graphs/bestSolutions.txt#L390",
+      "year": 2001,
+      "notes": null
     }
   },
   "tags": [],

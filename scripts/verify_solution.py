@@ -11,50 +11,41 @@ A `.sol` file (DIMACS-style `s cqu N` + `v idx` lines) or a plain text
 file with one vertex-id (or "vertex:color" for coloring) per line are
 both accepted.
 
-Known historical quirk this tool handles explicitly rather than
-silently: some DIMACS-era solution certificates are 0-indexed while the
-graph files they describe are 1-indexed vertex sets (see clique.org's
-own note about an "off-by-one error" in some Additional_cliques
-comments). Rather than assume one convention, this tool tries the
-candidate set as-is AND shifted by +1, and reports which (if either)
-produces a feasible solution.
+Use --shift 1 to check a zero-based certificate against a one-based graph.
 """
 import argparse
-import os
 import re
 import sys
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from parse_graph import load_graph_edges  # noqa: E402
+from parse_graph import load_graph_edges
 
 
 def parse_candidate_vertices(path):
-    """Parse a .sol-style file or a plain list into a set of vertex ids,
-    or (for coloring) a dict vertex -> color."""
     vertices = []
     coloring = {}
-    with open(path, "r", errors="replace") as f:
-        for line in f:
-            line = line.strip()
-            if not line or line.startswith("c"):
+    declared = None
+    with open(path) as stream:
+        for i, raw in enumerate(stream, 1):
+            line = raw.strip()
+            if not line or line.split()[0] == "c":
                 continue
-            if line.startswith("v"):
-                parts = line.split()
-                if len(parts) >= 2:
-                    try:
-                        vertices.append(int(parts[1]))
-                    except ValueError:
-                        pass
-                continue
-            if line.startswith("s"):
-                continue
-            m = re.match(r"^(\d+)\s*[:,]\s*(\d+)$", line)
-            if m:
-                coloring[int(m.group(1))] = int(m.group(2))
-                continue
-            m2 = re.match(r"^\d+$", line)
-            if m2:
-                vertices.append(int(line))
+            if match := re.fullmatch(r"s\s+cqu\s+(\d+)", line):
+                if declared is not None or vertices or coloring:
+                    raise ValueError(f"Unexpected status at line {i}")
+                declared = int(match[1])
+            elif match := re.fullmatch(r"(?:v\s+)?(\d+)", line):
+                vertices.append(int(match[1]))
+            elif match := re.fullmatch(r"(\d+)\s*[:,]\s*(\d+)", line):
+                vertex = int(match[1])
+                if vertex in coloring:
+                    raise ValueError(f"Duplicate assignment at line {i}")
+                coloring[vertex] = int(match[2])
+            else:
+                raise ValueError(f"Malformed candidate at line {i}")
+    if declared is not None and (coloring or declared != len(vertices)):
+        raise ValueError("Invalid declared solution size")
+    if len(set(vertices)) != len(vertices) or (vertices and coloring):
+        raise ValueError("Duplicate IDs or mixed solution formats")
     return vertices, coloring
 
 
@@ -87,7 +78,9 @@ def is_vertex_cover(vertex_set, edges):
 def is_proper_coloring(coloring, edges):
     for e in edges:
         u, v = tuple(e)
-        if u in coloring and v in coloring and coloring[u] == coloring[v]:
+        if u not in coloring or v not in coloring:
+            return False, "missing endpoint"
+        if coloring[u] == coloring[v]:
             return False, f"edge ({u}, {v}) has both endpoints colored {coloring[u]}"
     return True, None
 
@@ -114,21 +107,22 @@ def main():
     ap.add_argument("solution_file")
     ap.add_argument("--problem", required=True,
                      choices=["clique", "independent-set", "vertex-cover", "coloring"])
+    ap.add_argument("--shift", type=int, default=0, choices=(-1,0,1), help="Add this offset to candidate vertex IDs")
     args = ap.parse_args()
-
-    num_vertices, edges, self_loops = load_graph_edges(args.graph_file)
-    vertex_list, coloring = parse_candidate_vertices(args.solution_file)
-
-    if self_loops:
-        print(f"NOTE: graph has {len(self_loops)} self-loop vertices; ignored for verification.",
-              file=sys.stderr)
+    try:
+        num_vertices, edges, _ = load_graph_edges(args.graph_file, strict=True)
+        vertex_list, coloring = parse_candidate_vertices(args.solution_file)
+    except (ValueError, OSError) as error:
+        ap.error(str(error))
+    if args.shift:
+        coloring = {v+args.shift:c for v,c in coloring.items()}
 
     if args.problem == "coloring":
         if not coloring:
             print("ERROR: --problem coloring requires 'vertex:color' lines in the solution file.",
                   file=sys.stderr)
             return 2
-        if num_vertices is None or set(coloring) != set(range(1, num_vertices + 1)):
+        if len(coloring) != num_vertices or min(coloring) != 1 or max(coloring) != num_vertices:
             print(f"INVALID: expected exactly vertices 1 through {num_vertices}")
             return 1
         ok, reason = is_proper_coloring(coloring, edges)
@@ -141,26 +135,13 @@ def main():
         print("ERROR: no candidate vertices parsed from solution file.", file=sys.stderr)
         return 2
 
-    results = []
-    for shift in (0, 1, -1):
-        r = try_indexing(vertex_list, shift, num_vertices, edges, args.problem)
-        if r is not None:
-            results.append(r)
-
-    if not results:
-        print("ERROR: candidate vertex ids are out of range for this graph "
-              "under every indexing convention tried.", file=sys.stderr)
-        return 2
-
-    any_valid = False
-    for r in results:
-        label = {0: "as-is", 1: "+1 shifted", -1: "-1 shifted"}[r["shift"]]
-        status = "VALID" if r["valid"] else f"INVALID ({r['reason']})"
-        print(f"[{label}] size={r['size']} {args.problem}: {status}")
-        any_valid = any_valid or r["valid"]
-
-    if not any_valid:
+    result = try_indexing(vertex_list, args.shift, num_vertices, edges, args.problem)
+    if result is None:
+        ap.error("Vertex IDs outside the graph")
+    if not result["valid"]:
+        print(f"INVALID: {result['reason']}")
         return 1
+    print(f"VALID {args.problem}, size={result['size']}, shift={args.shift}")
     return 0
 
 

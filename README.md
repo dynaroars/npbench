@@ -6,7 +6,7 @@ Classic DIMACS benchmarks, modern challenge datasets, known solutions,
 provenance, and machine-readable metadata for classical and modern
 NP-hard graph/combinatorial optimization problems.
 
-[Browse the original collections](https://npbench.roars.dev/) or [search the public catalog](https://npbench.roars.dev/search/).
+[Search the public catalog](https://npbench.roars.dev/) or [browse the original collections](legacy.html).
 
 ## What this is
 
@@ -66,7 +66,8 @@ docs/, *.org, *.html   Legacy hand-maintained pages (being superseded by the cat
 
 ## Machine-readable metadata
 
-Everything under `catalog/` is generated, not hand-edited:
+Record new citations and values in `catalog/result-sources.json`.
+The build generates the following files.
 
 ```text
 catalog/inventory.json          every file: path, size, SHA-256
@@ -118,15 +119,32 @@ published pip package — see `TODO.md` Task 34):
 ```python
 import npbench
 hits = npbench.search(problem="maximum-clique", min_vertices=1000)
-inst = npbench.get("DSJC500.5")   # raises if the name is ambiguous
+inst = npbench.get("dimacs-color-coloring-dsjc500-dsjc500-5-col")
 path = npbench.path(inst["id"])
 ```
 
 `scripts/verify_solution.py` independently checks *feasibility* (not
 optimality) of a candidate clique/independent-set/vertex-cover/coloring
-solution against a hosted graph — it does not just trust a claimed value.
+solution against an unweighted DIMACS graph.
+The verifier expects one-based vertex IDs.
+Pass `--shift 1` for a zero-based certificate.
+The verifier rejects loops and unsupported graph formats.
+
+## Shared theme
+
+NPBench follows the system color scheme.
+Like CSPicks, it keeps an unchanged copy of the VietProfs stylesheet in `search/assets/vietprofs/`.
+The stylesheet belongs to VietProfs and retains its original terms.
+Keep NPBench-specific rules in `search/assets/app.css`.
+To refresh the shared styles from this checkout, run
+
+```sh
+cp ../../vietprofs/src/roars-ui.css search/assets/vietprofs/
+```
 
 ## Search and permalink pages
+
+Edit `scripts/search.html` and run `python3 scripts/build_pages.py` to rebuild both homepages, the static directories, the sitemap and crawler instructions.
 
 The [public search site](https://npbench.roars.dev/search/) and this working tree can describe different snapshots.
 Run the following command from the repository root to browse the generated instance pages and results in your checkout.

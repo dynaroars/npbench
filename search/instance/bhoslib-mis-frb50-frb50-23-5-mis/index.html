@@ -2,37 +2,41 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#15181c" media="(prefers-color-scheme: dark)" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>frb50-23-5 — minimum-vertex-cover Benchmark | NPBench</title>
-<meta name="description" content="frb50-23-5 minimum-vertex-cover, maximum-independent-set benchmark from bhoslib-mis: 1150 vertices, 80035 edges.">
-<link rel="canonical" href="https://dynaroars.github.io/npbench/search/instance/bhoslib-mis-frb50-frb50-23-5-mis/">
-<link rel="stylesheet" href="../../assets/app.css">
+<title>frb50-23-5.mis — Minimum Vertex Cover, Maximum Independent Set benchmark | NPBench</title>
+<meta name="description" content="frb50-23-5.mis from BHOSLIB / FRB (MIS/vertex-cover form). Minimum Vertex Cover, Maximum Independent Set benchmark. 1150 vertices. Maximum Independent Set reported optimum 50. Minimum Vertex Cover reported optimum 1100.">
+<link rel="canonical" href="https://npbench.roars.dev/search/instance/bhoslib-mis-frb50-frb50-23-5-mis/">
+
+<link rel="stylesheet" href="../../assets/app.css?v=roars1">
 </head>
 <body>
 <header class="hero" style="padding:1.5rem 1rem;">
-  <p class="tagline"><a href="../../index.html">&larr; Back to NPBench search</a></p>
+  <p class="tagline"><a href="../../../">&larr; Back to NPBench search</a></p>
 </header>
 <main style="display:block; max-width:900px;">
 
 <h1>frb50-23-5</h1>
-<p>minimum-vertex-cover, maximum-independent-set &middot; bhoslib-mis</p>
+<p>Minimum Vertex Cover, Maximum Independent Set &middot; bhoslib-mis</p>
 
 <h2>Downloads</h2>
 <p><a href="../../../instances/vertex_cover/benchmarks/frb50-23-mis/frb50-23-5.mis">Original file</a> (885511 bytes)
 &middot; <a href="../../api/instance/bhoslib-mis-frb50-frb50-23-5-mis.json">Metadata JSON</a></p>
 
 <h2 id="results">Known results</h2>
-<h3><a href="../../results/index.html#maximum-independent-set">maximum-independent-set</a></h3><p>Lower bound <strong>50</strong> · Upper bound <strong>50</strong> · Best known <strong>50</strong> · author-reported-optimum</p><p>author-reported-optimum 50 · <a href="https://rb-bench.github.io/benchmarks/hidden-opt-graph.html">K. Xu, BHOSLIB, hidden optima for graph problems</a></p><h3><a href="../../results/index.html#minimum-vertex-cover">minimum-vertex-cover</a></h3><p>Lower bound <strong>1100</strong> · Upper bound <strong>1100</strong> · Best known <strong>1100</strong> · author-reported-optimum</p><p>author-reported-optimum 1100 · <a href="https://rb-bench.github.io/benchmarks/hidden-opt-graph.html">K. Xu, BHOSLIB, hidden optima for graph problems</a></p>
+<h3 id="sources-maximum-independent-set"><a href="../../results/#maximum-independent-set">Maximum Independent Set</a></h3><div class="evidence"><p>Best known <strong>50</strong></p><p>Solver <strong>Not identified in the catalog</strong><br>The author reports an optimum. The catalog has no proof for this value.</p><article><strong>Author-reported optimum · 50</strong><br><a href="https://rb-bench.github.io/benchmarks/hidden-opt-graph.html">K. Xu, BHOSLIB, hidden optima for graph problems</a> · source reviewed 2026-12-31</article></div><h3 id="sources-minimum-vertex-cover"><a href="../../results/#minimum-vertex-cover">Minimum Vertex Cover</a></h3><div class="evidence"><p>Best known <strong>1100</strong></p><p>Solver <strong>Not identified in the catalog</strong><br>The author reports an optimum. The catalog has no proof for this value.</p><article><strong>Author-reported optimum · 1100</strong><br><a href="https://rb-bench.github.io/benchmarks/hidden-opt-graph.html">K. Xu, BHOSLIB, hidden optima for graph problems</a> · source reviewed 2026-12-31</article></div>
 
 <h2>Key facts</h2>
 <table><tr><th>Vertices</th><td>1150</td></tr>
 <tr><th>Edges (declared)</th><td>80035</td></tr>
 <tr><th>Unique undirected edges</th><td>80035</td></tr>
 <tr><th>Format</th><td>DIMACS (mis, ascii)</td></tr>
-<tr><th>Collection</th><td><a href="../../collection/bhoslib-mis/index.html">bhoslib-mis</a></td></tr>
-<tr><th>Family</th><td><a href="../../family/frb50/index.html">frb50</a></td></tr>
-<tr><th>Problem</th><td><a href="../../problem/minimum-vertex-cover/index.html">minimum-vertex-cover</a></td></tr>
-<tr><th>Problem</th><td><a href="../../problem/maximum-independent-set/index.html">maximum-independent-set</a></td></tr></table>
+<tr><th>Collection</th><td><a href="../../collection/bhoslib-mis/">bhoslib-mis</a></td></tr>
+<tr><th>Family</th><td><a href="../../family/frb50/">frb50</a></td></tr>
+<tr><th>Problem</th><td><a href="../../problem/minimum-vertex-cover/">Minimum Vertex Cover</a></td></tr>
+<tr><th>Problem</th><td><a href="../../problem/maximum-independent-set/">Maximum Independent Set</a></td></tr></table>
 
 <h2>Integrity</h2>
 <p>SHA-256: <code style="word-break:break-all;">c0cd4708e4213b782967a8cad715b8d4e912b040e5d8db227556166be5eec259</code></p>
@@ -41,10 +45,10 @@
 <p>None recorded.</p>
 
 <h2>Related transformations</h2>
-<ul><li><strong>complement_of</strong>: <a href="../bhoslib-clique-frb50-frb50-23-5-clq-b/index.html">frb50-23-5</a><br><small>This graph is the complement of the named clique instance(s): alpha(G) = omega(complement(G)) and tau(G) = |V| - alpha(G) (TODO.md §10/§52).</small></li></ul>
+<ul><li><strong>complement_of</strong>: <a href="../bhoslib-clique-frb50-frb50-23-5-clq-b/">frb50-23-5</a><br><small>This graph is the complement of the named clique instance(s): alpha(G) = omega(complement(G)) and tau(G) = |V| - alpha(G) (TODO.md §10/§52).</small></li></ul>
 
 <h2>Related instances (same family)</h2>
-<ul><li><a href="../bhoslib-clique-frb50-frb50-23-1-clq-b/index.html">frb50-23-1</a> (bhoslib-clique)</li><li><a href="../bhoslib-clique-frb50-frb50-23-2-clq-b/index.html">frb50-23-2</a> (bhoslib-clique)</li><li><a href="../bhoslib-clique-frb50-frb50-23-3-clq-b/index.html">frb50-23-3</a> (bhoslib-clique)</li><li><a href="../bhoslib-clique-frb50-frb50-23-4-clq-b/index.html">frb50-23-4</a> (bhoslib-clique)</li><li><a href="../bhoslib-clique-frb50-frb50-23-5-clq-b/index.html">frb50-23-5</a> (bhoslib-clique)</li><li><a href="../bhoslib-mis-frb50-frb50-23-1-mis/index.html">frb50-23-1</a> (bhoslib-mis)</li><li><a href="../bhoslib-mis-frb50-frb50-23-2-mis/index.html">frb50-23-2</a> (bhoslib-mis)</li><li><a href="../bhoslib-mis-frb50-frb50-23-3-mis/index.html">frb50-23-3</a> (bhoslib-mis)</li><li><a href="../bhoslib-mis-frb50-frb50-23-4-mis/index.html">frb50-23-4</a> (bhoslib-mis)</li></ul>
+<ul><li><a href="../bhoslib-clique-frb50-frb50-23-1-clq-b/">frb50-23-1</a> (bhoslib-clique)</li><li><a href="../bhoslib-clique-frb50-frb50-23-2-clq-b/">frb50-23-2</a> (bhoslib-clique)</li><li><a href="../bhoslib-clique-frb50-frb50-23-3-clq-b/">frb50-23-3</a> (bhoslib-clique)</li><li><a href="../bhoslib-clique-frb50-frb50-23-4-clq-b/">frb50-23-4</a> (bhoslib-clique)</li><li><a href="../bhoslib-clique-frb50-frb50-23-5-clq-b/">frb50-23-5</a> (bhoslib-clique)</li><li><a href="../bhoslib-mis-frb50-frb50-23-1-mis/">frb50-23-1</a> (bhoslib-mis)</li><li><a href="../bhoslib-mis-frb50-frb50-23-2-mis/">frb50-23-2</a> (bhoslib-mis)</li><li><a href="../bhoslib-mis-frb50-frb50-23-3-mis/">frb50-23-3</a> (bhoslib-mis)</li><li><a href="../bhoslib-mis-frb50-frb50-23-4-mis/">frb50-23-4</a> (bhoslib-mis)</li></ul>
 </main>
 <footer>
   <p>Generated from <code>catalog/instances.json</code> —

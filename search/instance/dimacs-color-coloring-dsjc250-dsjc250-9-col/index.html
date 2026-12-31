@@ -2,36 +2,40 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#15181c" media="(prefers-color-scheme: dark)" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DSJC250.9 — graph-coloring Benchmark | NPBench</title>
-<meta name="description" content="DSJC250.9 graph-coloring benchmark from dimacs-color-coloring: 250 vertices, 27897 edges.">
-<link rel="canonical" href="https://dynaroars.github.io/npbench/search/instance/dimacs-color-coloring-dsjc250-dsjc250-9-col/">
-<link rel="stylesheet" href="../../assets/app.css">
+<title>DSJC250.9.col — Graph Coloring benchmark | NPBench</title>
+<meta name="description" content="DSJC250.9.col from DIMACS II / COLOR02-04 Graph Coloring (ascii). Graph Coloring benchmark. 250 vertices. Graph Coloring optimum 72.">
+<link rel="canonical" href="https://npbench.roars.dev/search/instance/dimacs-color-coloring-dsjc250-dsjc250-9-col/">
+
+<link rel="stylesheet" href="../../assets/app.css?v=roars1">
 </head>
 <body>
 <header class="hero" style="padding:1.5rem 1rem;">
-  <p class="tagline"><a href="../../index.html">&larr; Back to NPBench search</a></p>
+  <p class="tagline"><a href="../../../">&larr; Back to NPBench search</a></p>
 </header>
 <main style="display:block; max-width:900px;">
 
 <h1>DSJC250.9</h1>
-<p>graph-coloring &middot; dimacs-color-coloring</p>
+<p>Graph Coloring &middot; dimacs-color-coloring</p>
 
 <h2>Downloads</h2>
 <p><a href="../../../instances/coloring/graph_color/DSJC250.9.col">Original file</a> (255403 bytes)
 &middot; <a href="../../api/instance/dimacs-color-coloring-dsjc250-dsjc250-9-col.json">Metadata JSON</a></p>
 
 <h2 id="results">Known results</h2>
-<h3><a href="../../results/index.html#graph-coloring">graph-coloring</a></h3><p>Lower bound <strong>72</strong> · Upper bound <strong>72</strong> · Best known <strong>72</strong> · proven-optimum</p><p>proven-optimum 72 · <a href="https://arxiv.org/abs/2606.08356">M. Zheng, R. Baldacci, F. Furini, and Q. Wu, &quot;Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results&quot;, arXiv:2606.08356 (2026), Table EC.2 (LB=UB=72).</a></p><details><summary>Source notes</summary>Legacy value was unknown (&#x27;?&#x27;). Current literature reports chromatic number proven exactly at 72.</details><p>proven-optimum 72 · <a href="https://arxiv.org/pdf/2606.08356#page=43">M. Zheng, R. Baldacci, F. Furini and Q. Wu, Advancing Branch-and-Price for Graph Coloring, Table EC.2</a> (2026) · solution by BPCOL+ · proof by BPCOL+</p><h4>Archived trials</h4><p>Gap counts vertices short or extra colors. A negative gap needs review. Hit times require a trace.</p><div class="table-wrap"><table><thead><tr><th>Solver</th><th>Mode</th><th>Threads</th><th>Budget (s)</th><th>Best</th><th>Median</th><th>Gap</th><th>Hits</th><th>First hit (s)</th><th>Best seed</th><th>Elapsed (s)</th><th>Review</th><th>Witness</th></tr></thead><tbody><tr><td>HybridEA</td><td>—</td><td>1</td><td>1</td><td>73</td><td>73</td><td>1</td><td>0/5</td><td>—</td><td>1</td><td>1.0023</td><td>—</td><td><a href="../../../reports/coloring-trials.csv">coloring-trials.csv, line 22</a></td></tr><tr><td>colorbee</td><td>—</td><td>1</td><td>1</td><td>73</td><td>73</td><td>1</td><td>0/5</td><td>—</td><td>1</td><td>1.0009</td><td>—</td><td><a href="../../../reports/coloring-trials.csv">coloring-trials.csv, line 23</a></td></tr></tbody></table></div><p>Historical table entry (unverified) <code>?</code></p>
+<h3 id="sources-graph-coloring"><a href="../../results/#graph-coloring">Graph Coloring</a></h3><div class="evidence"><p>Best known <strong>72</strong> · Proven bound <strong>≥72</strong> · Gap <strong>0</strong></p><p>Solver <strong>BPCOL+</strong><br>Proof Solver <strong>BPCOL+</strong></p><article><strong>Optimality source · 72</strong><br><a href="https://arxiv.org/abs/2606.08356">M. Zheng, R. Baldacci, F. Furini, and Q. Wu, &quot;Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results&quot;, arXiv:2606.08356 (2026), Table EC.2 (LB=UB=72).</a><details><summary>Source notes</summary>Legacy value was unknown (&#x27;?&#x27;). Current literature reports chromatic number proven exactly at 72.</details></article><article><strong>Optimality source · 72</strong> · solution by BPCOL+ · proof by BPCOL+<br><a href="https://arxiv.org/pdf/2606.08356#page=43">M. Zheng, R. Baldacci, F. Furini and Q. Wu, Advancing Branch-and-Price for Graph Coloring, Table EC.2</a> (2026) · source reviewed 2026-12-31</article></div><h4>Archived trials</h4><p>Gap counts vertices short or extra colors. A negative gap needs review. Hit times require a trace.</p><div class="table-wrap"><table><thead><tr><th>Solver</th><th>Mode</th><th>Threads</th><th>Budget (s)</th><th>Best</th><th>Median</th><th>Gap</th><th>Hits</th><th>First hit (s)</th><th>Best seed</th><th>Elapsed (s)</th><th>Review</th><th>Witness</th></tr></thead><tbody><tr><td>HybridEA</td><td>—</td><td>1</td><td>1</td><td>73</td><td>73</td><td>1</td><td>0/5</td><td>—</td><td>1</td><td>1.0023</td><td>—</td><td><a href="../../../reports/coloring-trials.csv">coloring-trials.csv, line 22</a></td></tr><tr><td>colorbee</td><td>—</td><td>1</td><td>1</td><td>73</td><td>73</td><td>1</td><td>0/5</td><td>—</td><td>1</td><td>1.0009</td><td>—</td><td><a href="../../../reports/coloring-trials.csv">coloring-trials.csv, line 23</a></td></tr></tbody></table></div><p>Historical table entry (unverified) <code>?</code></p>
 
 <h2>Key facts</h2>
 <table><tr><th>Vertices</th><td>250</td></tr>
 <tr><th>Edges (declared)</th><td>27897</td></tr>
 <tr><th>Unique undirected edges</th><td>27897</td></tr>
 <tr><th>Format</th><td>DIMACS (col, ascii)</td></tr>
-<tr><th>Collection</th><td><a href="../../collection/dimacs-color-coloring/index.html">dimacs-color-coloring</a></td></tr>
-<tr><th>Family</th><td><a href="../../family/dsjc250/index.html">DSJC250</a></td></tr>
-<tr><th>Problem</th><td><a href="../../problem/graph-coloring/index.html">graph-coloring</a></td></tr></table>
+<tr><th>Collection</th><td><a href="../../collection/dimacs-color-coloring/">dimacs-color-coloring</a></td></tr>
+<tr><th>Family</th><td><a href="../../family/dsjc250/">DSJC250</a></td></tr>
+<tr><th>Problem</th><td><a href="../../problem/graph-coloring/">Graph Coloring</a></td></tr></table>
 
 <h2>Integrity</h2>
 <p>SHA-256: <code style="word-break:break-all;">1b90f811e4d44f8937075865790b845e986b08b9da53caea57b2adf1c57383e7</code></p>
@@ -43,7 +47,7 @@
 <p>None recorded.</p>
 
 <h2>Related instances (same family)</h2>
-<ul><li><a href="../color-bandwidth-multicoloring-dsjc250-dsjc250-1g-col/index.html">DSJC250.1g</a> (color-bandwidth-multicoloring)</li><li><a href="../color-bandwidth-multicoloring-dsjc250-dsjc250-1gb-col/index.html">DSJC250.1gb</a> (color-bandwidth-multicoloring)</li><li><a href="../color-bandwidth-multicoloring-dsjc250-dsjc250-5g-col/index.html">DSJC250.5g</a> (color-bandwidth-multicoloring)</li><li><a href="../color-bandwidth-multicoloring-dsjc250-dsjc250-5gb-col/index.html">DSJC250.5gb</a> (color-bandwidth-multicoloring)</li><li><a href="../color-bandwidth-multicoloring-dsjc250-dsjc250-9g-col/index.html">DSJC250.9g</a> (color-bandwidth-multicoloring)</li><li><a href="../color-bandwidth-multicoloring-dsjc250-dsjc250-9gb-col/index.html">DSJC250.9gb</a> (color-bandwidth-multicoloring)</li><li><a href="../dimacs-color-coloring-dsjc250-dsjc250-1-col/index.html">DSJC250.1</a> (dimacs-color-coloring)</li><li><a href="../dimacs-color-coloring-dsjc250-dsjc250-5-col/index.html">DSJC250.5</a> (dimacs-color-coloring)</li><li><a href="../dimacs-color-coloring-dsjc250-dsjc250-1-col-b/index.html">DSJC250.1</a> (dimacs-color-coloring)</li><li><a href="../dimacs-color-coloring-dsjc250-dsjc250-5-col-b/index.html">DSJC250.5</a> (dimacs-color-coloring)</li></ul>
+<ul><li><a href="../color-bandwidth-multicoloring-dsjc250-dsjc250-1g-col/">DSJC250.1g</a> (color-bandwidth-multicoloring)</li><li><a href="../color-bandwidth-multicoloring-dsjc250-dsjc250-1gb-col/">DSJC250.1gb</a> (color-bandwidth-multicoloring)</li><li><a href="../color-bandwidth-multicoloring-dsjc250-dsjc250-5g-col/">DSJC250.5g</a> (color-bandwidth-multicoloring)</li><li><a href="../color-bandwidth-multicoloring-dsjc250-dsjc250-5gb-col/">DSJC250.5gb</a> (color-bandwidth-multicoloring)</li><li><a href="../color-bandwidth-multicoloring-dsjc250-dsjc250-9g-col/">DSJC250.9g</a> (color-bandwidth-multicoloring)</li><li><a href="../color-bandwidth-multicoloring-dsjc250-dsjc250-9gb-col/">DSJC250.9gb</a> (color-bandwidth-multicoloring)</li><li><a href="../dimacs-color-coloring-dsjc250-dsjc250-1-col/">DSJC250.1</a> (dimacs-color-coloring)</li><li><a href="../dimacs-color-coloring-dsjc250-dsjc250-5-col/">DSJC250.5</a> (dimacs-color-coloring)</li><li><a href="../dimacs-color-coloring-dsjc250-dsjc250-1-col-b/">DSJC250.1</a> (dimacs-color-coloring)</li><li><a href="../dimacs-color-coloring-dsjc250-dsjc250-5-col-b/">DSJC250.5</a> (dimacs-color-coloring)</li></ul>
 </main>
 <footer>
   <p>Generated from <code>catalog/instances.json</code> —

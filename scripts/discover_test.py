@@ -29,7 +29,26 @@ class DiscoveryTest(unittest.TestCase):
         )
         result = discover.merge([], rows)
         self.assertEqual([r["doi"] for r in result], ["10.1234/new"])
+        self.assertEqual(result[0]["related"][0]["doi"], "10.1234/old")
         self.assertEqual(discover.merge(result, rows), result)
+        self.assertEqual(discover.merge(result, {}), result)
+
+    def test_invalid_records_and_partial_outage(self):
+        records = {"data": [
+            {"attributes": {"doi": "10.1111/empty", "titles": []}},
+            {"attributes": {"doi": "10.1111/test", "titles": [{"title": "Max&ndash;Cut"}],
+                            "created": "2026-01-01"}},
+        ]}
+        with patch.object(discover, "request", return_value=records), patch("sys.stderr"):
+            self.assertEqual(list(discover.collect(discover.datasets)), ["10.1111/test"])
+        paper = {"DOI": "10.1111/p", "title": ["Graph coloring"],
+                 "created": {"date-time": "2026-01-01"}}
+        replies = [OSError("offline"), {"message": {"items": [paper]}}]
+        with patch.object(discover, "request", side_effect=replies), patch("time.sleep"), \
+             patch.object(discover, "TOPICS", dict(list(discover.TOPICS.items())[:2])), patch("sys.stderr"):
+            errors = []
+            self.assertIn("10.1111/p", discover.collect(discover.papers, errors))
+            self.assertTrue(errors)
 
     def test_outage(self):
         with tempfile.TemporaryDirectory() as root:

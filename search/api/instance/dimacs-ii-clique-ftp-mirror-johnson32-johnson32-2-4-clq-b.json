@@ -48,25 +48,30 @@
     "optimum": 16,
     "lower_bound": 16,
     "upper_bound": 16,
-    "status": "verified-proven-optimum",
+    "status": "sourced-proven-optimum",
     "solution_source": "https://optimization-online.org/wp-content/uploads/2018/07/6710.pdf#page=2",
-    "last_verified": "2026-12-31",
-    "verified": {
-      "value": 16,
-      "value_type": "proven-optimum",
-      "citation": "J. Walteros and A. Buchanan, Why is maximum clique often easy in practice?, Table 1",
-      "citation_url": "https://optimization-online.org/wp-content/uploads/2018/07/6710.pdf#page=2",
-      "year": 2018,
-      "notes": null
-    },
+    "last_verified": null,
+    "verified": null,
     "results": {
       "maximum-clique": {
         "lower_bound": 16,
         "upper_bound": 16,
         "optimum": 16,
         "bks": 16,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": null
       }
+    },
+    "reported_optimum": null,
+    "bks": 16,
+    "source_reviewed_on": "2026-12-31",
+    "sourced": {
+      "value": 16,
+      "value_type": "proven-optimum",
+      "citation": "J. Walteros and A. Buchanan, Why is maximum clique often easy in practice?, Table 1",
+      "citation_url": "https://optimization-online.org/wp-content/uploads/2018/07/6710.pdf#page=2",
+      "year": 2018,
+      "notes": null
     }
   },
   "tags": [],

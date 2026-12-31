@@ -6,6 +6,7 @@ on:
 
 permissions:
   contents: write
+  issues: read
 
 concurrency:
   group: npbench-discovery
@@ -15,7 +16,7 @@ jobs:
   discover:
     if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,9 +27,16 @@ jobs:
           ref: discovery
           path: feed
       - run: python3 -m unittest discover -s scripts -p 'discover_test.py'
+      - run: python3 -m unittest discover -s scripts -p 'submissions_test.py'
       - id: collect
         continue-on-error: true
         run: python3 -u scripts/discover.py feed/updates.json
+      - id: submissions
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 -u scripts/submissions.py feed/updates.json
       - name: Publish successful sources
         working-directory: feed
         run: |
@@ -39,5 +47,5 @@ jobs:
             git commit -m "Refresh NPBench discoveries"
             git push origin HEAD:discovery
           fi
-      - if: steps.collect.outcome == 'failure'
+      - if: steps.collect.outcome == 'failure' || steps.submissions.outcome == 'failure'
         run: exit 1

@@ -2,8 +2,10 @@ name: Validate catalog
 
 on:
   pull_request:
-  push:
-    branches: [master]
+  workflow_call:
+
+permissions:
+  contents: read
 
 jobs:
   validate:
@@ -20,28 +22,19 @@ jobs:
           python3 scripts/graph_identity.py
           python3 scripts/build_catalog.py
           python3 scripts/compare_results.py
-          git diff --exit-code -- catalog/ reports/comparisons.csv
-      - name: Validate search index is in sync with the catalog
+      - name: Rebuild all generated site directories in the disposable checkout
         run: |
+          rm -rf search/{api,instance,collection,problem,family,open,results}
           python3 scripts/build_search_index.py
-          git diff --exit-code -- search/assets/ || {
-            echo "::error::search/assets/*.json is out of date; run scripts/build_search_index.py and commit the result.";
-            exit 1;
-          }
-      - name: Validate generated pages are in sync with the catalog
-        run: |
           python3 scripts/build_pages.py
-          git diff --exit-code -- search/instance/ search/collection/ search/problem/ search/family/ search/open/ search/results/ search/sitemap.xml search/robots.txt || {
-            echo "::error::generated pages are out of date; run scripts/build_pages.py and commit the result.";
-            exit 1;
-          }
-      - name: Validate static API mirror is in sync with the catalog
-        run: |
           python3 scripts/build_api.py
-          git diff --exit-code -- search/api/ || {
-            echo "::error::search/api/*.json is out of date; run scripts/build_api.py and commit the result.";
-            exit 1;
-          }
+          python3 scripts/validate_catalog.py
+          changes=$(git status --porcelain --untracked-files=all -- catalog/ reports/comparisons.csv search/ index.html robots.txt sitemap.xml)
+          if [[ -n "$changes" ]]; then
+            echo "::error::Generated data or pages are stale"
+            echo "$changes"
+            exit 1
+          fi
       - uses: actions/checkout@v4
         with:
           repository: dynaroars/coloring
@@ -75,4 +68,4 @@ jobs:
           python3 scripts/verify_solution.py \
             instances/clique/DIMACS_FTP/c-fat200-1.clq.b \
             instances/clique/DIMACS_FTP/SOLUTIONS/c-fat200-1.sol \
-            --problem clique | grep -q VALID
+            --problem clique --shift 1

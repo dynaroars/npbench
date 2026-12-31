@@ -1,17 +1,64 @@
 """Check graph identity, result attribution, bounds and trial interpretation."""
 
+import json
 import tempfile
 import unittest
 from itertools import combinations
 from pathlib import Path
 
-from build_pages import result_summary
 from compare_results import compare, verify
 from graph_identity import adjacency, normalized
-from results import CLIQUE, COLOR, COVER, MIS, ROOT, derive, read, summarize
+from results import (
+    CLIQUE,
+    COLOR,
+    COVER,
+    MIS,
+    ROOT,
+    derive,
+    read,
+    result_summary,
+    summarize,
+)
 
 
 class ResultsTest(unittest.TestCase):
+    def test_reports_do_not_prove_bounds(self):
+        report = {"claimed_value": 30, "value_type": "author-reported-optimum"}
+        result = summarize([report], CLIQUE)
+        for key in ("lower_bound", "upper_bound", "optimum"):
+            self.assertIsNone(result[key])
+        self.assertEqual(result["reported_optimum"], 30)
+        improved = summarize([report, {"claimed_value": 31, "value_type": "lower-bound"}], CLIQUE)
+        self.assertEqual(improved["bks"], 31)
+        self.assertIsNone(improved["optimum"])
+        bounds = [{"claimed_value": 30, "value_type": k} for k in ("lower-bound", "upper-bound")]
+        self.assertEqual(summarize([report, *bounds], CLIQUE)["status"], "matching-bounds")
+
+    def test_objective_status(self):
+        import npbench
+        for problem in ("bandwidth-coloring", "multicoloring"):
+            expected = {i["id"] for i in read("instances.json")
+                        if i["solution"].get("results", {}).get(problem, {}).get("optimum") is not None}
+            actual = npbench.search(problem=problem, status="proven")
+            self.assertEqual({i["id"] for i in actual}, expected)
+
+    def test_family_links(self):
+        from urllib.parse import quote
+        facets = json.loads((ROOT / "search/assets/facets.json").read_text())
+        for family in read("families.json"):
+            link = "../../?family=" + quote(family["name"], safe="")
+            page = ROOT / "search/family" / family["id"] / "index.html"
+            self.assertIn(link, page.read_text())
+            self.assertEqual(facets["familyNames"][family["id"]], family["name"])
+
+    def test_cover_exports(self):
+        covers = [h for r in read("results.json") if r["problem"] == COVER
+                  for h in r["history"] if "cover_vertices" in h]
+        self.assertEqual(len(covers), 27)
+        for claim in covers:
+            self.assertEqual(len(set(claim["cover_vertices"])), claim["claimed_value"])
+            self.assertNotIn("witness", claim)
+
     def test_bounds(self):
         claims = [
             {"claimed_value": n, "value_type": k + "-bound"}
@@ -45,6 +92,25 @@ class ResultsTest(unittest.TestCase):
         self.assertEqual(
             summary(COLOR, (7, "author-reported-optimum")), (7, None, None, "Reported")
         )
+
+    def test_search_results_per_problem(self):
+        index = json.loads((ROOT / "search/assets/search-index.json").read_text())
+        by_id = {item["id"]: item for item in index}
+        self.assertEqual(len(by_id), len(read("instances.json")))
+        for row in read("results.json"):
+            for key in row["instances"]:
+                entry = by_id[key]["results"].get(row["problem"])
+                if not row["history"]:
+                    self.assertIsNone(entry)
+                    continue
+                self.assertEqual(entry["bks"], row["bks"])
+                self.assertEqual(entry["status"], row["status"])
+                if entry["optimal"] == "Reported":
+                    self.assertIsNone(entry["gap"])
+                    self.assertIsNone(entry["bound"])
+        berlin = by_id["tsplib-berlin52"]
+        self.assertEqual(berlin["size"], 52)
+        self.assertEqual(berlin["results"]["traveling-salesman-problem"]["bks"], 7542)
 
     def test_normalization(self):
         with tempfile.TemporaryDirectory() as temp:

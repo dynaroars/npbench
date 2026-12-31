@@ -50,25 +50,30 @@
     "optimum": 62,
     "lower_bound": 62,
     "upper_bound": 62,
-    "status": "verified-proven-optimum",
+    "status": "sourced-proven-optimum",
     "solution_source": "https://github.com/TJU-NSL/Datasets-Course/blob/main/4.5%20DIMACS%20benchmark%20set/4.5%20DIMACS%20benchmark%20set.htm",
-    "last_verified": "2026-12-31",
-    "verified": {
-      "value": 62,
-      "value_type": "proven-optimum",
-      "citation": "F. Mascia, DIMACS benchmark set, archived copy",
-      "citation_url": "https://github.com/TJU-NSL/Datasets-Course/blob/main/4.5%20DIMACS%20benchmark%20set/4.5%20DIMACS%20benchmark%20set.htm",
-      "year": null,
-      "notes": null
-    },
+    "last_verified": null,
+    "verified": null,
     "results": {
       "maximum-clique": {
         "lower_bound": 62,
         "upper_bound": 62,
         "optimum": 62,
         "bks": 62,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": null
       }
+    },
+    "reported_optimum": null,
+    "bks": 62,
+    "source_reviewed_on": "2026-12-31",
+    "sourced": {
+      "value": 62,
+      "value_type": "proven-optimum",
+      "citation": "F. Mascia, DIMACS benchmark set, archived copy",
+      "citation_url": "https://github.com/TJU-NSL/Datasets-Course/blob/main/4.5%20DIMACS%20benchmark%20set/4.5%20DIMACS%20benchmark%20set.htm",
+      "year": null,
+      "notes": null
     }
   },
   "tags": [],

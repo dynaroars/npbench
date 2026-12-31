@@ -48,25 +48,30 @@
     "optimum": 50,
     "lower_bound": 50,
     "upper_bound": 50,
-    "status": "verified-proven-optimum",
+    "status": "sourced-proven-optimum",
     "solution_source": "https://arxiv.org/pdf/1207.4616#page=25",
-    "last_verified": "2026-12-31",
-    "verified": {
-      "value": 50,
-      "value_type": "proven-optimum",
-      "citation": "P. Prosser, Exact Algorithms for Maximum Clique, Table 1",
-      "citation_url": "https://arxiv.org/pdf/1207.4616#page=25",
-      "year": 2012,
-      "notes": null
-    },
+    "last_verified": null,
+    "verified": null,
     "results": {
       "maximum-clique": {
         "lower_bound": 50,
         "upper_bound": 50,
         "optimum": 50,
         "bks": 50,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": null
       }
+    },
+    "reported_optimum": null,
+    "bks": 50,
+    "source_reviewed_on": "2026-12-31",
+    "sourced": {
+      "value": 50,
+      "value_type": "proven-optimum",
+      "citation": "P. Prosser, Exact Algorithms for Maximum Clique, Table 1",
+      "citation_url": "https://arxiv.org/pdf/1207.4616#page=25",
+      "year": 2012,
+      "notes": null
     }
   },
   "tags": [],

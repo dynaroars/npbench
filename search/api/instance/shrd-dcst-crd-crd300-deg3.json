@@ -49,25 +49,30 @@
     "optimum": 3634,
     "lower_bound": 3634,
     "upper_bound": 3634,
-    "status": "verified-proven-optimum",
+    "status": "sourced-proven-optimum",
     "solution_source": "https://doi.org/10.1023/A:1011977126230",
     "last_verified": null,
-    "verified": {
-      "value": 3634,
-      "value_type": "proven-optimum",
-      "citation": "A. T. Ernst, M. Krishnamoorthy, and Y. M. Sharaiha, \"Comparison of Algorithms for the Degree Constrained Minimum Spanning Tree\", Journal of Heuristics 7(6) (2001) 587-611.",
-      "citation_url": "https://doi.org/10.1023/A:1011977126230",
-      "year": 2001,
-      "notes": "Value marked '*' (proven optimal) in the paper's own bestSolutions.txt table; the deg-4 and deg-5 variants of crd300 give the identical value 3634, suggesting the degree-3 constraint is already non-binding relative to the unconstrained MST for this instance."
-    },
+    "verified": null,
     "results": {
       "degree-constrained-spanning-tree": {
         "lower_bound": 3634,
         "upper_bound": 3634,
         "optimum": 3634,
         "bks": 3634,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": null
       }
+    },
+    "reported_optimum": null,
+    "bks": 3634,
+    "source_reviewed_on": null,
+    "sourced": {
+      "value": 3634,
+      "value_type": "proven-optimum",
+      "citation": "A. T. Ernst, M. Krishnamoorthy, and Y. M. Sharaiha, \"Comparison of Algorithms for the Degree Constrained Minimum Spanning Tree\", Journal of Heuristics 7(6) (2001) 587-611.",
+      "citation_url": "https://doi.org/10.1023/A:1011977126230",
+      "year": 2001,
+      "notes": "Value marked '*' (proven optimal) in the paper's own bestSolutions.txt table; the deg-4 and deg-5 variants of crd300 give the identical value 3634, suggesting the degree-3 constraint is already non-binding relative to the unconstrained MST for this instance."
     }
   },
   "tags": [],

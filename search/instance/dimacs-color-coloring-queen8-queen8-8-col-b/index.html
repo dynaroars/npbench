@@ -2,36 +2,40 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#15181c" media="(prefers-color-scheme: dark)" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>queen8_8 — graph-coloring Benchmark | NPBench</title>
-<meta name="description" content="queen8_8 graph-coloring benchmark from dimacs-color-coloring: 64 vertices, 1456 edges.">
-<link rel="canonical" href="https://dynaroars.github.io/npbench/search/instance/dimacs-color-coloring-queen8-queen8-8-col-b/">
-<link rel="stylesheet" href="../../assets/app.css">
+<title>queen8_8.col.b — Graph Coloring benchmark | NPBench</title>
+<meta name="description" content="queen8_8.col.b from DIMACS II / COLOR02-04 Graph Coloring (ascii). Graph Coloring benchmark. 64 vertices. Graph Coloring optimum 9.">
+<link rel="canonical" href="https://npbench.roars.dev/search/instance/dimacs-color-coloring-queen8-queen8-8-col-b/">
+
+<link rel="stylesheet" href="../../assets/app.css?v=roars1">
 </head>
 <body>
 <header class="hero" style="padding:1.5rem 1rem;">
-  <p class="tagline"><a href="../../index.html">&larr; Back to NPBench search</a></p>
+  <p class="tagline"><a href="../../../">&larr; Back to NPBench search</a></p>
 </header>
 <main style="display:block; max-width:900px;">
 
 <h1>queen8_8</h1>
-<p>graph-coloring &middot; dimacs-color-coloring</p>
+<p>Graph Coloring &middot; dimacs-color-coloring</p>
 
 <h2>Downloads</h2>
 <p><a href="../../../instances/coloring/graph_color_bin_format/queen8_8.col.b">Original file</a> (464 bytes)
 &middot; <a href="../../api/instance/dimacs-color-coloring-queen8-queen8-8-col-b.json">Metadata JSON</a></p>
 
 <h2 id="results">Known results</h2>
-<h3><a href="../../results/index.html#graph-coloring">graph-coloring</a></h3><p>Lower bound <strong>9</strong> · Upper bound <strong>9</strong> · Best known <strong>9</strong> · proven-optimum</p><p>proven-optimum 9 · <a href="https://arxiv.org/pdf/2606.08356#page=43">M. Zheng, R. Baldacci, F. Furini and Q. Wu, Advancing Branch-and-Price for Graph Coloring, Table EC.2</a> (2026) · solution by BPCOL+ · proof by BPCOL+</p><h4>Archived trials</h4><p>Gap counts vertices short or extra colors. A negative gap needs review. Hit times require a trace.</p><div class="table-wrap"><table><thead><tr><th>Solver</th><th>Mode</th><th>Threads</th><th>Budget (s)</th><th>Best</th><th>Median</th><th>Gap</th><th>Hits</th><th>First hit (s)</th><th>Best seed</th><th>Elapsed (s)</th><th>Review</th><th>Witness</th></tr></thead><tbody><tr><td>HybridEA</td><td>—</td><td>1</td><td>1</td><td>9</td><td>9</td><td>0</td><td>5/5</td><td>—</td><td>1</td><td>1.0019</td><td>—</td><td><a href="../../../reports/coloring-trials.csv">coloring-trials.csv, line 132</a></td></tr><tr><td>colorbee</td><td>—</td><td>1</td><td>1</td><td>9</td><td>9</td><td>0</td><td>5/5</td><td>—</td><td>1</td><td>1.0169</td><td>—</td><td><a href="../../../reports/coloring-trials.csv">coloring-trials.csv, line 133</a></td></tr></tbody></table></div><p>Historical table entry (unverified) <code>9</code></p>
+<h3 id="sources-graph-coloring"><a href="../../results/#graph-coloring">Graph Coloring</a></h3><div class="evidence"><p>Best known <strong>9</strong> · Proven bound <strong>≥9</strong> · Gap <strong>0</strong></p><p>Solver <strong>BPCOL+</strong><br>Proof Solver <strong>BPCOL+</strong></p><article><strong>Optimality source · 9</strong> · solution by BPCOL+ · proof by BPCOL+<br><a href="https://arxiv.org/pdf/2606.08356#page=45">M. Zheng, R. Baldacci, F. Furini and Q. Wu, Advancing Branch-and-Price for Graph Coloring, Table EC.2</a> (2026) · source reviewed 2026-12-31</article></div><h4>Archived trials</h4><p>Gap counts vertices short or extra colors. A negative gap needs review. Hit times require a trace.</p><div class="table-wrap"><table><thead><tr><th>Solver</th><th>Mode</th><th>Threads</th><th>Budget (s)</th><th>Best</th><th>Median</th><th>Gap</th><th>Hits</th><th>First hit (s)</th><th>Best seed</th><th>Elapsed (s)</th><th>Review</th><th>Witness</th></tr></thead><tbody><tr><td>HybridEA</td><td>—</td><td>1</td><td>1</td><td>9</td><td>9</td><td>0</td><td>5/5</td><td>—</td><td>1</td><td>1.0019</td><td>—</td><td><a href="../../../reports/coloring-trials.csv">coloring-trials.csv, line 132</a></td></tr><tr><td>colorbee</td><td>—</td><td>1</td><td>1</td><td>9</td><td>9</td><td>0</td><td>5/5</td><td>—</td><td>1</td><td>1.0169</td><td>—</td><td><a href="../../../reports/coloring-trials.csv">coloring-trials.csv, line 133</a></td></tr></tbody></table></div><p>Historical table entry (unverified) <code>9</code></p>
 
 <h2>Key facts</h2>
 <table><tr><th>Vertices</th><td>64</td></tr>
 <tr><th>Edges (declared)</th><td>1456</td></tr>
 <tr><th>Unique undirected edges</th><td>728</td></tr>
 <tr><th>Format</th><td>DIMACS (b, binary)</td></tr>
-<tr><th>Collection</th><td><a href="../../collection/dimacs-color-coloring/index.html">dimacs-color-coloring</a></td></tr>
-<tr><th>Family</th><td><a href="../../family/queen8/index.html">queen8</a></td></tr>
-<tr><th>Problem</th><td><a href="../../problem/graph-coloring/index.html">graph-coloring</a></td></tr></table>
+<tr><th>Collection</th><td><a href="../../collection/dimacs-color-coloring/">dimacs-color-coloring</a></td></tr>
+<tr><th>Family</th><td><a href="../../family/queen8/">queen8</a></td></tr>
+<tr><th>Problem</th><td><a href="../../problem/graph-coloring/">Graph Coloring</a></td></tr></table>
 
 <h2>Integrity</h2>
 <p>SHA-256: <code style="word-break:break-all;">fd0ab3cd1618b28e5d42f6a100c21bf4dcde45176a21e489bae251a0318c0af4</code></p>
@@ -43,7 +47,7 @@
 <p>None recorded.</p>
 
 <h2>Related instances (same family)</h2>
-<ul><li><a href="../color-bandwidth-multicoloring-queen8-queen8-12g-col/index.html">queen8_12g</a> (color-bandwidth-multicoloring)</li><li><a href="../color-bandwidth-multicoloring-queen8-queen8-12gb-col/index.html">queen8_12gb</a> (color-bandwidth-multicoloring)</li><li><a href="../color-bandwidth-multicoloring-queen8-queen8-8g-col/index.html">queen8_8g</a> (color-bandwidth-multicoloring)</li><li><a href="../color-bandwidth-multicoloring-queen8-queen8-8gb-col/index.html">queen8_8gb</a> (color-bandwidth-multicoloring)</li><li><a href="../dimacs-color-coloring-queen8-queen8-12-col/index.html">queen8_12</a> (dimacs-color-coloring)</li><li><a href="../dimacs-color-coloring-queen8-queen8-8-col/index.html">queen8_8</a> (dimacs-color-coloring)</li><li><a href="../dimacs-color-coloring-queen8-queen8-12-col-b/index.html">queen8_12</a> (dimacs-color-coloring)</li></ul>
+<ul><li><a href="../color-bandwidth-multicoloring-queen8-queen8-12g-col/">queen8_12g</a> (color-bandwidth-multicoloring)</li><li><a href="../color-bandwidth-multicoloring-queen8-queen8-12gb-col/">queen8_12gb</a> (color-bandwidth-multicoloring)</li><li><a href="../color-bandwidth-multicoloring-queen8-queen8-8g-col/">queen8_8g</a> (color-bandwidth-multicoloring)</li><li><a href="../color-bandwidth-multicoloring-queen8-queen8-8gb-col/">queen8_8gb</a> (color-bandwidth-multicoloring)</li><li><a href="../dimacs-color-coloring-queen8-queen8-12-col/">queen8_12</a> (dimacs-color-coloring)</li><li><a href="../dimacs-color-coloring-queen8-queen8-8-col/">queen8_8</a> (dimacs-color-coloring)</li><li><a href="../dimacs-color-coloring-queen8-queen8-12-col-b/">queen8_12</a> (dimacs-color-coloring)</li></ul>
 </main>
 <footer>
   <p>Generated from <code>catalog/instances.json</code> —

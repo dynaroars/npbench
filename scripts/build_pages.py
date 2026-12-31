@@ -10,7 +10,7 @@ Output layout (mirrors the URL scheme sketched in TODO §27-30):
     search/collection/<id>/index.html
     search/problem/<id>/index.html
     search/family/<id>/index.html
-plus search/sitemap.xml and search/robots.txt.
+plus sitemap.xml and robots.txt.
 """
 import csv
 from collections import defaultdict
@@ -19,17 +19,22 @@ import html
 import json
 import os
 import sys
+from urllib.parse import quote
 
-from results import MAXIMIZE
+from results import result_credits, result_summary
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SEARCH_DIR = os.path.join(ROOT, "search")
-SITE_BASE = "https://dynaroars.github.io/npbench/search"  # best-known current deploy base
+SITE_ROOT = "https://npbench.roars.dev"
+SITE_BASE = SITE_ROOT + "/search"
 
 
 def load(name):
     with open(os.path.join(ROOT, "catalog", name)) as f:
         return json.load(f)
+
+
+PROBLEM_NAMES = {p["id"]: p["name"] for p in load("problems.json")}
 
 
 def esc(s):
@@ -40,15 +45,19 @@ PAGE_HEAD = """<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#15181c" media="(prefers-color-scheme: dark)" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{description}">
 <link rel="canonical" href="{canonical}">
-<link rel="stylesheet" href="{css_path}assets/app.css">
+{metadata}
+<link rel="stylesheet" href="{css_path}assets/app.css?v=roars1">
 </head>
 <body>
 <header class="hero" style="padding:1.5rem 1rem;">
-  <p class="tagline"><a href="{root_path}index.html">&larr; Back to NPBench search</a></p>
+  <p class="tagline"><a href="{root_path}../">&larr; Back to NPBench search</a></p>
 </header>
 <main style="display:block; max-width:900px;">
 """
@@ -63,12 +72,24 @@ PAGE_FOOT = """</main>
 """
 
 
-def write_page(path, title, description, canonical, depth, body):
+def structured_data(record):
+    payload = json.dumps({"@context": "https://schema.org", **record}, ensure_ascii=False)
+    return '<script type="application/ld+json">' + payload.replace("<", r"\u003c") + "</script>"
+
+
+def write_page(path, title, description, canonical, depth, body, dataset=None):
     css_path = "../" * depth
     root_path = "../" * depth
+    metadata = ""
+    if dataset is not None:
+        metadata = structured_data({
+            "@type": "Dataset", "@id": canonical, "url": canonical, "description": description,
+            "includedInDataCatalog": {"@type": "DataCatalog", "name": "NPBench", "url": SITE_ROOT + "/"},
+            **dataset,
+        })
     content = (
         PAGE_HEAD.format(title=esc(title), description=esc(description),
-                          canonical=canonical, css_path=css_path, root_path=root_path)
+                          canonical=esc(canonical), css_path=css_path, root_path=root_path, metadata=metadata)
         + body
         + PAGE_FOOT
     )
@@ -85,20 +106,6 @@ def table(head, rows):
     )
 
 
-def result_summary(r):
-    """Pair a feasible value with the bound that limits further improvement."""
-    best = r["bks"]
-    if r["status"] == "author-reported-optimum":
-        return best, None, None, "Reported"
-    maximize = r["problem"] in MAXIMIZE
-    bound = r["upper_bound" if maximize else "lower_bound"]
-    limit = None if bound is None else f"{'≤' if maximize else '≥'}{bound}"
-    if best is None or bound is None:
-        return best, limit, None, "Unproven" if best is not None else None
-    gap = bound - best if maximize else best - bound
-    return best, limit, gap, "Yes" if gap == 0 else "Unproven"
-
-
 def result_pages():
     results = load("results.json")
     by_instance = defaultdict(list)
@@ -108,7 +115,7 @@ def result_pages():
             trials[row["problem"], row["sha256"]].append(row)
     parts = [
         """<h1>Benchmark results</h1>
-<p>Best known is the best feasible value in the cited sources.
+<p>Best known shows the best feasible value in the cited sources or an author report when no feasible value is documented.
 The proven bound limits how low (≥) or high (≤) the optimum can be.
 Gap is the difference between these values in objective units.</p>
 <p>A zero gap proves optimality.
@@ -126,31 +133,20 @@ A dash marks missing evidence.</p>
             for i in r["instances"]:
                 by_instance[i].append((r, runs))
             count += bool(r["history"])
-            names = []
-            for key in ("solver", "proof_solver"):
-                names.append(
-                    ", ".join(
-                        sorted(
-                            {
-                                s[key]
-                                for s in r["history"]
-                                if s.get(key)
-                                and not s.get("derived_from")
-                                and s["claimed_value"] == r["bks"]
-                            }
-                        )
-                    )
-                )
-            link = f'<a href="../instance/{r["instances"][0]}/index.html">{esc(r["name"])}</a>'
-            cells = [*result_summary(r), *names]
-            rows.append(
-                "<tr><td>"
-                + link
-                + "</td>"
-                + "".join(f"<td>{esc(v) or '—'}</td>" for v in cells)
-                + "</tr>"
-            )
-        label = problem.replace("-", " ").capitalize()
+            names = result_credits(r)
+            link = f'<a href="../instance/{r["instances"][0]}/">{esc(r["name"])}</a>'
+            cells = []
+            for key, value in zip(
+                ("best", "bound", "gap", "optimal", "solver", "proof"),
+                (*result_summary(r), *names),
+            ):
+                text = esc(value) or "—"
+                if text != "—" and key != "gap":
+                    href = f'../instance/{r["instances"][0]}/#sources-{problem}'
+                    text = f'<a href="{href}" title="View sources and solver credits">{text}</a>'
+                cells.append(f"<td>{text}</td>")
+            rows.append(f"<tr><td>{link}</td>{''.join(cells)}</tr>")
+        label = esc(PROBLEM_NAMES[problem])
         parts.append(f'<a href="#{problem}">{label} ({count}/{len(rows)})</a> ')
         sections.append(
             f'<h2 id="{problem}">{label}</h2>'
@@ -167,51 +163,108 @@ A dash marks missing evidence.</p>
                 rows,
             )
         )
-    parts.append("""<p>Counts show sourced rows out of all rows.
-Follow an instance link for citations and runs.
+    parts.append("""<p>Counts show sourced results out of distinct inputs for each problem.
+Equivalent graphs share one row here. Interactive search lists each file separately.
+Select a value or optimality status for sources and solver credits.
 Solver credits the best known solution.
 Proof Solver credits the proof of optimality.</p>""")
     write_page(
         os.path.join(SEARCH_DIR, "results", "index.html"),
         "Benchmark results | NPBench",
-        "Bounds, solver attribution and trial comparisons.",
+        "Compare best known solutions, proven bounds, optimality gaps, solvers and cited sources for optimization benchmarks. Download results as CSV or JSON.",
         SITE_BASE + "/results/",
         1,
         "".join(parts + sections),
+        dataset={
+            "name": "NPBench benchmark results",
+            "distribution": [
+                {"@type": "DataDownload", "contentUrl": SITE_BASE + "/api/results." + ext,
+                 "encodingFormat": mime}
+                for ext, mime in (("csv", "text/csv"), ("json", "application/json"))
+            ],
+        },
     )
     return by_instance
 
 
 def result_detail(r, runs):
     if not r["history"] and not runs:
-        return f"<p>{esc(r['problem'])} · No sourced result recorded.</p>"
+        return f"<p>{esc(PROBLEM_NAMES[r['problem']])} · No sourced result recorded.</p>"
     p = r["problem"]
-    out = f'<h3><a href="../../results/index.html#{p}">{esc(p)}</a></h3>'
-    out += (
-        f"<p>Lower bound <strong>{esc(r['lower_bound']) or '—'}</strong> · Upper bound <strong>{esc(r['upper_bound']) or '—'}</strong>"
-        f" · Best known <strong>{esc(r['bks']) or '—'}</strong> · {esc(r['status'])}</p>"
-    )
-    for s in r["history"]:
-        out += f'<p>{esc(s["value_type"])} {s["claimed_value"]} · <a href="{esc(s["citation_url"])}">{esc(s["citation"])}</a>'
+    out = f'<h3 id="sources-{p}"><a href="../../results/#{p}">{esc(PROBLEM_NAMES[p])}</a></h3>'
+    best, limit, gap, optimal = result_summary(r)
+    out += '<div class="evidence">'
+    out += f'<p>Best known <strong>{esc(best) or "—"}</strong>'
+    if limit:
+        out += f' · Proven bound <strong>{limit}</strong> · Gap <strong>{esc(gap) or "—"}</strong>'
+    out += '</p>'
+    solver, proof = result_credits(r)
+    out += f'<p>Solver <strong>{esc(solver) or "Not identified in the catalog"}</strong><br>'
+    if optimal == "Yes":
+        out += f'Proof Solver <strong>{esc(proof) or "Not identified in the catalog"}</strong>'
+    elif optimal == "Reported":
+        out += 'The author reports an optimum. The catalog has no proof for this value.'
+    else:
+        out += 'Optimality is unproven in the catalog.'
+    out += '</p>'
+    labels = {
+        "proven-optimum": "Optimality source",
+        "author-reported-optimum": "Author-reported optimum",
+        "lower-bound": "Lower bound",
+        "upper-bound": "Upper bound",
+    }
+
+    def priority(claim):
+        if claim["claimed_value"] == best and (
+            claim.get("solver") or claim["value_type"] == "proven-optimum"
+        ):
+            return 0
+        if claim["claimed_value"] in (r["lower_bound"], r["upper_bound"]):
+            return 1 if claim["claimed_value"] != best else 2
+        return 3
+
+    for s in sorted(r["history"], key=priority):
+        label = labels[s["value_type"]]
+        out += f'<article><strong>{label} · {s["claimed_value"]}</strong>'
+        if s.get("solver") and not s.get("derived_from"):
+            out += " · solution by " + esc(s["solver"])
+        if s.get("proof_solver") and not s.get("derived_from"):
+            out += " · proof by " + esc(s["proof_solver"])
+        out += f'<br><a href="{esc(s["citation_url"])}">{esc(s["citation"])}</a>'
         if s.get("year") and str(s["year"]) not in s["citation"]:
             out += f" ({s['year']})"
         if s.get("derived_from"):
             out += " · derived from " + esc(s["derived_from"])
+            if s.get("solver"):
+                out += " · original solver " + esc(s["solver"])
+            if s.get("proof_solver"):
+                out += " · original proof solver " + esc(s["proof_solver"])
+        if s["evidence"] == "checked-witness":
+            out += " · checked feasible solution"
+        elif s["evidence"] == "exact-computation":
+            out += " · exact computation"
+        if s.get("checked_on"):
+            out += " · source reviewed " + esc(s["checked_on"])
         if s.get("selected_items"):
             out += " · selected items (one-based) " + ", ".join(map(str, s["selected_items"]))
         if s.get("witness_url"):
             out += f' · <a href="{esc(s["witness_url"])}">certificate</a>'
-        if s.get("solver"):
-            out += " · solution by " + esc(s["solver"])
-        if s.get("proof_solver"):
-            out += " · proof by " + esc(s["proof_solver"])
+        if "cover_vertices" in s:
+            shift = s.get("source_vertex_shift", 0)
+            if shift:
+                out += f" · add {shift} to each source vertex ID"
+            out += " · take all vertices outside this independent set to obtain the cover"
+            vertices = s["cover_vertices"]
+            out += (f"<details><summary>Checked cover ({len(vertices)} vertices)</summary>"
+                    + "<pre>" + "\n".join(map(str, vertices)) + "</pre></details>")
         if s.get("witness"):
             out += f" · add {s['vertex_shift']} to each certificate ID"
-        out += "</p>"
         if s.get("notes"):
             out += (
                 f"<details><summary>Source notes</summary>{esc(s['notes'])}</details>"
             )
+        out += "</article>"
+    out += "</div>"
     if runs:
         rows = []
         for t in runs:
@@ -293,10 +346,10 @@ def instance_page(inst, families_by_name, collections_by_id, family_id_by_name, 
         rows.append(("Degree bound", graph["degree_bound"]))
     rows.append(("Format", f"{inst['format']['name']} ({inst['format']['variant']}, {inst['format']['encoding']})"))
     family_id = family_id_by_name.get(inst["family"], inst["family"])
-    rows.append(("Collection", f'<a href="{root_rel}collection/{inst["collection"]}/index.html">{esc(inst["collection"])}</a>'))
-    rows.append(("Family", f'<a href="{root_rel}family/{esc(family_id)}/index.html">{esc(inst["family"])}</a>'))
+    rows.append(("Collection", f'<a href="{root_rel}collection/{inst["collection"]}/">{esc(inst["collection"])}</a>'))
+    rows.append(("Family", f'<a href="{root_rel}family/{esc(family_id)}/">{esc(inst["family"])}</a>'))
     for p in inst["problem"]:
-        rows.append(("Problem", f'<a href="{root_rel}problem/{p}/index.html">{esc(p)}</a>'))
+        rows.append(("Problem", f'<a href="{root_rel}problem/{p}/">{esc(PROBLEM_NAMES[p])}</a>'))
 
     key_facts = "\n".join(f"<tr><th>{esc(k)}</th><td>{v}</td></tr>" for k, v in rows)
 
@@ -315,7 +368,7 @@ def instance_page(inst, families_by_name, collections_by_id, family_id_by_name, 
     related = [i for i in families_by_name.get(inst["family"], []) if i["id"] != inst["id"]][:10]
     related_html = (
         "<ul>" + "".join(
-            f'<li><a href="../{r["id"]}/index.html">{esc(r["name"])}</a> ({esc(r["collection"])})</li>'
+            f'<li><a href="../{r["id"]}/">{esc(r["name"])}</a> ({esc(r["collection"])})</li>'
             for r in related
         ) + "</ul>"
         if related else "<p>None.</p>"
@@ -326,7 +379,7 @@ def instance_page(inst, families_by_name, collections_by_id, family_id_by_name, 
         rel_items = []
         for r in relationships:
             targets_html = ", ".join(
-                f'<a href="../{tid}/index.html">{esc(instances_by_id[tid]["name"])}</a>'
+                f'<a href="../{tid}/">{esc(instances_by_id[tid]["name"])}</a>'
                 for tid in r["target_ids"] if tid in instances_by_id
             )
             rel_items.append(f"<li><strong>{esc(r['type'])}</strong>: {targets_html}<br>"
@@ -337,7 +390,7 @@ def instance_page(inst, families_by_name, collections_by_id, family_id_by_name, 
 
     body = f"""
 <h1>{esc(inst['name'])}</h1>
-<p>{esc(', '.join(inst['problem']))} &middot; {esc(inst['collection'])}</p>
+<p>{esc(', '.join(PROBLEM_NAMES[p] for p in inst['problem']) or 'CPU benchmark')} &middot; {esc(inst['collection'])}</p>
 
 <h2>Downloads</h2>
 <p><a href="{file_rel}">{file_label}</a> ({inst['files']['size_bytes']} bytes)
@@ -361,13 +414,23 @@ def instance_page(inst, families_by_name, collections_by_id, family_id_by_name, 
 <h2>Related instances (same family)</h2>
 {related_html}
 """
-    title = f"{inst['name']} — {inst['problem'][0] if inst['problem'] else 'NPBench'} Benchmark | NPBench"
-    v = graph.get("vertices_declared")
-    e = graph.get("edges_declared")
-    description = (
-        f"{inst['name']} {', '.join(inst['problem'])} benchmark from {inst['collection']}"
-        + (f": {v} vertices, {e} edges." if v and e else ".")
-    )
+    objectives = ", ".join(PROBLEM_NAMES[p] for p in inst["problem"]) or "CPU"
+    collection = collections_by_id[inst["collection"]]["name"]
+    label = inst["filename"] if inst["filename"].startswith(inst["name"]) else inst["name"]
+    if inst["collection"] == "dimacs-ii-clique-ftp-mirror":
+        label += " (FTP mirror)"
+    title = f"{label} — {objectives} benchmark | NPBench"
+    description = f"{inst['filename']} from {collection}. {objectives} benchmark."
+    if graph.get("items"):
+        description += f" {graph['items']} items."
+    elif graph.get("vertices_declared"):
+        unit = "cities" if inst["format"]["name"] == "TSPLIB" else "vertices"
+        description += f" {graph['vertices_declared']} {unit}."
+    for result, _ in results:
+        best, _, _, optimal = result_summary(result)
+        if best is not None:
+            label = {"Reported": "reported optimum", "Yes": "optimum"}.get(optimal, "best known")
+            description += f" {PROBLEM_NAMES[result['problem']]} {label} {best}."
     canonical = f"{SITE_BASE}/instance/{inst['id']}/"
     write_page(os.path.join(SEARCH_DIR, "instance", inst["id"], "index.html"),
                title, description, canonical, depth, body)
@@ -376,11 +439,11 @@ def instance_page(inst, families_by_name, collections_by_id, family_id_by_name, 
 def listing_page(kind, item_id, item_name, instances, extra_note="", citation=None, source_url=None):
     depth = 2
     rows = "".join(
-        f'<tr><td><a href="../../instance/{i["id"]}/index.html">{esc(i["name"])}</a></td>'
-        f'<td>{esc(", ".join(i["problem"]))}</td>'
-        f'<td>{i.get("graph", {}).get("vertices_declared") or ""}</td>'
+        f'<tr><td><a href="../../instance/{i["id"]}/">{esc(i["name"])}</a></td>'
+        f'<td>{esc(", ".join(PROBLEM_NAMES[p] for p in i["problem"]) or "CPU benchmark")}</td>'
+        f'<td>{i.get("graph", {}).get("vertices_declared") or i.get("graph", {}).get("items") or ""}</td>'
         f'<td>{i.get("graph", {}).get("edges_declared") or ""}</td></tr>'
-        for i in instances[:2000]
+        for i in instances
     )
     citation_html = ""
     if citation:
@@ -390,25 +453,33 @@ def listing_page(kind, item_id, item_name, instances, extra_note="", citation=No
     body = f"""
 <h1>{esc(item_name)}</h1>
 <p>{len(instances)} instance(s). {extra_note}</p>
-<p><a href="../../index.html?{kind}={item_id}">Open in interactive search &rarr;</a></p>
+<p><a href="../../?{kind}={quote(item_name if kind == "family" else item_id, safe="")}">Open in interactive search &rarr;</a></p>
 {citation_html}
 <table>
-<thead><tr><th>Instance</th><th>Problem</th><th>|V|</th><th>|E|</th></tr></thead>
+<thead><tr><th>Instance</th><th>Problem</th><th>Size</th><th>Edges</th></tr></thead>
 <tbody>{rows}</tbody>
 </table>
 """
-    title = f"{item_name} | NPBench"
-    description = f"{len(instances)} NPBench instances in {item_name}."
+    title = f"{item_name} {kind} benchmarks | NPBench" if kind == "family" else f"{item_name} benchmarks | NPBench"
+    description = (f"Browse {len(instances)} {item_name} benchmark inputs on NPBench. "
+                   "Find downloads, instance sizes, known results and source references.")
+    dataset = None
+    if kind == "collection":
+        dataset = {"name": item_name}
+        if citation:
+            dataset["citation"] = citation
+        if source_url:
+            dataset["isBasedOn"] = source_url
     canonical = f"{SITE_BASE}/{kind}/{item_id}/"
     write_page(os.path.join(SEARCH_DIR, kind, item_id, "index.html"),
-               title, description, canonical, depth, body)
+               title, description, canonical, depth, body, dataset)
 
 
 def browse_index_page(kind, items, count_key="instance_count"):
     """search/<kind>/index.html -- 'Browse by Problem/Collection/Family'."""
     depth = 1
     rows = "".join(
-        f'<li><a href="{esc(it["id"])}/index.html">{esc(it["name"])}</a> '
+        f'<li><a href="{esc(it["id"])}/">{esc(it["name"])}</a> '
         f'({it.get(count_key, 0)} instances)</li>'
         for it in sorted(items, key=lambda x: x["name"].lower())
     )
@@ -417,41 +488,61 @@ def browse_index_page(kind, items, count_key="instance_count"):
 <ul>{rows}</ul>
 """
     title = f"Browse by {kind.title()} | NPBench"
-    description = f"All {len(items)} NPBench {kind}s."
+    plural = "families" if kind == "family" else kind + "s"
+    description = f"Browse all {len(items)} NPBench {plural} for optimization benchmark files, results and citations."
     canonical = f"{SITE_BASE}/{kind}/"
     write_page(os.path.join(SEARCH_DIR, kind, "index.html"), title, description,
                canonical, depth, body)
 
 
 def open_problems_page(instances):
-    """Task 50: /open/ -- instances whose legacy table literally recorded
-    '?' (unknown), which is the one status we can assert without doing
-    the literature verification of Task 38 ourselves."""
-    depth = 1
-    open_instances = [i for i in instances if (i.get("solution") or {}).get("status") == "unknown"]
-    rows = "".join(
-        f'<tr><td><a href="../instance/{i["id"]}/index.html">{esc(i["name"])}</a></td>'
-        f'<td>{esc(", ".join(i["problem"]))}</td>'
-        f'<td>{i.get("graph", {}).get("vertices_declared") or ""}</td>'
-        f'<td>{esc(i["collection"])}</td></tr>'
-        for i in sorted(open_instances, key=lambda x: x["name"].lower())
-    )
+    rows = []
+    for inst in sorted(instances, key=lambda i: i["name"].casefold()):
+        for problem in inst["problem"]:
+            if problem in inst["solution"].get("results", {}):
+                continue
+            rows.append(
+                f'<tr><td><a href="../instance/{inst["id"]}/">{esc(inst["name"])}</a></td>'
+                f'<td>{esc(PROBLEM_NAMES[problem])}</td></tr>'
+            )
     body = f"""
-<h1>Unresolved / unknown-status benchmarks</h1>
-<p>{len(open_instances)} instance(s) whose legacy NPBench table literally
-recorded "?" for the solution value -- i.e. no historical value was ever
-recorded, not merely "not yet re-verified". This is <strong>not</strong> a
-literature-verified "still open in 2026" list (that is TODO §37/§38,
-future work) -- it only reflects what the old table already said.</p>
-<table>
-<thead><tr><th>Instance</th><th>Problem</th><th>|V|</th><th>Collection</th></tr></thead>
-<tbody>{rows}</tbody>
-</table>
+<h1>Benchmarks without a recorded result</h1>
+<p>{len(rows)} file and problem pairs lack a cited result in NPBench.
+A paper may already report a solution.</p>
+<p><a href="../?status=unknown">Filter in search</a></p>
+{table(["Instance", "Problem"], rows)}
 """
     write_page(os.path.join(SEARCH_DIR, "open", "index.html"),
-               "Unresolved benchmarks | NPBench",
-               f"{len(open_instances)} NPBench benchmarks with no recorded historical solution value.",
-               f"{SITE_BASE}/open/", depth, body)
+               "Missing results | NPBench", "File and problem pairs without a cited result.",
+               f"{SITE_BASE}/open/", 1, body)
+
+
+def homepages(instances, collections, problems):
+    with open(os.path.join(ROOT, "scripts", "search.html")) as source:
+        template = source.read()
+    links = "".join(
+        f'<li><a href="problem/{p["id"]}/">{esc(p["name"])}</a> ({p["instance_count"]})</li>'
+        for p in problems
+    )
+    directory = f'<details id="directory"><summary>Browse benchmarks by problem</summary><ul>{links}</ul></details>'
+    counts = (f"<strong>{len(instances):,}</strong> instances · <strong>{len(problems)}</strong> problems "
+              f"· <strong>{len(collections)}</strong> collections")
+    metadata = structured_data({
+        "@type": "DataCatalog", "name": "NPBench", "url": SITE_ROOT + "/",
+        "description": "Optimization benchmark instances, best known solutions, bounds and solver citations.",
+        "dataset": [
+            {"@type": "Dataset", "@id": SITE_BASE + "/collection/" + c["id"] + "/",
+             "name": c["name"], "url": SITE_BASE + "/collection/" + c["id"] + "/",
+             "description": f'{c["instance_count"]} benchmark instances from {c["name"]}.'}
+            for c in collections
+        ],
+    })
+    page = (template.replace("<!-- counts -->", counts)
+            .replace("<!-- problem directory -->", directory)
+            .replace("<!-- catalog metadata -->", metadata))
+    for directory, base in ((SEARCH_DIR, ""), (ROOT, '<base href="search/">')):
+        with open(os.path.join(directory, "index.html"), "w") as output:
+            output.write(page.replace("<head>", "<head>\n" + base, 1))
 
 
 def main():
@@ -459,6 +550,7 @@ def main():
     collections = load("collections.json")
     problems = load("problems.json")
     families = load("families.json")
+    homepages(instances, collections, problems)
 
     families_by_name = {}
     for inst in instances:
@@ -495,7 +587,7 @@ def main():
     open_problems_page(instances)
 
     # sitemap.xml + robots.txt
-    urls = [f"{SITE_BASE}/", f"{SITE_BASE}/collection/", f"{SITE_BASE}/problem/",
+    urls = [SITE_ROOT + "/", SITE_BASE + "/updates/", SITE_BASE + "/submit/", f"{SITE_BASE}/collection/", f"{SITE_BASE}/problem/",
             f"{SITE_BASE}/family/", f"{SITE_BASE}/open/", f"{SITE_BASE}/results/"]
     urls += [f"{SITE_BASE}/instance/{i['id']}/" for i in instances]
     urls += [f"{SITE_BASE}/collection/{c['id']}/" for c in collections]
@@ -507,11 +599,11 @@ def main():
     for u in urls:
         sitemap.append(f"  <url><loc>{esc(u)}</loc></url>")
     sitemap.append("</urlset>")
-    with open(os.path.join(SEARCH_DIR, "sitemap.xml"), "w") as f:
+    with open(os.path.join(ROOT, "sitemap.xml"), "w") as f:
         f.write("\n".join(sitemap) + "\n")
 
-    with open(os.path.join(SEARCH_DIR, "robots.txt"), "w") as f:
-        f.write(f"User-agent: *\nAllow: /\nSitemap: {SITE_BASE}/sitemap.xml\n")
+    with open(os.path.join(ROOT, "robots.txt"), "w") as f:
+        f.write(f"User-agent: *\nAllow: /\nSitemap: {SITE_ROOT}/sitemap.xml\n")
 
     print(
         f"Generated {len(instances)} instance pages, {len(collections)} collection pages, "

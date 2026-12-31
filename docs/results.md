@@ -17,6 +17,11 @@ The best known solution (BKS) is the largest recorded feasible value for clique,
 We keep the largest lower bound and the smallest upper bound and reject contradictory bounds.
 A proven optimum reflects a cited optimality result or an exact computation documented here.
 We distinguish optima reported by the benchmark author from published proofs and from a pair of matching bounds.
+The API and CSV keep an author claim in `reported_optimum` and leave unsupported bounds empty.
+The table shows that value as Reported when no feasible result is available.
+A source review date records when someone checked a citation.
+The `evidence` field in each history entry distinguishes a cited result, an author report, a checked witness and an exact computation.
+Use `solution.results` for the status of each objective.
 A solver name credits a documented run.
 We leave priority and unreported solver names unspecified.
 

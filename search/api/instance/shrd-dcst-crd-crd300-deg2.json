@@ -49,25 +49,30 @@
     "optimum": 4472,
     "lower_bound": 4472,
     "upper_bound": 4472,
-    "status": "verified-proven-optimum",
+    "status": "sourced-proven-optimum",
     "solution_source": "https://doi.org/10.1023/A:1011977126230",
     "last_verified": null,
-    "verified": {
-      "value": 4472,
-      "value_type": "proven-optimum",
-      "citation": "A. T. Ernst, M. Krishnamoorthy, and Y. M. Sharaiha, \"Comparison of Algorithms for the Degree Constrained Minimum Spanning Tree\", Journal of Heuristics 7(6) (2001) 587-611.",
-      "citation_url": "https://doi.org/10.1023/A:1011977126230",
-      "year": 2001,
-      "notes": "Degree-2 constrained spanning tree (i.e. Hamiltonian-path-like) instance; value marked '*' (proven optimal) in the paper's own bestSolutions.txt table. Self-reported optimality by the originating paper; no independent later re-verification found."
-    },
+    "verified": null,
     "results": {
       "degree-constrained-spanning-tree": {
         "lower_bound": 4472,
         "upper_bound": 4472,
         "optimum": 4472,
         "bks": 4472,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": null
       }
+    },
+    "reported_optimum": null,
+    "bks": 4472,
+    "source_reviewed_on": null,
+    "sourced": {
+      "value": 4472,
+      "value_type": "proven-optimum",
+      "citation": "A. T. Ernst, M. Krishnamoorthy, and Y. M. Sharaiha, \"Comparison of Algorithms for the Degree Constrained Minimum Spanning Tree\", Journal of Heuristics 7(6) (2001) 587-611.",
+      "citation_url": "https://doi.org/10.1023/A:1011977126230",
+      "year": 2001,
+      "notes": "Degree-2 constrained spanning tree (i.e. Hamiltonian-path-like) instance; value marked '*' (proven optimal) in the paper's own bestSolutions.txt table. Self-reported optimality by the originating paper; no independent later re-verification found."
     }
   },
   "tags": [],

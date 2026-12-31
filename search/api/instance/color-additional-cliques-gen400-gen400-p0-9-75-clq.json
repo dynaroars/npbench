@@ -50,25 +50,30 @@
     "optimum": null,
     "lower_bound": 75,
     "upper_bound": null,
-    "status": "verified-lower-bound",
+    "status": "sourced-lower-bound",
     "solution_source": "https://arxiv.org/pdf/1109.5717#page=8",
-    "last_verified": "2026-12-31",
-    "verified": {
-      "value": 75,
-      "value_type": "lower-bound",
-      "citation": "W. Pullan and H. Hoos, Dynamic Local Search for the Maximum Clique Problem, Table 1",
-      "citation_url": "https://arxiv.org/pdf/1109.5717#page=8",
-      "year": 2006,
-      "notes": null
-    },
+    "last_verified": null,
+    "verified": null,
     "results": {
       "maximum-clique": {
         "lower_bound": 75,
         "upper_bound": null,
         "optimum": null,
         "bks": 75,
-        "status": "lower-bound"
+        "status": "lower-bound",
+        "reported_optimum": null
       }
+    },
+    "reported_optimum": null,
+    "bks": 75,
+    "source_reviewed_on": "2026-12-31",
+    "sourced": {
+      "value": 75,
+      "value_type": "lower-bound",
+      "citation": "W. Pullan and H. Hoos, Dynamic Local Search for the Maximum Clique Problem, Table 1",
+      "citation_url": "https://arxiv.org/pdf/1109.5717#page=8",
+      "year": 2006,
+      "notes": null
     }
   },
   "tags": [],

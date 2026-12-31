@@ -33,25 +33,30 @@
     "optimum": 100,
     "lower_bound": 100,
     "upper_bound": 100,
-    "status": "verified-proven-optimum",
+    "status": "sourced-proven-optimum",
     "solution_source": "https://arxiv.org/abs/2609.02804",
-    "last_verified": "2026-12-31",
-    "verified": {
-      "value": 100,
-      "value_type": "proven-optimum",
-      "citation": "O. U\u011furlu, \"frb100-40 After Two Decades: An Optimality Certificate and a Preregistered Search Study\", arXiv:2609.02804 (2026).",
-      "citation_url": "https://arxiv.org/abs/2609.02804",
-      "year": 2026,
-      "notes": null
-    },
+    "last_verified": null,
+    "verified": null,
     "results": {
       "maximum-clique": {
         "lower_bound": 100,
         "upper_bound": 100,
         "optimum": 100,
         "bks": 100,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": 100
       }
+    },
+    "reported_optimum": 100,
+    "bks": 100,
+    "source_reviewed_on": "2026-12-31",
+    "sourced": {
+      "value": 100,
+      "value_type": "proven-optimum",
+      "citation": "O. U\u011furlu, \"frb100-40 After Two Decades: An Optimality Certificate and a Preregistered Search Study\", arXiv:2609.02804 (2026).",
+      "citation_url": "https://arxiv.org/abs/2609.02804",
+      "year": 2026,
+      "notes": null
     }
   },
   "tags": [],

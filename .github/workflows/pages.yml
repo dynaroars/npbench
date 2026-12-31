@@ -14,7 +14,12 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  validate:
+    permissions:
+      contents: read
+    uses: ./.github/workflows/validate.yml
   publish:
+    needs: validate
     if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
     environment:
@@ -24,9 +29,13 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - run: python3 scripts/validate_catalog.py
+      - name: Stage public files
+        run: |
+          mkdir -p _site/paper
+          cp -R *.html search instances reports catalog robots.txt sitemap.xml _site/
+          cp paper/paper.pdf _site/paper/
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
       - id: deploy
         uses: actions/deploy-pages@v4

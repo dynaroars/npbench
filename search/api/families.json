@@ -1388,7 +1388,7 @@
     "instance_count": 5
   },
   {
-    "id": "r",
+    "id": "r-coloring",
     "name": "R",
     "collections": [
       "color-bandwidth-multicoloring",

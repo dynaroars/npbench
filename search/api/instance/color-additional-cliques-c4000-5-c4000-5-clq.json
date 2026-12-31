@@ -50,25 +50,30 @@
     "optimum": 18,
     "lower_bound": 18,
     "upper_bound": 18,
-    "status": "verified-proven-optimum",
+    "status": "sourced-proven-optimum",
     "solution_source": "https://doi.org/10.1145/2742359",
     "last_verified": null,
-    "verified": {
-      "value": 18,
-      "value_type": "proven-optimum",
-      "citation": "C. McCreesh and P. Prosser, \"The Shape of the Search Tree for the Maximum Clique Problem, and the Implications for Parallel Branch and Bound\", ACM Transactions on Parallel Computing 2(1) (2015), article 8.",
-      "citation_url": "https://doi.org/10.1145/2742359",
-      "year": 2015,
-      "notes": "C4000.5 (4,000-vertex random graph, edge density 0.5) was solved to proven optimality (omega=18) for the first time by McCreesh & Prosser (2015), matching the long-standing legacy lower bound of >=18. Upgrade from lower-bound-only to proven-optimum."
-    },
+    "verified": null,
     "results": {
       "maximum-clique": {
         "lower_bound": 18,
         "upper_bound": 18,
         "optimum": 18,
         "bks": 18,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": null
       }
+    },
+    "reported_optimum": null,
+    "bks": 18,
+    "source_reviewed_on": null,
+    "sourced": {
+      "value": 18,
+      "value_type": "proven-optimum",
+      "citation": "C. McCreesh and P. Prosser, \"The Shape of the Search Tree for the Maximum Clique Problem, and the Implications for Parallel Branch and Bound\", ACM Transactions on Parallel Computing 2(1) (2015), article 8.",
+      "citation_url": "https://doi.org/10.1145/2742359",
+      "year": 2015,
+      "notes": "C4000.5 (4,000-vertex random graph, edge density 0.5) was solved to proven optimality (omega=18) for the first time by McCreesh & Prosser (2015), matching the long-standing legacy lower bound of >=18. Upgrade from lower-bound-only to proven-optimum."
     }
   },
   "tags": [],

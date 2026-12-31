@@ -2,36 +2,40 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#15181c" media="(prefers-color-scheme: dark)" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>p_hat1500-2 — maximum-clique Benchmark | NPBench</title>
-<meta name="description" content="p_hat1500-2 maximum-clique benchmark from dimacs-ii-clique-ftp-mirror: 1500 vertices, 568960 edges.">
-<link rel="canonical" href="https://dynaroars.github.io/npbench/search/instance/dimacs-ii-clique-ftp-mirror-p-hat1500-p-hat1500-2-clq-b/">
-<link rel="stylesheet" href="../../assets/app.css">
+<title>p_hat1500-2.clq.b (FTP mirror) — Maximum Clique benchmark | NPBench</title>
+<meta name="description" content="p_hat1500-2.clq.b from DIMACS II Clique FTP mirror. Maximum Clique benchmark. 1500 vertices. Maximum Clique optimum 65.">
+<link rel="canonical" href="https://npbench.roars.dev/search/instance/dimacs-ii-clique-ftp-mirror-p-hat1500-p-hat1500-2-clq-b/">
+
+<link rel="stylesheet" href="../../assets/app.css?v=roars1">
 </head>
 <body>
 <header class="hero" style="padding:1.5rem 1rem;">
-  <p class="tagline"><a href="../../index.html">&larr; Back to NPBench search</a></p>
+  <p class="tagline"><a href="../../../">&larr; Back to NPBench search</a></p>
 </header>
 <main style="display:block; max-width:900px;">
 
 <h1>p_hat1500-2</h1>
-<p>maximum-clique &middot; dimacs-ii-clique-ftp-mirror</p>
+<p>Maximum Clique &middot; dimacs-ii-clique-ftp-mirror</p>
 
 <h2>Downloads</h2>
 <p><a href="../../../instances/clique/DIMACS_FTP/p_hat1500-2.clq.b">Original file</a> (141978 bytes)
 &middot; <a href="../../api/instance/dimacs-ii-clique-ftp-mirror-p-hat1500-p-hat1500-2-clq-b.json">Metadata JSON</a></p>
 
 <h2 id="results">Known results</h2>
-<h3><a href="../../results/index.html#maximum-clique">maximum-clique</a></h3><p>Lower bound <strong>65</strong> · Upper bound <strong>65</strong> · Best known <strong>65</strong> · proven-optimum</p><p>proven-optimum 65 · <a href="https://github.com/TJU-NSL/Datasets-Course/blob/main/4.5%20DIMACS%20benchmark%20set/4.5%20DIMACS%20benchmark%20set.htm">F. Mascia, DIMACS benchmark set, archived copy</a> · proof by MaxCLQ</p><h4>Archived trials</h4><p>Gap counts vertices short or extra colors. A negative gap needs review. Hit times require a trace.</p><div class="table-wrap"><table><thead><tr><th>Solver</th><th>Mode</th><th>Threads</th><th>Budget (s)</th><th>Best</th><th>Median</th><th>Gap</th><th>Hits</th><th>First hit (s)</th><th>Best seed</th><th>Elapsed (s)</th><th>Review</th><th>Witness</th></tr></thead><tbody><tr><td>cliquefox</td><td>adaptive</td><td>4</td><td>1</td><td>65</td><td>65</td><td>0</td><td>5/5</td><td>—</td><td>1</td><td>1.0014</td><td>—</td><td><a href="../../../reports/adaptive.csv">adaptive.csv, line 177</a></td></tr><tr><td>cliquefox</td><td>cooperative</td><td>4</td><td>1</td><td>65</td><td>65</td><td>0</td><td>5/5</td><td>—</td><td>1</td><td>1.0013</td><td>—</td><td><a href="../../../reports/adaptive.csv">adaptive.csv, line 178</a></td></tr><tr><td>pre-adaptive/cliquefox</td><td>cooperative</td><td>4</td><td>1</td><td>65</td><td>65</td><td>0</td><td>5/5</td><td>—</td><td>1</td><td>1.0012</td><td>—</td><td><a href="../../../reports/adaptive.csv">adaptive.csv, line 179</a></td></tr><tr><td>NuMVC</td><td>independent</td><td>1</td><td>1</td><td>65</td><td>65.0</td><td>0</td><td>20/20</td><td>—</td><td>1</td><td>1.0044</td><td>—</td><td><a href="../../../reports/adaptive.csv">adaptive.csv, line 180</a></td></tr></tbody></table></div><p>Historical table entry (unverified) <code>$\ge$ 65</code></p>
+<h3 id="sources-maximum-clique"><a href="../../results/#maximum-clique">Maximum Clique</a></h3><div class="evidence"><p>Best known <strong>65</strong> · Proven bound <strong>≤65</strong> · Gap <strong>0</strong></p><p>Solver <strong>Not identified in the catalog</strong><br>Proof Solver <strong>MaxCLQ</strong></p><article><strong>Optimality source · 65</strong> · proof by MaxCLQ<br><a href="https://github.com/TJU-NSL/Datasets-Course/blob/main/4.5%20DIMACS%20benchmark%20set/4.5%20DIMACS%20benchmark%20set.htm">F. Mascia, DIMACS benchmark set, archived copy</a> · source reviewed 2026-12-31</article></div><h4>Archived trials</h4><p>Gap counts vertices short or extra colors. A negative gap needs review. Hit times require a trace.</p><div class="table-wrap"><table><thead><tr><th>Solver</th><th>Mode</th><th>Threads</th><th>Budget (s)</th><th>Best</th><th>Median</th><th>Gap</th><th>Hits</th><th>First hit (s)</th><th>Best seed</th><th>Elapsed (s)</th><th>Review</th><th>Witness</th></tr></thead><tbody><tr><td>cliquefox</td><td>adaptive</td><td>4</td><td>1</td><td>65</td><td>65</td><td>0</td><td>5/5</td><td>—</td><td>1</td><td>1.0014</td><td>—</td><td><a href="../../../reports/adaptive.csv">adaptive.csv, line 177</a></td></tr><tr><td>cliquefox</td><td>cooperative</td><td>4</td><td>1</td><td>65</td><td>65</td><td>0</td><td>5/5</td><td>—</td><td>1</td><td>1.0013</td><td>—</td><td><a href="../../../reports/adaptive.csv">adaptive.csv, line 178</a></td></tr><tr><td>pre-adaptive/cliquefox</td><td>cooperative</td><td>4</td><td>1</td><td>65</td><td>65</td><td>0</td><td>5/5</td><td>—</td><td>1</td><td>1.0012</td><td>—</td><td><a href="../../../reports/adaptive.csv">adaptive.csv, line 179</a></td></tr><tr><td>NuMVC</td><td>independent</td><td>1</td><td>1</td><td>65</td><td>65.0</td><td>0</td><td>20/20</td><td>—</td><td>1</td><td>1.0044</td><td>—</td><td><a href="../../../reports/adaptive.csv">adaptive.csv, line 180</a></td></tr></tbody></table></div><p>Historical table entry (unverified) <code>$\ge$ 65</code></p>
 
 <h2>Key facts</h2>
 <table><tr><th>Vertices</th><td>1500</td></tr>
 <tr><th>Edges (declared)</th><td>568960</td></tr>
 <tr><th>Unique undirected edges</th><td>568960</td></tr>
 <tr><th>Format</th><td>DIMACS (b, binary)</td></tr>
-<tr><th>Collection</th><td><a href="../../collection/dimacs-ii-clique-ftp-mirror/index.html">dimacs-ii-clique-ftp-mirror</a></td></tr>
-<tr><th>Family</th><td><a href="../../family/p-hat1500/index.html">p_hat1500</a></td></tr>
-<tr><th>Problem</th><td><a href="../../problem/maximum-clique/index.html">maximum-clique</a></td></tr></table>
+<tr><th>Collection</th><td><a href="../../collection/dimacs-ii-clique-ftp-mirror/">dimacs-ii-clique-ftp-mirror</a></td></tr>
+<tr><th>Family</th><td><a href="../../family/p-hat1500/">p_hat1500</a></td></tr>
+<tr><th>Problem</th><td><a href="../../problem/maximum-clique/">Maximum Clique</a></td></tr></table>
 
 <h2>Integrity</h2>
 <p>SHA-256: <code style="word-break:break-all;">f5f46e7fcb4f2315e1c3d002ea54773886fd8a4f953c2ae104130398ac3066c3</code></p>
@@ -40,10 +44,10 @@
 <p>None recorded.</p>
 
 <h2>Related transformations</h2>
-<ul><li><strong>complement_has_vertex_cover_instance</strong>: <a href="../clique-complement-derived-p-hat1500-p-hat1500-2-clq-compliment-txt/index.html">p_hat1500-2.clq-compliment</a><br><small>The complement of this graph is hosted as a vertex-cover/independent-set instance.</small></li></ul>
+<ul><li><strong>complement_has_vertex_cover_instance</strong>: <a href="../clique-complement-derived-p-hat1500-p-hat1500-2-clq-compliment-txt/">p_hat1500-2.clq-compliment</a><br><small>The complement of this graph is hosted as a vertex-cover/independent-set instance.</small></li></ul>
 
 <h2>Related instances (same family)</h2>
-<ul><li><a href="../color-additional-cliques-p-hat1500-p-hat1500-1-clq/index.html">p_hat1500-1</a> (color-additional-cliques)</li><li><a href="../color-additional-cliques-p-hat1500-p-hat1500-2-clq/index.html">p_hat1500-2</a> (color-additional-cliques)</li><li><a href="../color-additional-cliques-p-hat1500-p-hat1500-3-clq/index.html">p_hat1500-3</a> (color-additional-cliques)</li><li><a href="../dimacs-ii-clique-ftp-mirror-p-hat1500-p-hat1500-1-clq-b/index.html">p_hat1500-1</a> (dimacs-ii-clique-ftp-mirror)</li><li><a href="../dimacs-ii-clique-ftp-mirror-p-hat1500-p-hat1500-3-clq-b/index.html">p_hat1500-3</a> (dimacs-ii-clique-ftp-mirror)</li><li><a href="../dimacs-ii-clique-p-hat1500-p-hat1500-1-clq-b/index.html">p_hat1500-1</a> (dimacs-ii-clique)</li><li><a href="../dimacs-ii-clique-p-hat1500-p-hat1500-2-clq-b/index.html">p_hat1500-2</a> (dimacs-ii-clique)</li><li><a href="../dimacs-ii-clique-p-hat1500-p-hat1500-3-clq-b/index.html">p_hat1500-3</a> (dimacs-ii-clique)</li><li><a href="../clique-complement-derived-p-hat1500-p-hat1500-1-clq-compliment-txt/index.html">p_hat1500-1.clq-compliment</a> (clique-complement-derived)</li><li><a href="../clique-complement-derived-p-hat1500-p-hat1500-2-clq-compliment-txt/index.html">p_hat1500-2.clq-compliment</a> (clique-complement-derived)</li></ul>
+<ul><li><a href="../color-additional-cliques-p-hat1500-p-hat1500-1-clq/">p_hat1500-1</a> (color-additional-cliques)</li><li><a href="../color-additional-cliques-p-hat1500-p-hat1500-2-clq/">p_hat1500-2</a> (color-additional-cliques)</li><li><a href="../color-additional-cliques-p-hat1500-p-hat1500-3-clq/">p_hat1500-3</a> (color-additional-cliques)</li><li><a href="../dimacs-ii-clique-ftp-mirror-p-hat1500-p-hat1500-1-clq-b/">p_hat1500-1</a> (dimacs-ii-clique-ftp-mirror)</li><li><a href="../dimacs-ii-clique-ftp-mirror-p-hat1500-p-hat1500-3-clq-b/">p_hat1500-3</a> (dimacs-ii-clique-ftp-mirror)</li><li><a href="../dimacs-ii-clique-p-hat1500-p-hat1500-1-clq-b/">p_hat1500-1</a> (dimacs-ii-clique)</li><li><a href="../dimacs-ii-clique-p-hat1500-p-hat1500-2-clq-b/">p_hat1500-2</a> (dimacs-ii-clique)</li><li><a href="../dimacs-ii-clique-p-hat1500-p-hat1500-3-clq-b/">p_hat1500-3</a> (dimacs-ii-clique)</li><li><a href="../clique-complement-derived-p-hat1500-p-hat1500-1-clq-compliment-txt/">p_hat1500-1.clq-compliment</a> (clique-complement-derived)</li><li><a href="../clique-complement-derived-p-hat1500-p-hat1500-2-clq-compliment-txt/">p_hat1500-2.clq-compliment</a> (clique-complement-derived)</li></ul>
 </main>
 <footer>
   <p>Generated from <code>catalog/instances.json</code> —

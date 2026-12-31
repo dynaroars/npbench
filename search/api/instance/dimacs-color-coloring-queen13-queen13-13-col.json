@@ -56,25 +56,30 @@
     "optimum": 13,
     "lower_bound": 13,
     "upper_bound": 13,
-    "status": "verified-proven-optimum",
+    "status": "sourced-proven-optimum",
     "solution_source": "https://arxiv.org/abs/2606.08356",
     "last_verified": null,
-    "verified": {
-      "value": 13,
-      "value_type": "proven-optimum",
-      "citation": "M. Zheng, R. Baldacci, F. Furini, and Q. Wu, \"Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results\", arXiv:2606.08356 (2026), Table EC.2 (LB=UB=13).",
-      "citation_url": "https://arxiv.org/abs/2606.08356",
-      "year": 2026,
-      "notes": "queen13_13 chromatic number = 13 confirmed proven; matches legacy value. Notably the 2026 paper's own solver (BPCOL+) needed the full ZDD/branch-and-price machinery and still could only confirm the UPPER bound in <=0.01s while other exact solvers (exactcolors, DSATUR, gc-cdcl, POP-S) all timed out, illustrating how hard the lower-bound (proof of no 12-coloring) side is even though the answer itself has long been believed to be 13."
-    },
+    "verified": null,
     "results": {
       "graph-coloring": {
         "lower_bound": 13,
         "upper_bound": 13,
         "optimum": 13,
         "bks": 13,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": null
       }
+    },
+    "reported_optimum": null,
+    "bks": 13,
+    "source_reviewed_on": null,
+    "sourced": {
+      "value": 13,
+      "value_type": "proven-optimum",
+      "citation": "M. Zheng, R. Baldacci, F. Furini, and Q. Wu, \"Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results\", arXiv:2606.08356 (2026), Table EC.2 (LB=UB=13).",
+      "citation_url": "https://arxiv.org/abs/2606.08356",
+      "year": 2026,
+      "notes": "The 13 vertices along a board row form a clique. Table EC.2 lists a timeout for BPCOL+ and a proof by BPCOL+UB using the supplied 13-color upper bound."
     }
   },
   "tags": [],

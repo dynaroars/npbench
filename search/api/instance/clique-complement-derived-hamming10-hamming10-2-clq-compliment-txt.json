@@ -33,34 +33,29 @@
   "legacy_metadata": null,
   "solution": {
     "legacy": null,
-    "optimum": 512,
-    "lower_bound": 512,
-    "upper_bound": 512,
-    "status": "verified-proven-optimum",
-    "solution_source": "https://arxiv.org/pdf/1207.4616#page=25",
-    "last_verified": "2026-12-31",
-    "verified": {
-      "value": 512,
-      "value_type": "proven-optimum",
-      "citation": "P. Prosser, Exact Algorithms for Maximum Clique, Table 1",
-      "citation_url": "https://arxiv.org/pdf/1207.4616#page=25",
-      "year": 2012,
-      "notes": null
-    },
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "multiple-objectives",
+    "solution_source": null,
+    "last_verified": null,
+    "verified": null,
     "results": {
       "minimum-vertex-cover": {
         "lower_bound": 512,
         "upper_bound": 512,
         "optimum": 512,
         "bks": 512,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": null
       },
       "maximum-independent-set": {
         "lower_bound": 512,
         "upper_bound": 512,
         "optimum": 512,
         "bks": 512,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": null
       }
     }
   },

@@ -210,44 +210,61 @@ def parse_sol(path):
     }
 
 
-def load_ascii_edges(path):
+def load_ascii_edges(path, *, strict=False):
     """Return (num_vertices, set of frozenset({u, v}) undirected edges,
     self_loop_vertices) for a DIMACS ascii graph file."""
     num_vertices = None
     edges = set()
     self_loops = set()
-    header_seen = False
+    records = 0
     with open(path, "r", errors="replace") as f:
         for line in f:
-            line = line.rstrip("\n").strip()
-            if not line or line.startswith("c"):
-                continue
             parts = line.split()
-            if line.startswith("p") and not header_seen and len(parts) >= 4 and parts[1].isalpha():
+            if not parts or parts[0] == "c":
+                continue
+            if num_vertices is None and parts[0] == "p" and len(parts) >= 4:
+                if strict and (len(parts) != 4 or parts[1] not in {"edge", "edges", "col"}):
+                    raise ValueError("Unsupported DIMACS header")
                 try:
-                    num_vertices = int(parts[2])
-                    header_seen = True
+                    num_vertices, declared = map(int, parts[2:4])
                 except ValueError:
-                    pass
-            elif line.startswith("e") or (header_seen and line.startswith("p") and len(parts) == 3):
-                try:
-                    u, v = int(parts[1]), int(parts[2])
-                except (ValueError, IndexError):
+                    if strict:
+                        raise
                     continue
-                if u == v:
-                    self_loops.add(u)
-                else:
-                    edges.add(frozenset((u, v)))
+                continue
+            if strict and (num_vertices is None or len(parts) != 3 or parts[0] not in ("e", "p")):
+                raise ValueError("Expected an unweighted DIMACS edge after the header")
+            if parts[0] not in ("e", "p") or len(parts) < 3:
+                continue
+            try:
+                u, v = map(int, parts[1:3])
+            except ValueError:
+                if strict:
+                    raise
+                continue
+            records += 1
+            if strict and not (1 <= u <= num_vertices and 1 <= v <= num_vertices):
+                raise ValueError("Expected vertex IDs from 1 through n")
+            if u == v:
+                self_loops.add(u)
+            else:
+                edges.add(frozenset((u, v)))
+    if strict and (not num_vertices or num_vertices < 1 or declared not in (records, len(edges))):
+        raise ValueError("Missing header or inconsistent DIMACS counts")
     return num_vertices, edges, self_loops
 
 
-def load_binary_edges(path):
+def load_binary_edges(path, *, strict=False):
     """Return (num_vertices, set of frozenset({u, v}) undirected edges,
     self_loop_vertices) for a DIMACS-II binary graph file."""
     with open(path, "rb") as f:
         data = f.read()
     nl = data.find(b"\n")
+    if nl < 0:
+        raise ValueError("Missing binary header")
     preamble_len = int(data[:nl].decode("ascii").strip())
+    if strict and not 0 < preamble_len <= len(data) - nl - 1:
+        raise ValueError("Invalid binary DIMACS header length")
     preamble = data[nl + 1: nl + 1 + preamble_len].decode("ascii", errors="replace")
     body = data[nl + 1 + preamble_len:]
 
@@ -256,13 +273,21 @@ def load_binary_edges(path):
         line = line.strip()
         if line.startswith("p"):
             parts = line.split()
+            if strict and (num_vertices is not None or len(parts) != 4 or parts[1] not in {"edge","edges","col"}):
+                raise ValueError("Unsupported binary DIMACS header")
             if len(parts) >= 3:
                 num_vertices = int(parts[2])
+                if strict:
+                    declared = int(parts[3])
+    if strict and (not num_vertices or num_vertices < 1 or num_vertices > 8 * len(body) + 1):
+        raise ValueError("Invalid binary DIMACS vertex count")
 
     edges = set()
     self_loops = set()
     if num_vertices:
         body = _binary_body(preamble, body, num_vertices)
+        if strict and len(body) != sum((i+7)//8 for i in range(1,num_vertices+1)):
+            raise ValueError("Incorrect binary DIMACS body length")
         pos = 0
         for i in range(1, num_vertices + 1):
             row_bytes = (i + 7) // 8
@@ -278,11 +303,16 @@ def load_binary_edges(path):
                         self_loops.add(i)
                     else:
                         edges.add(frozenset((i, j)))
+    # Some legacy headers count both directions of each undirected edge.
+    if strict and declared not in (len(edges), 2 * len(edges)):
+        raise ValueError("Incorrect binary DIMACS edge count")
     return num_vertices, edges, self_loops
 
 
-def load_graph_edges(path):
-    """Dispatch to the ascii or binary loader based on file extension."""
-    if path.endswith(".b"):
-        return load_binary_edges(path)
-    return load_ascii_edges(path)
+def load_graph_edges(path, *, strict=False):
+    """Use strict mode for verification and lossless unweighted conversion."""
+    loader = load_binary_edges if str(path).endswith(".b") else load_ascii_edges
+    graph = loader(path, strict=strict)
+    if strict and graph[2]:
+        raise ValueError("Self-loops are unsupported for simple graph verification or conversion")
+    return graph

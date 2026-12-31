@@ -50,25 +50,30 @@
     "optimum": 24,
     "lower_bound": 24,
     "upper_bound": 24,
-    "status": "verified-proven-optimum",
+    "status": "sourced-proven-optimum",
     "solution_source": "https://optimization-online.org/wp-content/uploads/2018/07/6710.pdf",
     "last_verified": null,
-    "verified": {
-      "value": 24,
-      "value_type": "proven-optimum",
-      "citation": "J. L. Walteros and A. Buchanan, \"Why is maximum clique often easy in practice?\", Operations Research 68(6) (2020) 1866-1895, Table 1, citing P. Prosser, \"Exact Algorithms for Maximum Clique: A Computational Study\", Algorithms 5(4) (2012) 545-587.",
-      "citation_url": "https://optimization-online.org/wp-content/uploads/2018/07/6710.pdf",
-      "year": 2018,
-      "notes": "Table 1 of Walteros & Buchanan lists brock800_1/2/3 with exact omega values (23/24/25) that were already known (not open lower bounds) as of Prosser's 2012 4-hour-timeout computational study, in contrast to keller6, MANN_a81, p_hat700-3, p_hat1000-3, p_hat1500-2/3, which appear in the SAME table still marked with '>' (open)."
-    },
+    "verified": null,
     "results": {
       "maximum-clique": {
         "lower_bound": 24,
         "upper_bound": 24,
         "optimum": 24,
         "bks": 24,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": null
       }
+    },
+    "reported_optimum": null,
+    "bks": 24,
+    "source_reviewed_on": null,
+    "sourced": {
+      "value": 24,
+      "value_type": "proven-optimum",
+      "citation": "J. L. Walteros and A. Buchanan, \"Why is maximum clique often easy in practice?\", Operations Research 68(6) (2020) 1866-1895, Table 1, citing P. Prosser, \"Exact Algorithms for Maximum Clique: A Computational Study\", Algorithms 5(4) (2012) 545-587.",
+      "citation_url": "https://optimization-online.org/wp-content/uploads/2018/07/6710.pdf",
+      "year": 2018,
+      "notes": "Table 1 of Walteros & Buchanan lists brock800_1/2/3 with exact omega values (23/24/25) that were already known (not open lower bounds) as of Prosser's 2012 4-hour-timeout computational study, in contrast to keller6, MANN_a81, p_hat700-3, p_hat1000-3, p_hat1500-2/3, which appear in the SAME table still marked with '>' (open)."
     }
   },
   "tags": [],

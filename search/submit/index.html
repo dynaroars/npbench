@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#15181c" media="(prefers-color-scheme: dark)" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://npbench.roars.dev/search/submit/">
+<meta name="description" content="Suggest a paper, dataset or solver result for NPBench by sharing a public source URL or DOI.">
+<title>Submit a source · NPBench</title>
+<link rel="stylesheet" href="../assets/app.css?v=roars1">
+<style>
+main { max-width: 38rem; padding: 1.6rem .6rem; }
+label { display: block; font-weight: 600; margin: 1.3rem 0 .4rem; }
+label span, small, .note { font-weight: 400; color: var(--text-muted); font-size: .92rem; }
+input, textarea { display: block; width: 100%; font: inherit; font-size: 16px; padding: .65rem; border: 1px solid var(--control-border); border-radius: var(--radius-sm); }
+textarea { resize: vertical; }
+button { padding: .65rem 1rem; background: var(--accent); color: var(--bg-color); border-radius: var(--radius-sm); font-weight: 600; }
+#error { color: var(--danger-color); }
+</style>
+</head>
+<body>
+<main>
+<a href="../">← NPBench</a>
+<h1>Submit a source</h1>
+<p>Share a paper, benchmark collection, or solver result.</p>
+<form id="submission" action="https://github.com/dynaroars/npbench/issues/new">
+  <label for="source">Public URL or DOI</label>
+  <input id="source" type="text" inputmode="url" autocapitalize="off" spellcheck="false" required maxlength="500" placeholder="https://arxiv.org/abs/… or 10.…" aria-describedby="hint error">
+  <small id="hint">Use a public HTTPS link to the page or PDF.</small>
+  <label for="notes">What should we check? <span>(optional)</span></label>
+  <textarea id="notes" rows="3" maxlength="350" placeholder="Instance name, solver, table or page number"></textarea>
+  <p id="error" role="alert" hidden></p>
+  <p class="note">Sign in to GitHub and choose <strong>Create</strong> to publish your submission as a public issue.
+  Only share public information.</p>
+  <button id="continue" disabled>Continue to GitHub →</button>
+  <noscript><p><a href="https://github.com/dynaroars/npbench/issues/new?title=%5BNPBench%20submission%5D%20Source&amp;body=Source%3A%20">Open an issue</a> and paste your link after “Source: ”.</p></noscript>
+</form>
+<h2>What happens next?</h2>
+<p>The daily review sends the link to Gemini to identify benchmarks, solver results, and citations.
+Relevant sources appear in <a href="../updates/?kind=Community">Discoveries</a> as unverified leads.
+A maintainer checks the evidence before updating the benchmark tables.</p>
+</main>
+<script>
+const form = document.getElementById("submission");
+const source = document.getElementById("source");
+const error = document.getElementById("error");
+document.getElementById("continue").disabled = false;
+source.oninput = () => { error.hidden = true; };
+form.onsubmit = event => {
+  event.preventDefault();
+  let value = source.value.trim().replace(/^doi:\s*/i, "");
+  if (/^10\.\d{4,9}\/\S+$/i.test(value)) value = "https://doi.org/" + value;
+  let url;
+  try { url = new URL(value); } catch {}
+  if (!url || url.protocol !== "https:" || url.username || url.password || url.port ||
+      !/^(?:[a-z0-9-]+\.)+[a-z]{2,63}$/.test(url.hostname) || /\s/.test(value) || url.href.length > 600) {
+    error.textContent = "Enter a public HTTPS URL or a DOI such as 10.1234/example.";
+    error.hidden = false;
+    source.focus();
+    return;
+  }
+  const issue = new URL(form.action);
+  issue.searchParams.set("title", "[NPBench submission] " + url.hostname);
+  issue.searchParams.set("body", "Source: " + url.href + "\n\n" + document.getElementById("notes").value.trim());
+  location.assign(issue);
+};
+</script>
+</body>
+</html>

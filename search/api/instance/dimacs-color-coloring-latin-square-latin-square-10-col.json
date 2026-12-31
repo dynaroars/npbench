@@ -54,25 +54,30 @@
     "optimum": null,
     "lower_bound": 90,
     "upper_bound": 97,
-    "status": "verified-bounded",
+    "status": "sourced-bounded",
     "solution_source": "https://arxiv.org/abs/2606.08356",
     "last_verified": null,
-    "verified": {
-      "value": 97,
-      "value_type": "upper-bound",
-      "citation": "M. Zheng, R. Baldacci, F. Furini, and Q. Wu, \"Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results\", arXiv:2606.08356 (2026), Table EC.2 (best known bounds: LB=90, UB=97).",
-      "citation_url": "https://arxiv.org/abs/2606.08356",
-      "year": 2026,
-      "notes": "latin_square_10 (900 vertices, from an order-10 Latin square) is one of the notoriously hardest COLOR02/03/04 instances. It remains OPEN as of 2026: best known bounds LB=90, UB=97 -- no exact solver in the 2026 comparison (including the paper's own new BPCOL+ algorithm) closes this instance within the 1-hour time limit."
-    },
+    "verified": null,
     "results": {
       "graph-coloring": {
         "lower_bound": 90,
         "upper_bound": 97,
         "optimum": null,
         "bks": 97,
-        "status": "bounded"
+        "status": "bounded",
+        "reported_optimum": null
       }
+    },
+    "reported_optimum": null,
+    "bks": 97,
+    "source_reviewed_on": null,
+    "sourced": {
+      "value": 97,
+      "value_type": "upper-bound",
+      "citation": "M. Zheng, R. Baldacci, F. Furini, and Q. Wu, \"Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results\", arXiv:2606.08356 (2026), Table EC.2 (best known bounds: LB=90, UB=97).",
+      "citation_url": "https://arxiv.org/abs/2606.08356",
+      "year": 2026,
+      "notes": "latin_square_10 (900 vertices, from an order-10 Latin square) is one of the notoriously hardest COLOR02/03/04 instances. It remains OPEN as of 2026: best known bounds LB=90, UB=97 -- no exact solver in the 2026 comparison (including the paper's own new BPCOL+ algorithm) closes this instance within the 1-hour time limit."
     }
   },
   "tags": [],

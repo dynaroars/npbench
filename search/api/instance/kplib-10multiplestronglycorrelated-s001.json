@@ -33,25 +33,30 @@
     "lower_bound": 19390,
     "upper_bound": 19390,
     "optimum": 19390,
-    "status": "verified-proven-optimum",
+    "status": "sourced-proven-optimum",
     "solution_source": "https://github.com/dynaroars/npbench/blob/master/scripts/on_demand.py",
     "last_verified": null,
-    "verified": {
-      "value": 19390,
-      "value_type": "proven-optimum",
-      "citation": "NPBench dynamic programming on KPLIB (one-based item indices)",
-      "citation_url": "https://github.com/dynaroars/npbench/blob/master/scripts/on_demand.py",
-      "year": null,
-      "notes": null
-    },
+    "verified": null,
     "results": {
       "0-1-knapsack": {
         "lower_bound": 19390,
         "upper_bound": 19390,
         "optimum": 19390,
         "bks": 19390,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": null
       }
+    },
+    "reported_optimum": null,
+    "bks": 19390,
+    "source_reviewed_on": null,
+    "sourced": {
+      "value": 19390,
+      "value_type": "proven-optimum",
+      "citation": "NPBench dynamic programming on KPLIB (one-based item indices)",
+      "citation_url": "https://github.com/dynaroars/npbench/blob/master/scripts/on_demand.py",
+      "year": null,
+      "notes": null
     }
   }
 }

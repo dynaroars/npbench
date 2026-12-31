@@ -2,36 +2,40 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#15181c" media="(prefers-color-scheme: dark)" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>frb100-40 — maximum-clique Benchmark | NPBench</title>
-<meta name="description" content="frb100-40 maximum-clique benchmark from bhoslib-clique: 4000 vertices, 7425226 edges.">
-<link rel="canonical" href="https://dynaroars.github.io/npbench/search/instance/bhoslib-clique-frb100-frb100-40-clq/">
-<link rel="stylesheet" href="../../assets/app.css">
+<title>frb100-40.clq — Maximum Clique benchmark | NPBench</title>
+<meta name="description" content="frb100-40.clq from BHOSLIB / FRB (clique form). Maximum Clique benchmark. 4000 vertices. Maximum Clique optimum 100.">
+<link rel="canonical" href="https://npbench.roars.dev/search/instance/bhoslib-clique-frb100-frb100-40-clq/">
+
+<link rel="stylesheet" href="../../assets/app.css?v=roars1">
 </head>
 <body>
 <header class="hero" style="padding:1.5rem 1rem;">
-  <p class="tagline"><a href="../../index.html">&larr; Back to NPBench search</a></p>
+  <p class="tagline"><a href="../../../">&larr; Back to NPBench search</a></p>
 </header>
 <main style="display:block; max-width:900px;">
 
 <h1>frb100-40</h1>
-<p>maximum-clique &middot; bhoslib-clique</p>
+<p>Maximum Clique &middot; bhoslib-clique</p>
 
 <h2>Downloads</h2>
 <p><a href="../../../instances/clique/benchmarks/frb100-40.clq">Original file</a> (92412177 bytes)
 &middot; <a href="../../api/instance/bhoslib-clique-frb100-frb100-40-clq.json">Metadata JSON</a></p>
 
 <h2 id="results">Known results</h2>
-<h3><a href="../../results/index.html#maximum-clique">maximum-clique</a></h3><p>Lower bound <strong>100</strong> · Upper bound <strong>100</strong> · Best known <strong>100</strong> · proven-optimum</p><p>author-reported-optimum 100 · <a href="https://rb-bench.github.io/benchmarks/hidden-opt-graph.html">K. Xu, BHOSLIB, hidden optima for graph problems</a></p><p>proven-optimum 100 · <a href="https://arxiv.org/abs/2609.02804">O. Uğurlu, &quot;frb100-40 After Two Decades: An Optimality Certificate and a Preregistered Search Study&quot;, arXiv:2609.02804 (2026).</a> · derived from maximum-independent-set · <a href="https://arxiv.org/src/2609.02804v1/anc/frb100-40_IS100_canonical.txt">certificate</a></p><h4>Archived trials</h4><p>Gap counts vertices short or extra colors. A negative gap needs review. Hit times require a trace.</p><div class="table-wrap"><table><thead><tr><th>Solver</th><th>Mode</th><th>Threads</th><th>Budget (s)</th><th>Best</th><th>Median</th><th>Gap</th><th>Hits</th><th>First hit (s)</th><th>Best seed</th><th>Elapsed (s)</th><th>Review</th><th>Witness</th></tr></thead><tbody><tr><td>cliquefox</td><td>auto</td><td>2</td><td>1800</td><td>95</td><td>95</td><td>5</td><td>0/1</td><td>—</td><td>1</td><td>1800.0086</td><td>—</td><td><a href="../../../reports/endurance/thirty-auto.jsonl">thirty-auto.jsonl, line 1</a></td></tr><tr><td>NuMVC</td><td>independent</td><td>1</td><td>1800</td><td>97</td><td>96.5</td><td>3</td><td>0/2</td><td>—</td><td>2</td><td>1800.0081</td><td>—</td><td><a href="../../../reports/endurance/thirty-external.jsonl">thirty-external.jsonl, line 2</a></td></tr></tbody></table></div>
+<h3 id="sources-maximum-clique"><a href="../../results/#maximum-clique">Maximum Clique</a></h3><div class="evidence"><p>Best known <strong>100</strong> · Proven bound <strong>≤100</strong> · Gap <strong>0</strong></p><p>Solver <strong>Not identified in the catalog</strong><br>Proof Solver <strong>Not identified in the catalog</strong></p><article><strong>Optimality source · 100</strong><br><a href="https://arxiv.org/abs/2609.02804">O. Uğurlu, &quot;frb100-40 After Two Decades: An Optimality Certificate and a Preregistered Search Study&quot;, arXiv:2609.02804 (2026).</a> · derived from maximum-independent-set · source reviewed 2026-12-31 · <a href="https://arxiv.org/src/2609.02804v1/anc/frb100-40_IS100_canonical.txt">certificate</a></article><article><strong>Author-reported optimum · 100</strong><br><a href="https://rb-bench.github.io/benchmarks/hidden-opt-graph.html">K. Xu, BHOSLIB, hidden optima for graph problems</a> · source reviewed 2026-12-31</article></div><h4>Archived trials</h4><p>Gap counts vertices short or extra colors. A negative gap needs review. Hit times require a trace.</p><div class="table-wrap"><table><thead><tr><th>Solver</th><th>Mode</th><th>Threads</th><th>Budget (s)</th><th>Best</th><th>Median</th><th>Gap</th><th>Hits</th><th>First hit (s)</th><th>Best seed</th><th>Elapsed (s)</th><th>Review</th><th>Witness</th></tr></thead><tbody><tr><td>cliquefox</td><td>auto</td><td>2</td><td>1800</td><td>95</td><td>95</td><td>5</td><td>0/1</td><td>—</td><td>1</td><td>1800.0086</td><td>—</td><td><a href="../../../reports/endurance/thirty-auto.jsonl">thirty-auto.jsonl, line 1</a></td></tr><tr><td>NuMVC</td><td>independent</td><td>1</td><td>1800</td><td>97</td><td>96.5</td><td>3</td><td>0/2</td><td>—</td><td>2</td><td>1800.0081</td><td>—</td><td><a href="../../../reports/endurance/thirty-external.jsonl">thirty-external.jsonl, line 2</a></td></tr></tbody></table></div>
 
 <h2>Key facts</h2>
 <table><tr><th>Vertices</th><td>4000</td></tr>
 <tr><th>Edges (declared)</th><td>7425226</td></tr>
 <tr><th>Unique undirected edges</th><td>7425226</td></tr>
 <tr><th>Format</th><td>DIMACS (clq, ascii)</td></tr>
-<tr><th>Collection</th><td><a href="../../collection/bhoslib-clique/index.html">bhoslib-clique</a></td></tr>
-<tr><th>Family</th><td><a href="../../family/frb100/index.html">frb100</a></td></tr>
-<tr><th>Problem</th><td><a href="../../problem/maximum-clique/index.html">maximum-clique</a></td></tr></table>
+<tr><th>Collection</th><td><a href="../../collection/bhoslib-clique/">bhoslib-clique</a></td></tr>
+<tr><th>Family</th><td><a href="../../family/frb100/">frb100</a></td></tr>
+<tr><th>Problem</th><td><a href="../../problem/maximum-clique/">Maximum Clique</a></td></tr></table>
 
 <h2>Integrity</h2>
 <p>SHA-256: <code style="word-break:break-all;">65f906a9b5b52551714ec291050761fcdc18e0c8d5652c2196964837a88a21b3</code></p>
@@ -40,10 +44,10 @@
 <p>None recorded.</p>
 
 <h2>Related transformations</h2>
-<ul><li><strong>complement_has_vertex_cover_instance</strong>: <a href="../bhoslib-mis-frb100-frb100-40-mis/index.html">frb100-40</a><br><small>The complement of this graph is hosted as a vertex-cover/independent-set instance.</small></li></ul>
+<ul><li><strong>complement_has_vertex_cover_instance</strong>: <a href="../bhoslib-mis-frb100-frb100-40-mis/">frb100-40</a><br><small>The complement of this graph is hosted as a vertex-cover/independent-set instance.</small></li></ul>
 
 <h2>Related instances (same family)</h2>
-<ul><li><a href="../bhoslib-mis-frb100-frb100-40-mis/index.html">frb100-40</a> (bhoslib-mis)</li></ul>
+<ul><li><a href="../bhoslib-mis-frb100-frb100-40-mis/">frb100-40</a> (bhoslib-mis)</li></ul>
 </main>
 <footer>
   <p>Generated from <code>catalog/instances.json</code> —

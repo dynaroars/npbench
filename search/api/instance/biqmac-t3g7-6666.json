@@ -33,25 +33,30 @@
     "lower_bound": 33611981,
     "upper_bound": 33611981,
     "optimum": 33611981,
-    "status": "verified-proven-optimum",
+    "status": "sourced-proven-optimum",
     "solution_source": "https://biqmac.aau.at/biqmaclib.pdf",
     "last_verified": null,
-    "verified": {
-      "value": 33611981,
-      "value_type": "proven-optimum",
-      "citation": "A. Wiegele, Biq Mac Library (2007), Max-Cut tables",
-      "citation_url": "https://biqmac.aau.at/biqmaclib.pdf",
-      "year": 2007,
-      "notes": null
-    },
+    "verified": null,
     "results": {
       "maximum-cut": {
         "lower_bound": 33611981,
         "upper_bound": 33611981,
         "optimum": 33611981,
         "bks": 33611981,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": null
       }
+    },
+    "reported_optimum": null,
+    "bks": 33611981,
+    "source_reviewed_on": null,
+    "sourced": {
+      "value": 33611981,
+      "value_type": "proven-optimum",
+      "citation": "A. Wiegele, Biq Mac Library (2007), Max-Cut tables",
+      "citation_url": "https://biqmac.aau.at/biqmaclib.pdf",
+      "year": 2007,
+      "notes": null
     }
   }
 }

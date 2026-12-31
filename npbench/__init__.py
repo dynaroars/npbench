@@ -49,8 +49,19 @@ def search(query=None, problem=None, collection=None, family=None,
             continue
         if family and inst["family"] != family:
             continue
-        if status and (inst.get("solution") or {}).get("status") != status:
-            continue
+        if status:
+            solution = inst["solution"]
+            statuses = [solution.get("results", {}).get(p, {}).get("status", "unknown")
+                        for p in ([problem] if problem else inst["problem"])]
+            target = status.split("-", 1)[1] if status.startswith(("verified-", "sourced-")) else status
+            groups = {
+                "proven": {"proven-optimum", "matching-bounds"},
+                "reported": {"author-reported-optimum"},
+                "unproven": {"bounded", "lower-bound", "upper-bound"},
+            }
+            if not groups.get(target, {target}).intersection(statuses) and (
+                    problem or solution.get("status") != status or not statuses):
+                continue
         v = inst.get("graph", {}).get("vertices_declared")
         if min_vertices is not None and (v is None or v < min_vertices):
             continue
@@ -94,6 +105,8 @@ def load(name):
     import sys
     sys.path.insert(0, os.path.join(_ROOT, "scripts"))
     from parse_graph import load_graph_edges  # noqa: E402
-    if "url" in get(name)["files"]:
+    inst = get(name)
+    if inst["format"]["name"] != "DIMACS" or set(inst["problem"]).intersection(
+            {"fixed-set-coloring", "bandwidth-coloring", "multicoloring"}):
         raise ValueError("This benchmark uses its own format. Use npbench download for the original file.")
-    return load_graph_edges(path(name))
+    return load_graph_edges(path(name), strict=True)

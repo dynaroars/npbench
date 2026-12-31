@@ -46,14 +46,16 @@
         "upper_bound": 464,
         "optimum": 464,
         "bks": 464,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": null
       },
       "maximum-independent-set": {
         "lower_bound": 36,
         "upper_bound": 36,
         "optimum": 36,
         "bks": 36,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": null
       }
     }
   },

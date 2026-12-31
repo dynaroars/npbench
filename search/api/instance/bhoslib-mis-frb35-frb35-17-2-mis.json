@@ -40,18 +40,20 @@
     "verified": null,
     "results": {
       "minimum-vertex-cover": {
-        "lower_bound": 560,
-        "upper_bound": 560,
-        "optimum": 560,
+        "lower_bound": null,
+        "upper_bound": null,
+        "optimum": null,
         "bks": 560,
-        "status": "author-reported-optimum"
+        "status": "author-reported-optimum",
+        "reported_optimum": 560
       },
       "maximum-independent-set": {
-        "lower_bound": 35,
-        "upper_bound": 35,
-        "optimum": 35,
+        "lower_bound": null,
+        "upper_bound": null,
+        "optimum": null,
         "bks": 35,
-        "status": "author-reported-optimum"
+        "status": "author-reported-optimum",
+        "reported_optimum": 35
       }
     }
   },

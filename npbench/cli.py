@@ -2,11 +2,11 @@
 """npbench command-line interface.
 
     npbench search DSJC
-    npbench search --problem coloring
-    npbench info DSJC500.5
-    npbench download DSJC500.5 [--to PATH]
-    npbench verify DSJC500.5 mysolution.sol --problem coloring
-    npbench convert DSJC500.5 --to edgelist [--out PATH]
+    npbench search --problem graph-coloring
+    npbench info dimacs-color-coloring-dsjc1000-dsjc1000-5-col
+    npbench download dimacs-color-coloring-dsjc1000-dsjc1000-5-col [--to PATH]
+    npbench verify dimacs-color-coloring-dsjc1000-dsjc1000-5-col mysolution.sol --problem coloring
+    npbench convert dimacs-color-coloring-dsjc1000-dsjc1000-5-col --to edgelist [--out PATH]
 
 Run as `python3 -m npbench.cli ...` (not yet published as a pip package;
 see TODO.md Task 34).
@@ -66,15 +66,18 @@ def cmd_download(args):
 
 def cmd_verify(args):
     try:
-        if "url" in npbench.get(args.name)["files"]:
-            raise ValueError("The DIMACS verifier does not support this input format.")
+        inst = npbench.get(args.name)
+        objective = {"clique":"maximum-clique", "coloring":"graph-coloring",
+                     "vertex-cover":"minimum-vertex-cover", "independent-set":"maximum-independent-set"}
+        if inst["format"]["name"] != "DIMACS" or objective[args.problem] not in inst["problem"]:
+            raise ValueError("The selected objective is unsupported for this instance.")
         graph_path = npbench.path(args.name)
     except (KeyError, ValueError, OSError) as e:
         print(f"ERROR: {e}", file=sys.stderr)
         return 1
     verify_script = os.path.join(ROOT, "scripts", "verify_solution.py")
     os.execv(sys.executable, [sys.executable, verify_script, graph_path,
-                              args.solution_file, "--problem", args.problem])
+                              args.solution_file, "--problem", args.problem, "--shift", str(args.shift)])
 
 
 def cmd_convert(args):
@@ -133,6 +136,7 @@ def main():
     sp.add_argument("solution_file")
     sp.add_argument("--problem", required=True,
                      choices=["clique", "independent-set", "vertex-cover", "coloring"])
+    sp.add_argument("--shift", type=int, choices=(-1, 0, 1), default=0, help="Offset candidate vertex IDs")
     sp.set_defaults(func=cmd_verify)
 
     sp = sub.add_parser("convert", help="convert a hosted instance to another format")

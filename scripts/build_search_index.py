@@ -1,10 +1,12 @@
-#!/usr/bin/env python3
 """Task 11/31: build the compact client-side search index from the
 canonical catalog (catalog/instances.json) for the new static search UI
 under search/. Pure static JSON output — no server, no database."""
+
 import json
 import os
 import sys
+
+from results import result_credits, result_summary
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -13,27 +15,43 @@ def main():
     with open(os.path.join(ROOT, "catalog", "instances.json")) as f:
         instances = json.load(f)
 
+    summaries = {}
+    with open(os.path.join(ROOT, "catalog", "results.json")) as f:
+        for row in json.load(f):
+            if not row["history"]:
+                continue
+            best, bound, gap, optimal = result_summary(row)
+            solver, proof = result_credits(row)
+            for instance in row["instances"]:
+                summaries[instance, row["problem"]] = {
+                    "bks": best,
+                    "bound": bound,
+                    "gap": gap,
+                    "optimal": optimal,
+                    "solver": solver,
+                    "proof": proof,
+                    "status": row["status"],
+                }
+
     compact = []
     for inst in instances:
-        graph = inst.get("graph", {})
-        legacy = (inst.get("solution") or {}).get("legacy")
-        compact.append({
-            "id": inst["id"],
-            "name": inst["name"],
-            "filename": inst["filename"],
-            "problem": inst["problem"],
-            "collection": inst["collection"],
-            "family": inst["family"],
-            "vertices": graph.get("vertices_declared"),
-            "edges": graph.get("edges_declared") or graph.get("unique_undirected_edges"),
-            "format": inst["format"]["variant"],
-            "status": (inst.get("solution") or {}).get("status"),
-            "bks": ", ".join(f"{k} {v['bks']}" if len(inst['problem']) > 1 else str(v['bks'])
-                              for k, v in inst['solution'].get('results', {}).items() if v['bks'] is not None),
-            "legacy_value": legacy["raw"] if legacy else None,
-            "issues": inst.get("issues", []),
-            "path": inst["files"]["path"],
-        })
+        graph = inst["graph"]
+        compact.append(
+            {
+                "id": inst["id"],
+                "name": inst["name"],
+                "filename": inst["filename"],
+                "problem": inst["problem"],
+                "collection": inst["collection"],
+                "family": inst["family"],
+                "size": graph.get("items", graph.get("vertices_declared")),
+                "results": {
+                    problem: summaries[inst["id"], problem]
+                    for problem in inst["problem"]
+                    if (inst["id"], problem) in summaries
+                },
+            }
+        )
 
     out_dir = os.path.join(ROOT, "search", "assets")
     os.makedirs(out_dir, exist_ok=True)
@@ -58,13 +76,20 @@ def main():
         json.dump(stats, f)
 
     with open(os.path.join(out_dir, "facets.json"), "w") as f:
-        json.dump({
-            "problems": sorted(p["id"] for p in problems),
-            "collections": sorted(c["id"] for c in collections),
-            "families": sorted(fa["id"] for fa in families),
-        }, f)
+        json.dump(
+            {
+                "problems": sorted(p["id"] for p in problems),
+                "collections": {c["id"]: c["name"] for c in collections},
+                "familyNames": {f["id"]: f["name"] for f in families},
+                "families": sorted({i["family"] for i in compact if i["family"]}),
+            },
+            f,
+        )
 
-    print(f"Wrote {out_path} ({len(compact)} instances) and facets/stats.", file=sys.stderr)
+    print(
+        f"Wrote {out_path} ({len(compact)} instances) and facets/stats.",
+        file=sys.stderr,
+    )
 
 
 if __name__ == "__main__":

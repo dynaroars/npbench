@@ -31,25 +31,30 @@
     "optimum": null,
     "lower_bound": 72,
     "upper_bound": 81,
-    "status": "verified-bounded",
+    "status": "sourced-bounded",
     "solution_source": "https://arxiv.org/pdf/1401.2184v2#page=8",
-    "last_verified": "2026-12-31",
-    "verified": {
-      "value": 81,
-      "value_type": "upper-bound",
-      "citation": "L. Moalic and A. Gondran, Variations on Memetic Algorithms for Graph Coloring Problems, Table 3",
-      "citation_url": "https://arxiv.org/pdf/1401.2184v2#page=8",
-      "year": 2016,
-      "notes": null
-    },
+    "last_verified": null,
+    "verified": null,
     "results": {
       "graph-coloring": {
         "lower_bound": 72,
         "upper_bound": 81,
         "optimum": null,
         "bks": 81,
-        "status": "bounded"
+        "status": "bounded",
+        "reported_optimum": null
       }
+    },
+    "reported_optimum": null,
+    "bks": 81,
+    "source_reviewed_on": "2026-12-31",
+    "sourced": {
+      "value": 81,
+      "value_type": "upper-bound",
+      "citation": "L. Moalic and A. Gondran, Variations on Memetic Algorithms for Graph Coloring Problems, Table 3",
+      "citation_url": "https://arxiv.org/pdf/1401.2184v2#page=8",
+      "year": 2016,
+      "notes": null
     }
   },
   "tags": [],

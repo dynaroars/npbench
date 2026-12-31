@@ -29,27 +29,29 @@
   "legacy_metadata": null,
   "solution": {
     "legacy": null,
-    "optimum": 56,
-    "lower_bound": 56,
-    "upper_bound": 56,
-    "status": "author-reported-optimum",
-    "solution_source": "https://rb-bench.github.io/benchmarks/hidden-opt-graph.html",
-    "last_verified": "2026-12-31",
+    "optimum": null,
+    "lower_bound": null,
+    "upper_bound": null,
+    "status": "multiple-objectives",
+    "solution_source": null,
+    "last_verified": null,
     "verified": null,
     "results": {
       "maximum-clique": {
-        "lower_bound": 56,
-        "upper_bound": 56,
-        "optimum": 56,
+        "lower_bound": null,
+        "upper_bound": null,
+        "optimum": null,
         "bks": 56,
-        "status": "author-reported-optimum"
+        "status": "author-reported-optimum",
+        "reported_optimum": 56
       },
       "graph-coloring": {
-        "lower_bound": 56,
-        "upper_bound": 56,
-        "optimum": 56,
+        "lower_bound": null,
+        "upper_bound": null,
+        "optimum": null,
         "bks": 56,
-        "status": "author-reported-optimum"
+        "status": "author-reported-optimum",
+        "reported_optimum": 56
       }
     }
   },

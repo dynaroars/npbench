@@ -105,6 +105,16 @@ def main():
             if p not in problem_ids:
                 errors.append(f"{label}: unknown problem id '{p}'")
 
+    for records, field in ((families, "family"), (collections, "collection"), (problems, "problem")):
+        if len({r["id"] for r in records}) != len(records):
+            errors.append(f"Duplicate {field} ID")
+        for record in records:
+            if field == "collection":
+                continue
+            count = sum(record["id"] in i["problem"] if field == "problem"
+                        else record["name"] == i["family"] for i in instances)
+            if count != record["instance_count"]:
+                errors.append(f"Incorrect count for {field} {record['id']}")
     for c in collections:
         if c.get("instance_count", 0) != sum(1 for i in instances if i.get("collection") == c["id"]):
             errors.append(

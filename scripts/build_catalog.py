@@ -319,7 +319,7 @@ def _register(collections, families, problems, collection_id, collection_name,
 
     if family not in families:
         families[family] = {
-            "id": slugify(family),
+            "id": "r-coloring" if family == "R" else slugify(family),
             "name": family,
             "collections": [],
             "instance_count": 0,

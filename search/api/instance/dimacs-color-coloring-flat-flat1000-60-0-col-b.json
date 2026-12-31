@@ -31,25 +31,30 @@
     "optimum": 60,
     "lower_bound": 60,
     "upper_bound": 60,
-    "status": "verified-proven-optimum",
+    "status": "sourced-proven-optimum",
     "solution_source": "https://arxiv.org/abs/2606.08356",
     "last_verified": null,
-    "verified": {
-      "value": 60,
-      "value_type": "proven-optimum",
-      "citation": "M. Zheng, R. Baldacci, F. Furini, and Q. Wu, \"Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results\", arXiv:2606.08356 (2026), Table EC.2 (LB=UB=60).",
-      "citation_url": "https://arxiv.org/abs/2606.08356",
-      "year": 2026,
-      "notes": "Legacy had no recorded value; current literature confirms chromatic number proven exactly at 60, matching the planted-by-construction target."
-    },
+    "verified": null,
     "results": {
       "graph-coloring": {
         "lower_bound": 60,
         "upper_bound": 60,
         "optimum": 60,
         "bks": 60,
-        "status": "proven-optimum"
+        "status": "proven-optimum",
+        "reported_optimum": null
       }
+    },
+    "reported_optimum": null,
+    "bks": 60,
+    "source_reviewed_on": null,
+    "sourced": {
+      "value": 60,
+      "value_type": "proven-optimum",
+      "citation": "M. Zheng, R. Baldacci, F. Furini, and Q. Wu, \"Advancing Branch-and-Price for Graph Coloring: New Pricing Strategies and Benchmark Results\", arXiv:2606.08356 (2026), Table EC.2 (LB=UB=60).",
+      "citation_url": "https://arxiv.org/abs/2606.08356",
+      "year": 2026,
+      "notes": "Legacy had no recorded value; current literature confirms chromatic number proven exactly at 60, matching the planted-by-construction target."
     }
   },
   "tags": [],

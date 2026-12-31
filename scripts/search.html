@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- catalog metadata -->
+<meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#15181c" media="(prefers-color-scheme: dark)" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://npbench.roars.dev/">
+<title>NPBench — NP-hard optimization benchmarks and best known results</title>
+<meta name="description" content="Find graph coloring, maximum clique, TSP, knapsack and other optimization benchmarks. Compare best known solutions, proven bounds, solvers and citations.">
+<link rel="stylesheet" href="assets/app.css?v=roars1">
+<script defer src="assets/app.js?v=audit1"></script>
+</head>
+<body class="catalog">
+<header>
+  <div class="mast">
+    <a class="brand" href="../" aria-label="NPBench home">
+      <svg width="33" height="33" viewBox="0 0 36 36" aria-hidden="true" fill="currentColor">
+        <path d="M5 27 9 8 26 5 31 23 17 31 9 8 31 23 5 27 26 5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+        <circle cx="5" cy="27" r="3.5"/><circle cx="9" cy="8" r="3.5"/><circle cx="26" cy="5" r="3.5"/><circle cx="31" cy="23" r="3.5"/><circle cx="17" cy="31" r="3.5"/>
+      </svg>NPBench
+    </a>
+    <nav aria-label="Main">
+      <a id="benchmarks" href="../" aria-current="page">Benchmarks</a>
+      <a id="results" href="results/">Results</a>
+      <a href="updates/">Discoveries</a>
+      <a href="submit/">Submit</a>
+      <a href="../paper/paper.pdf">Paper</a>
+      <a href="https://github.com/dynaroars/npbench">GitHub</a>
+    </nav>
+  </div>
+  <h1>Benchmarks for NP-hard optimization</h1>
+  <div class="context">
+    <span id="stats"><!-- counts --></span>
+    <a href="updates/" class="daily">Discoveries updated daily</a>
+  </div>
+</header>
+<main>
+  <form id="filters" role="search">
+    <div class="controls">
+      <div class="search-input-shell">
+        <svg aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75">
+          <circle cx="7.5" cy="7.5" r="5.5"/><path d="m12 12 4.5 4.5"/>
+        </svg>
+        <input class="search-input" id="q" name="q" type="search" placeholder="Search benchmarks or solvers" aria-label="Search benchmarks or solvers" autocomplete="off" spellcheck="false">
+      </div>
+      <select class="field-select" name="problem" aria-label="Problem"><option value="">All problems</option></select>
+      <select class="field-select" name="collection" aria-label="Collection"><option value="">All collections</option></select>
+    </div>
+    <details id="advanced">
+      <summary>Advanced filters</summary>
+      <div class="controls">
+        <select class="field-select" name="family" aria-label="Family"><option value="">All families</option></select>
+        <select class="field-select" name="status" aria-label="Optimality">
+          <option value="">All statuses</option>
+          <option value="proven">Proven optimal</option>
+          <option value="reported">Author-reported optimum</option>
+          <option value="unproven">Unproven</option>
+          <option value="unknown">No result recorded</option>
+        </select>
+        <input name="vmin" type="number" min="0" placeholder="Min size" aria-label="Minimum size">
+        <input name="vmax" type="number" min="0" placeholder="Max size" aria-label="Maximum size">
+      </div>
+    </details>
+    <button type="button" id="clear" hidden>Clear filters</button>
+  </form>
+  <p id="filter-warning" role="status" hidden></p>
+  <div class="mobile-sort">
+    <label for="mobile-sort">Sort by</label>
+    <select class="field-select" id="mobile-sort"></select>
+    <button id="direction" type="button"></button>
+  </div>
+  <div class="toolbar">
+    <div role="status"><span id="result-count">Loading benchmarks…</span><span id="file-count"></span></div>
+    <div id="pager">
+      <button id="prev" aria-label="Previous page" disabled>‹</button>
+      <span id="page"></span>
+      <button id="next" aria-label="Next page" disabled>›</button>
+    </div>
+  </div>
+  <div class="table-wrap">
+    <table id="results-table">
+      <thead><tr id="columns"></tr></thead>
+      <tbody id="results-body"></tbody>
+    </table>
+  </div>
+  <p id="note"></p>
+  <noscript>
+    <style>#filters, .mobile-sort, .toolbar, .table-wrap { display: none; }</style>
+    <p>Browse <a href="problem/">benchmark problems</a>, <a href="collection/">collections</a> or <a href="results/">all results and citations</a>.</p>
+  </noscript>
+  <!-- problem directory -->
+</main>
+<dialog id="citations" aria-labelledby="citation-title">
+  <form method="dialog"><button aria-label="Close sources">×</button></form>
+  <h2 id="citation-title"></h2>
+  <div id="citation-content" aria-live="polite"></div>
+  <a id="citation-page">View full instance and references →</a>
+</dialog>
+<footer>
+  <a href="results/">Full results table</a> · <a href="api/results.csv" download>Results CSV</a> · <a href="api/results.json">Source history</a> · <a href="problem/">Problems</a> · <a href="collection/">Collections</a> · <a href="family/">Families</a> · <a href="open/">Missing results</a> · <a href="../legacy.html">Original tables</a> · <a href="https://github.com/dynaroars/npbench">GitHub</a>
+</footer>
+</body>
+</html>

@@ -1,35 +1,46 @@
 <!doctype html>
 <html lang="en">
 <meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#15181c" media="(prefers-color-scheme: dark)" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://npbench.roars.dev/search/updates/">
+<meta name="description" content="Browse recent optimization benchmark datasets and papers from DataCite, Crossref and community submissions by problem.">
 <title>New datasets and papers · NPBench</title>
-<link rel="stylesheet" href="../assets/app.css">
+<link rel="stylesheet" href="../assets/app.css?v=roars1">
 <style>
 body {max-width: 54rem; margin: auto; padding: 1.2rem; line-height: 1.5; overflow-wrap: anywhere}
+main {width: 100%}
+nav {flex-wrap: wrap; gap: .5rem}
 h1 {line-height: 1.2}
-select, input {font: inherit; padding: .5rem; background: var(--panel); color: inherit; border: 1px solid var(--border); border-radius: 5px; max-width: 100%}
+form .field-select, form input {width: auto; font: inherit; font-size: 16px; padding: .5rem; border: 1px solid var(--control-border); max-width: 100%}
 form {display: flex; flex-wrap: wrap; gap: .6rem}
 input {flex: 1; min-width: 10rem}
 ul {list-style: none; padding: 0}
-li {padding: .85rem 0; border-top: 1px solid var(--border)}
-li a {display: block; font-size: 1.1rem; color: #93baff}
-small, #checked {color: #adb5c4}
+li {padding: .85rem 0; border-top: 1px solid var(--border-color)}
+li a {display: block; font-size: 1.1rem; color: var(--accent)}
+small, #checked {color: var(--text-muted)}
 </style>
 <body>
-<nav><a href="../">NPBench</a> / Discoveries</nav>
+<nav aria-label="Breadcrumb"><a href="../">NPBench</a> / Discoveries · <a href="../submit/">Submit a source</a></nav>
+<main>
 <h1>New datasets and papers</h1>
 <p>We check DataCite and Crossref daily for titles related to NPBench problems.
+We sample recent registrations and group identical titles by registry.
 These leads await review and may cover variants of a problem.
-Dates show DOI registration.</p>
+Community submissions include unverified AI summaries.
+Dates show DOI registration or community submission.</p>
 <p id="checked"></p>
 <form role="search">
-<select id="kind" aria-label="Source"><option value="">All sources</option><option value="DataCite">Datasets</option><option value="Crossref">Papers</option></select>
-<select id="topic" aria-label="Problem"><option value="">All problems</option></select>
+<select class="field-select" id="kind" aria-label="Source"><option value="">All sources</option><option value="DataCite">Datasets</option><option value="Crossref">Papers</option><option value="Community">Community</option></select>
+<select class="field-select" id="topic" aria-label="Problem"><option value="">All problems</option></select>
 <input id="term" type="search" placeholder="Search titles or DOIs" aria-label="Search titles or DOIs">
 </form>
 <p id="status" role="status">Loading discoveries…</p>
-<nav><a id="data" href="https://raw.githubusercontent.com/dynaroars/npbench/discovery/updates.json">Download JSON</a> · <a href="https://github.com/dynaroars/npbench/actions/workflows/discover.yml">Run history</a></nav>
+<nav aria-label="Feed resources"><a id="data" href="https://raw.githubusercontent.com/dynaroars/npbench/discovery/updates.json">Download JSON</a> · <a href="https://github.com/dynaroars/npbench/actions/workflows/discover.yml">Run history</a></nav>
 <ul id="items"></ul>
+</main>
 <script>
 const el = id => document.getElementById(id);
 const form = document.querySelector("form");
@@ -40,28 +51,56 @@ async function loadFeed() {
   if (!response.ok) throw Error(response.status);
   const feed = await response.json();
   const rows = Object.entries(feed).flatMap(([source, group]) =>
-    group.items.map(item => ({...item, source})));
-  rows.sort((a,b) => b.registered.localeCompare(a.registered));
+    group.items.map(item => ({...item, source, date: item.submitted || item.registered})));
+  rows.sort((a,b) => b.date.localeCompare(a.date));
   el("checked").textContent = Object.entries(feed).map(([s,g]) =>
-    s + " checked " + g.checked).join(" · ");
+    s + (g.partial ? " partially checked " : " checked ") + g.checked).join(" · ");
   for (const topic of [...new Set(rows.flatMap(row => row.topics))].sort())
     el("topic").add(new Option(topic, topic));
 
+  const filters = ["kind", "topic", "term"];
+  const params = new URLSearchParams(location.search);
+  for (const key of filters) el(key).value = params.get(key) || "";
   function render() {
+    const url = new URL(location.href);
+    for (const key of filters) {
+      if (el(key).value) url.searchParams.set(key, el(key).value);
+      else url.searchParams.delete(key);
+    }
+    history.replaceState(null, "", url);
     const query = el("term").value.trim().toLowerCase();
     const matches = rows.filter(row =>
       (!el("kind").value || row.source === el("kind").value) &&
       (!el("topic").value || row.topics.includes(el("topic").value)) &&
-      (row.title + " " + row.doi).toLowerCase().includes(query));
+      ([row.title, row.doi, row.url, row.summary, ...(row.related || []).map(r => r.doi)].join(" ")).toLowerCase().includes(query));
     el("status").textContent = matches.length + " of " + rows.length + " titles";
     el("items").replaceChildren(...matches.map(row => {
       const item = document.createElement("li");
       const link = document.createElement("a");
       link.textContent = row.title;
-      link.href = "https://doi.org/" + row.doi.split("/").map(encodeURIComponent).join("/");
+      if (row.source === "Community") {
+        const url = new URL(row.url);
+        if (url.protocol === "https:") link.href = url.href;
+      } else {
+        link.href = "https://doi.org/" + row.doi.split("/").map(encodeURIComponent).join("/");
+      }
       const meta = document.createElement("small");
-      meta.textContent = [row.registered, row.source, ...row.topics].join(" · ");
+      meta.textContent = [row.date, row.source, ...row.topics].join(" · ");
       item.append(link, meta);
+      if (row.source === "Community") {
+        const summary = document.createElement("p");
+        summary.textContent = "Unverified AI summary · " + row.summary;
+        const issue = document.createElement("a");
+        issue.href = "https://github.com/dynaroars/npbench/issues/" + row.issue;
+        issue.textContent = "Submission #" + row.issue;
+        item.append(summary, issue);
+      }
+      for (const other of row.related || []) {
+        const ref = document.createElement("a");
+        ref.href = "https://doi.org/" + other.doi.split("/").map(encodeURIComponent).join("/");
+        ref.textContent = other.registered + " · " + other.doi;
+        item.append(ref);
+      }
       return item;
     }));
   }
