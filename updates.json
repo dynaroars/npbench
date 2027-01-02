@@ -1,7 +1,29 @@
 {
   "DataCite": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "items": [
+      {
+        "doi": "10.5281/zenodo.25883952",
+        "title": "Inverse modeling on the multi-objective knapsack problem: code, instances, protocols and results",
+        "registered": "2027-01-01",
+        "topics": [
+          "0–1 knapsack"
+        ],
+        "related": [
+          {
+            "doi": "10.5281/zenodo.25880581",
+            "registered": "2027-01-01"
+          },
+          {
+            "doi": "10.5281/zenodo.25874047",
+            "registered": "2027-01-01"
+          },
+          {
+            "doi": "10.5281/zenodo.25874046",
+            "registered": "2027-01-01"
+          }
+        ]
+      },
       {
         "doi": "10.6084/m9.figshare.35519035.v1",
         "title": "Exact Statevector QAOA vs. Classical MaxCut Benchmark Dataset (v1.0.0): True 2^n Complex-Amplitude Simulation across 4–8 Qubits",
@@ -64,6 +86,12 @@
         "registered": "2026-12-22",
         "topics": [
           "0–1 knapsack"
+        ],
+        "related": [
+          {
+            "doi": "10.5281/zenodo.25511170",
+            "registered": "2026-12-22"
+          }
         ]
       },
       {
@@ -272,6 +300,12 @@
         "registered": "2026-11-15",
         "topics": [
           "Maximum independent set"
+        ],
+        "related": [
+          {
+            "doi": "10.5281/zenodo.23889670",
+            "registered": "2026-11-14"
+          }
         ]
       },
       {
@@ -312,6 +346,12 @@
         "registered": "2026-11-02",
         "topics": [
           "Traveling salesman"
+        ],
+        "related": [
+          {
+            "doi": "10.5281/zenodo.23875663",
+            "registered": "2026-11-02"
+          }
         ]
       },
       {
@@ -364,6 +404,10 @@
           "Minimum dominating set"
         ],
         "related": [
+          {
+            "doi": "10.5281/zenodo.23728292",
+            "registered": "2026-10-28"
+          },
           {
             "doi": "10.5281/zenodo.23727326",
             "registered": "2026-10-28"
@@ -490,6 +534,12 @@
         "registered": "2026-08-17",
         "topics": [
           "0–1 knapsack"
+        ],
+        "related": [
+          {
+            "doi": "10.5281/zenodo.21976184",
+            "registered": "2026-08-17"
+          }
         ]
       },
       {
@@ -498,6 +548,12 @@
         "registered": "2026-08-14",
         "topics": [
           "Minimum vertex cover"
+        ],
+        "related": [
+          {
+            "doi": "10.5281/zenodo.21926941",
+            "registered": "2026-08-14"
+          }
         ]
       },
       {
@@ -520,6 +576,12 @@
         "registered": "2026-07-27",
         "topics": [
           "Traveling salesman"
+        ],
+        "related": [
+          {
+            "doi": "10.17632/8vthb8kpgz",
+            "registered": "2026-07-27"
+          }
         ]
       },
       {
@@ -528,6 +590,12 @@
         "registered": "2026-07-02",
         "topics": [
           "Minimum dominating set"
+        ],
+        "related": [
+          {
+            "doi": "10.5281/zenodo.21129690",
+            "registered": "2026-07-02"
+          }
         ]
       },
       {
@@ -698,14 +766,38 @@
     "partial": false
   },
   "Crossref": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "items": [
+      {
+        "doi": "10.2139/ssrn.7841900",
+        "title": "Escaping the Loyalty Cannibalisation Trap: Orthogonal Log-odds Uplift and Causal-ROI Knapsack Targeting across 14.86 Million Real Randomised Guests",
+        "registered": "2027-01-02",
+        "topics": [
+          "0–1 knapsack"
+        ]
+      },
       {
         "doi": "10.54097/rjewpk80",
         "title": "Fixed-Budget Shot Allocation for Max-Cut QAOA",
         "registered": "2027-01-01",
         "topics": [
           "Max-Cut"
+        ]
+      },
+      {
+        "doi": "10.1109/lra.2026.3770122",
+        "title": "MAMUT: Memetic Algorithm for Multirotor UAV Traveling Salesman Problem with Minimum-time Objective",
+        "registered": "2027-01-01",
+        "topics": [
+          "Traveling salesman"
+        ]
+      },
+      {
+        "doi": "10.1109/itc-cscc202669998.2026.11860917",
+        "title": "A Novel Genetic Algorithm Mutation Operator for Solving Traveling Salesman Problems",
+        "registered": "2027-01-01",
+        "topics": [
+          "Traveling salesman"
         ]
       },
       {
