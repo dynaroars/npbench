@@ -44,7 +44,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: dynaroars/cliquefox
-          ref: 3b1504db696e72958076ab1c6d5d66f9848e398d
+          ref: 62c7c8189eb7b1d146787ebccfa8174385d9a436
           path: build/solver-src/cliquefox
       - name: Check graph conversions, certificates and heuristic witnesses
         run: |

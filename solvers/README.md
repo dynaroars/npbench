@@ -10,6 +10,11 @@ Both solvers return a feasible solution.
 CliqueFox reports `"status":"optimal"` when it proves a matching upper bound and prints the reason as `proven=<reason>` on standard error.
 Other CliqueFox answers and all ColorBee answers report `"status":"heuristic"`.
 The benchmark checks feasibility and compares objective values regardless of status.
+For a separate run with bounded branch and bound, add `--exact` to the CliqueFox command.
+Worker zero switches to exact search after spending half its remaining time on the heuristic.
+The other workers continue the heuristic search.
+If the deadline expires without a proof, the solver retains the best feasible clique and reports `heuristic`.
+The benchmark leaves this option off by default.
 
 Build CliqueFox with Cargo and a Rust 2024 compiler and ColorBee with a C++17 compiler.
 Clone [CliqueFox](https://github.com/dynaroars/cliquefox) and [coloring](https://github.com/dynaroars/coloring) alongside npbench.

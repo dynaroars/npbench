@@ -133,6 +133,19 @@ class SolverTests(unittest.TestCase):
             self.assertEqual(json.loads(proc.stdout),
                              {"status": "optimal", "value": 3, "vertices": [4998, 4999, 5000]})
 
+    def test_cliquefox_exact(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "cycle.dimacs"
+            edges = {(i, i + 1) for i in range(1, 8)} | {(1, 8)}
+            path.write_text("p edge 8 8\n" + "".join(f"e {u} {v}\n" for u, v in sorted(edges)))
+            proc = subprocess.run([BUILD / "cliquefox", path, "0.5", "--exact"],
+                                  text=True, capture_output=True, check=True, timeout=5)
+            answer = json.loads(proc.stdout)
+            self.assertEqual(answer["status"], "optimal")
+            self.assertEqual(answer["value"], 2)
+            self.assertIn(tuple(answer["vertices"]), edges)
+            self.assertIn("proven=branch-bound", proc.stderr)
+
     def test_auto_profile(self):
         # Cycles and disjoint triangles include both orientations of every edge.
         with tempfile.TemporaryDirectory() as directory:
