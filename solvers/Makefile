@@ -1,4 +1,7 @@
 SOLVER_ROOT ?= ../..
+CLIQUEFOX_DIR ?= $(SOLVER_ROOT)/cliquefox
+RUSTFLAGS ?= -C target-cpu=native
+export RUSTFLAGS
 CXXFLAGS ?= -O3 -march=native -std=c++17 -Wall -Wextra
 .PHONY: all baselines cliquefox colorbee
 all: cliquefox colorbee
@@ -11,9 +14,13 @@ colorbee: ../build/colorbee ../build/coloring
 ../build/clique ../build/coloring:
 	ln -sfn $(notdir $<) $@
 
-../build/cliquefox: $(SOLVER_ROOT)/maxclique/cliquefox/cliquefox.cpp $(SOLVER_ROOT)/maxclique/cliquefox/parallel.hpp
+.PHONY: ../build/cliquefox
+../build/cliquefox:
+	cargo build --locked --release --manifest-path $(CLIQUEFOX_DIR)/Cargo.toml --target-dir $(CLIQUEFOX_DIR)/target
+	mkdir -p $(@D)
+	cp $(CLIQUEFOX_DIR)/target/release/cliquefox $@
+
 ../build/colorbee: $(SOLVER_ROOT)/coloring/colorbee/colorbee.cpp $(SOLVER_ROOT)/coloring/colorbee/parallel.hpp
-../build/cliquefox ../build/colorbee:
 	mkdir -p ../build
 	$(CXX) $(CXXFLAGS) -pthread $< -o $@
 

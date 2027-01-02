@@ -48,7 +48,7 @@ below describes where the project is headed, not only where it is today.
 ## Heuristic solvers and benchmarks
 
 [Build and run CliqueFox and ColorBee](solvers/README.md) for maximum clique and graph coloring, respectively.
-Both C++17 solvers support independent, cooperative, and adaptive CPU search, plus an optional graph-based selector.
+Both solvers support independent, cooperative, and adaptive CPU search, plus an optional graph-based selector.
 The [longer runs](reports/endurance.md) compare solution quality at budgets of one, five, and 30 minutes and record when each improvement occurred.
 The [four-worker comparison](reports/adaptive.md) covers 32 additional graphs and a separate test at one and 60 seconds.
 The [scaling experiment](reports/scaling.md) measures solution quality and CPU time from one to 24 workers.

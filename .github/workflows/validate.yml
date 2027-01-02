@@ -43,9 +43,9 @@ jobs:
           path: build/solver-src/coloring
       - uses: actions/checkout@v4
         with:
-          repository: dynaroars/maxclique
-          ref: 1e741802a5731ea365b933e9717dc304635bfc9a
-          path: build/solver-src/maxclique
+          repository: dynaroars/cliquefox
+          ref: 3b1504db696e72958076ab1c6d5d66f9848e398d
+          path: build/solver-src/cliquefox
       - name: Check graph conversions, certificates and heuristic witnesses
         run: |
           python3 scripts/bhoslib.py --check

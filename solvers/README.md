@@ -3,12 +3,17 @@
 CliqueFox searches for a maximum clique.
 ColorBee searches for a proper vertex coloring with as few colors as possible.
 
-Each C++17 executable reads a simple undirected graph in ASCII DIMACS format (`p edge N M`, followed by one `e u v` per edge).
+Each executable reads a simple undirected graph in ASCII DIMACS format (`p edge N M`, followed by one `e u v` per edge).
 Supply the graph path and a wall-clock budget in seconds.
 The seed and thread count both default to one.
-Both solvers return a feasible solution and make no optimality claim.
+Both solvers return a feasible solution.
+CliqueFox reports `"status":"optimal"` when it proves a matching upper bound and prints the reason as `proven=<reason>` on standard error.
+Other CliqueFox answers and all ColorBee answers report `"status":"heuristic"`.
+The benchmark checks feasibility and compares objective values regardless of status.
 
-Clone [maxclique](https://github.com/dynaroars/maxclique) and [coloring](https://github.com/dynaroars/coloring) alongside npbench.
+Build CliqueFox with Cargo and a Rust 2024 compiler and ColorBee with a C++17 compiler.
+Clone [CliqueFox](https://github.com/dynaroars/cliquefox) and [coloring](https://github.com/dynaroars/coloring) alongside npbench.
+Set `CLIQUEFOX_DIR` to the absolute path of the directory containing `Cargo.toml` if the checkout is elsewhere.
 Run these commands from the npbench repository root.
 
 ```sh
@@ -26,9 +31,9 @@ The problem IDs and archived trial data retain `clique` and `coloring`.
 To use other archived graphs, find the unique catalog ID with `./bin/npbench search NAME` and export it with `./bin/npbench convert ID --to dimacs --out build/input.dimacs`.
 
 - **CliqueFox** maximizes `value` and returns the 1-based vertex IDs in `vertices`.
-  It maintains a count of missing neighbors and their XOR so it can identify a single blocker in constant time.
+  It uses bitset intersections on dense graphs and can peel low-degree vertices from large sparse graphs before searching the remaining core.
   It swaps vertices, replaces one vertex with two when possible, and penalizes frequently chosen vertices across restarts.
-  For dense inputs up to 4,096 vertices, it normally spends roughly the last three quarters of the budget trying to repair a candidate one vertex larger than its best clique.
+  On eligible inputs up to 4,096 vertices, workers can repair a candidate one vertex larger than the best clique.
   It increases weights on persistent conflicts and keeps the last valid clique until all conflicts disappear.
 - **ColorBee** minimizes `value` and returns `colors` in vertex order starting at vertex 1.
   It uses randomized DSATUR starts, removes a color class, and applies tabu search to repair the resulting conflicts.
@@ -40,21 +45,22 @@ Avoid running them on the largest SNAP inputs without checking memory requiremen
 
 ## Parallel search
 
-Both programs read the graph once, then launch up to `--threads N` C++ workers on it, including the calling thread.
+Both programs read the graph once, then launch up to `--threads N` workers on it, including the calling thread.
 The limit is the number of hardware threads reported by the system.
 All workers share the deadline, including input time.
 Worker *i* starts with the supplied seed plus *i*, counting from zero.
 A time limit and the order of thread execution both affect reproducibility.
 
 - `--mode independent` (ColorBee's default) lets each worker finish its own search and selects the best feasible solution.
-- `--mode cooperative` (CliqueFox's default) lets workers adopt a better feasible solution during the search.
+- `--mode cooperative` lets workers adopt a better feasible solution during the search.
   CliqueFox uses incoming cliques for restarts and keeps its own conflict weights when it switches cliques during repair.
   ColorBee restarts with the smaller palette and clears the old population and tabu state.
 - `--mode adaptive` gives workers different search strategies.
   Worker zero publishes improvements and always keeps its own solution.
   After each improvement, worker *i* skips the next *2i* opportunities to adopt a better solution from another worker.
-- `--mode auto` chooses a strategy after reading the graph.
-  Standard error reports the plan, unique edge count, density, coefficient of variation of degrees, and analysis time in microseconds.
+- `--mode fresh` (CliqueFox only) grows a new clique from a single vertex at every restart.
+- `--mode auto` (CliqueFox's default) chooses a strategy after reading the graph.
+  Standard error reports the plan, unique edge count, density, and analysis time in microseconds.
 
 The JSON on standard output retains the single-worker format.
 With multiple workers, standard error reports the worker count and the number of times a worker adopted an improved solution.
@@ -64,33 +70,28 @@ Memory use increases with the worker count because each worker keeps its own sta
 
 Use four workers to try all four adaptive roles.
 Additional workers repeat the roles with different seeds and delays.
-On dense graphs, CliqueFox keeps one worker on feasible swaps, lets two switch to weighted repair after two or twelve restarts without improvement, and gives the remaining worker the original schedule.
+Outside structural searches, automatic CliqueFox reserves the last worker for fresh starts when at least two workers search.
 ColorBee keeps two workers on tabu search, lets one remove several small color classes at once and halve the number after failed repairs, and lets one work with a partial coloring.
 The last worker inserts uncolored vertices and temporarily removes neighbors of the same color.
 Only complete, feasible solutions enter the shared pool.
 
 ### Automatic selection and longer runs
 
-The automatic selector makes one pass over the degrees and uses the requested wall-clock budget.
-For budgets below 30 seconds, CliqueFox normally uses cooperative search.
-It also tries adaptive repair on graphs with at most 4,096 vertices, density at least 0.4, degree variation below 0.2, and at most a million missing edges if the original density test skipped repair.
-For the same short budgets, ColorBee uses adaptive search on graphs with at least 1,000 vertices or with density below 0.1 and degree variation below 0.5.
+CliqueFox checks for partitions and triangle patterns before choosing between local search and conflict repair.
+See the [CliqueFox README](https://github.com/dynaroars/cliquefox) for the search plans.
+The archived timing studies used the earlier C++ implementation.
+
+For budgets below 30 seconds, automatic ColorBee uses adaptive search on graphs with at least 1,000 vertices or with density below 0.1 and degree variation below 0.5.
 It uses independent search otherwise.
 With one worker on a large graph, automatic ColorBee starts with two DSATUR passes and tries removing several colors.
-At 30 seconds or more, `--mode auto` changes how each program searches.
 
-- **CliqueFox** can remove two blocking vertices to insert one new vertex when single swaps stall.
-  On graphs eligible for weighted repair, three of every four workers spend at most two seconds on feasible swaps before starting repair.
-  The fourth keeps the original quarter-budget schedule.
-  One worker stays on its current repair trajectory, while others restart from a random extension of their best clique after 32,768 or 131,072 iterations without improvement.
-  Restarts keep the conflict weights.
-- **ColorBee** runs independent searches and tries removing one color at a time.
-  With multiple workers, one in four keeps the original tabu search.
-  The others try Kempe interchanges before accepting conflicts.
-  If only one neighbor blocks a color, the worker tries swapping two colors throughout that neighbor's connected component in the two-color subgraph.
-  A swap must free the color for the displaced vertex and preserve the partial coloring.
-  Each attempt considers up to 12 colors and components of at most 64 vertices.
-  A single worker uses the interchange strategy.
+At 30 seconds or more, ColorBee runs independent searches and tries removing one color at a time.
+With multiple workers, one in four keeps the original tabu search.
+The others try Kempe interchanges before accepting conflicts.
+If only one neighbor blocks a color, the worker tries swapping two colors throughout that neighbor's connected component in the two-color subgraph.
+A swap must free the color for the displaced vertex and preserve the partial coloring.
+Each attempt considers up to 12 colors and components of at most 64 vertices.
+A single worker uses the interchange strategy.
 
 The 30-second cutoff is an experimental choice.
 We kept automatic selection optional because it tied the fixed modes on all four graphs in the [one-minute repeat](../reports/endurance.md#repeating-the-earlier-comparison).
